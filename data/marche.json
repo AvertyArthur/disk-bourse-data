@@ -1,5 +1,5 @@
 {
- "majLe": "2026-11-30T16:59:19+00:00",
+ "majLe": "2026-12-01T23:56:23+00:00",
  "source": "OpenBB (yfinance)",
  "valeurs": {
   "DCAM": {
@@ -1228,7 +1228,7 @@
    ],
    "fondamentaux": {
     "nomComplet": "Amundi PEA Monde (MSCI World) UCITS ETF",
-    "per": 21.4,
+    "per": 21.7,
     "rendementDiv": 0.0
    },
    "actus": []
@@ -2459,7 +2459,7 @@
    ],
    "fondamentaux": {
     "nomComplet": "Amundi PEA S&P 500 UCITS ETF Acc",
-    "per": 23.3,
+    "per": 23.6,
     "rendementDiv": 0.0,
     "frais": 0.12
    },
@@ -3693,11 +3693,11 @@
     "nomComplet": "Schneider Electric S.E.",
     "secteur": "Industrials",
     "pays": "France",
-    "per": 27.1,
-    "perPrevu": 17.9,
-    "rendementDiv": 1.91,
-    "capitalisation": 132423131136.0,
-    "objectifAnalystes": 323.48,
+    "per": 27.7,
+    "perPrevu": 18.3,
+    "rendementDiv": 1.86,
+    "capitalisation": 135273152512.0,
+    "objectifAnalystes": 323.22,
     "objectifBas": 249.95,
     "objectifHaut": 370.0,
     "avisAnalystes": "buy",
@@ -4963,10 +4963,10 @@
     "nomComplet": "BNP Paribas SA",
     "secteur": "Financial Services",
     "pays": "France",
-    "per": 8.0,
-    "perPrevu": 7.1,
-    "rendementDiv": 6.31,
-    "capitalisation": 100108632064.0,
+    "per": 8.1,
+    "perPrevu": 7.2,
+    "rendementDiv": 6.35,
+    "capitalisation": 101664964608.0,
     "objectifAnalystes": 121.08,
     "objectifBas": 96.5,
     "objectifHaut": 142.0,
@@ -4975,6 +4975,13 @@
     "description": "BNP Paribas SA provides various banking and financial products and services in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. It operates through three divisions: Corporate & Institutional Banking; Commercial, Personal Banking & Services; and Investment & Protection Services. The Corporate & Institutional Banking division offers capital market, securities, financing, risk man"
    },
    "actus": [
+    {
+     "titre": "Crux AI seeks to expand $22B AI chips loan to $29B - report",
+     "source": "Investing.com",
+     "date": "2026-11-30T19:44:00Z",
+     "url": "https://finance.yahoo.com/technology/ai/articles/crux-ai-seeks-expand-22b-194400328.html",
+     "resume": "Investing.com -- Crux AI, a cloud computing venture backed by Blackstone Inc. and Alphabet Inc., is in talks with banks to raise its existing loan by roughly 30%, seeking funds to purchase more artificial intelligence chips, Bloomberg reported Monday, citing people familiar with "
+    },
     {
      "titre": "Micron Soars 7% as Memory Rebound Extends: KB Securities Says AI Demand Is “Still Being Underestimated”",
      "source": "TIKR",
@@ -4995,13 +5002,6 @@
      "date": "2026-11-26T17:11:34Z",
      "url": "https://finance.yahoo.com/markets/stocks/articles/3-eurozone-bank-stocks-retail-171134146.html",
      "resume": "Eurozone banks are back in the spotlight as Pablo Hernandez de Cos prepares to take the helm at the ECB, with a more dovish tone on rates and a bigger question over how far Frankfurt goes to shield high debt countries if bond markets flare up. That mix of inflation near double ta"
-    },
-    {
-     "titre": "BNP Paribas (ENXTPA:BNP) Stock May Trade At A 14% Discount On BNL Repositioning",
-     "source": "Simply Wall St.",
-     "date": "2026-11-26T11:14:01Z",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-enxtpa-bnp-stock-111401262.html",
-     "resume": "BNP Paribas has delivered a powerful 5 year share price run, and is now back in focus as investors ask whether that track record lines up with the returns the bank earns on its capital. With fresh headlines around its Italian arm and its role as a global systemically important in"
     }
    ]
   },
@@ -6233,11 +6233,11 @@
     "nomComplet": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
     "secteur": "Consumer Cyclical",
     "pays": "France",
-    "per": 18.0,
+    "per": 18.1,
     "perPrevu": 16.6,
-    "rendementDiv": 3.24,
-    "capitalisation": 194166898688.0,
-    "objectifAnalystes": 487.47,
+    "rendementDiv": 3.33,
+    "capitalisation": 195270803456.0,
+    "objectifAnalystes": 486.65,
     "objectifBas": 380.0,
     "objectifHaut": 590.0,
     "avisAnalystes": "buy",
@@ -6246,32 +6246,32 @@
    },
    "actus": [
     {
-     "titre": "Pre-Markets Up Ahead of \"Jobs Week\" Data",
-     "source": "Zacks",
-     "date": "2026-11-30T14:30:00Z",
-     "url": "https://finance.yahoo.com/economy/articles/pre-markets-ahead-jobs-week-143000091.html",
-     "resume": "Pre-market futures on the major indexes are in the green again at this hour: the Dow is +98 points, the Nasdaq +201 points, the S&P 500 is +27 and the small-cap Russell 2000 is +7 points."
+     "titre": "NYC averts champagne crisis in time for holidays, thanks to last-minute liquor authority move",
+     "source": "NY Post",
+     "date": "2026-12-01T22:35:45Z",
+     "url": "https://nypost.com/2026/12/01/business/nyc-averts-champagne-crisis-in-time-for-holidays-thanks-to-last-minute-liquor-authority-move-pol-raises-concerns/",
+     "resume": "New York City has averted a Christmas and New Year's disaster after the Big Apple's sole distributor for labels including Dom Pérignon and Veuve Clicquot went into financial distress."
     },
     {
-     "titre": "Armani heirs consider buying stake in initial share sale – report",
-     "source": "Retail Insight Network",
-     "date": "2026-11-30T09:20:46Z",
-     "url": "https://www.retail-insight-network.com/news/armani-heirs-buying-stake-initial-share-sale/",
-     "resume": "The will does not expressly set out an option for heirs to buy part of the initial 15% stake sale."
+     "titre": "Why LVMH Has Dropped Out of Bidding for Giorgio Armani Stake",
+     "source": "WWD",
+     "date": "2026-12-01T19:04:53Z",
+     "url": "https://wwd.com/business-news/mergers-acquisitions/why-lvmh-has-dropped-out-of-giorgio-armani-stake-bidding-1239473954/",
+     "resume": "The French group was concerned about profitability and limited growth prospects for the Italian fashion house amid a prolonged slump in luxury spending, sources said."
     },
     {
-     "titre": "Inside China’s $4 Billion Secondhand Luxury Boom",
-     "source": "WSJ",
-     "date": "2026-11-27T17:06:00Z",
-     "url": "https://finance.yahoo.com/video/inside-china-4-billion-secondhand-170600428.html",
-     "resume": "As luxury sales slow, WSJ’s Hannah Miao explores one of China’s largest designer resale consignment stores to find out how shifting consumer habits are transforming the country’s luxury landscape."
+     "titre": "High Prices Remain a Bugbear in Luxury, HSBC Argues",
+     "source": "WWD",
+     "date": "2026-12-01T16:53:29Z",
+     "url": "https://wwd.com/business-news/financial/luxury-outlook-2027-hsbc-pricing-vuitton-gucci-1239473114/",
+     "resume": "\"Sustained fair pricing could gradually bring those aspirational customers back,\" says a new report, which sees no improvement for the sector in 2027."
     },
     {
-     "titre": "Europe’s richest man delays retirement until he’s 95",
-     "source": "The Telegraph",
-     "date": "2026-11-25T18:17:27Z",
-     "url": "https://uk.finance.yahoo.com/news/europe-richest-man-delays-retirement-181727120.html",
-     "resume": "Europe’s richest man, Bernard Arnault, has extended his retirement age to 95 in a move that will allow him to stay at the helm of the LVMH luxury-goods empire for another 18 years."
+     "titre": "LVMH Changes the Guard at Louis Vuitton as Luxury Slump Drags On",
+     "source": "Moby",
+     "date": "2026-12-01T16:01:49Z",
+     "url": "https://app.moby.co/home/news/news-lvmh-changes-the-guard-at-louis-vuitton-as-luxury-slump-drags-on?utm_source=yahoo_finance&utm_medium=rss",
+     "resume": "Louis Vuitton is getting a new chief executive after years of slowing momentum, putting fresh pressure on LVMH to prove that the world’s biggest luxury brand can start growing again without simply raising prices or waiting for China to recover."
     }
    ]
   },
@@ -6279,29 +6279,25 @@
    "sym": "NVDA",
    "nom": "Nvidia",
    "ticker": "NVDA",
-   "date": "2026-11-30",
-   "prix": 151.45,
-   "var1j": 0.64,
-   "var1s": 20.65,
-   "var1m": -29.12,
-   "var3m": -31.4,
-   "var1a": -15.98,
-   "sma20": 166.6595,
-   "sma50": 200.861,
-   "sma200": 202.4989,
-   "rsi": 38.7,
+   "date": "2026-12-01",
+   "prix": 156.67,
+   "var1j": 2.7,
+   "var1s": -5.08,
+   "var1m": -23.44,
+   "var3m": -27.95,
+   "var1a": -11.49,
+   "sma20": 164.445,
+   "sma50": 199.4688,
+   "sma200": 202.3737,
+   "rsi": 41.8,
    "tendance": "baissiere",
    "support": 124.5,
-   "resistance": 209.98,
+   "resistance": 209.14,
    "plusBas52s": 124.5,
    "plusHaut52s": 243.37,
-   "volatilite20j": 138.0,
+   "volatilite20j": 138.9,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-09-26",
-     178.19
-    ],
     [
      "2025-09-29",
      181.85
@@ -7480,52 +7476,56 @@
     ],
     [
      "2026-11-30",
-     151.45
+     152.55
+    ],
+    [
+     "2026-12-01",
+     156.67
     ]
    ],
    "fondamentaux": {
     "nomComplet": "NVIDIA Corporation",
     "secteur": "Technology",
     "pays": "United States",
-    "per": 16.1,
-    "perPrevu": 9.1,
-    "rendementDiv": 0.35,
-    "capitalisation": 3657062940672.0,
-    "objectifAnalystes": 242.43,
+    "per": 16.8,
+    "perPrevu": 9.4,
+    "rendementDiv": 0.34,
+    "capitalisation": 3783110426624.0,
+    "objectifAnalystes": 239.11,
     "objectifBas": 130.0,
-    "objectifHaut": 425.0,
+    "objectifHaut": 369.0,
     "avisAnalystes": "buy",
-    "nbAnalystes": 59.0,
+    "nbAnalystes": 58.0,
     "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and"
    },
    "actus": [
     {
-     "titre": "What lawmakers say they'll ask Jensen Huang during his appearances this week",
+     "titre": "Nvidia wants to shake up its board. Replacing Jensen Huang's inner circle won't be easy.",
      "source": "Yahoo Finance",
-     "date": "2026-11-30T16:53:42Z",
-     "url": "https://finance.yahoo.com/markets/article/what-lawmakers-say-theyll-ask-jensen-huang-during-his-appearances-this-week-165342254.html",
-     "resume": "Jensen Huang could face questions from over 100 lawmakers this week as he faces four congressional committees across two days of testimony."
+     "date": "2026-12-01T23:00:00Z",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-wants-to-shake-up-its-board-replacing-jensen-huangs-inner-circle-wont-be-easy-230000375.html",
+     "resume": "Board changes at Nvidia won't happen overnight."
     },
     {
-     "titre": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia",
-     "source": "Yahoo Finance",
-     "date": "2026-11-30T16:05:38Z",
-     "url": "https://finance.yahoo.com/markets/article/wall-street-goes-cyber-monday-shopping-for-chip-stocks--just-not-nvidia-160538333.html",
-     "resume": "A week after the S&P 500's best week since April 2025, bargain hunters went back to the chip aisle on the last day of November, scooping up memory makers and Broadcom and walking right past Nvidia."
-    },
-    {
-     "titre": "The AI chip war has become a tale of two CEOs",
+     "titre": "Nvidia is playing nice with Washington: Microsoft shows the risk",
      "source": "Yahoo Finance Video",
-     "date": "2026-11-30T15:28:16Z",
-     "url": "https://finance.yahoo.com/video/the-ai-chip-war-has-become-a-tale-of-two-ceos-152816953.html",
-     "resume": "Yahoo Finance Executive Editor Brian Sozzi compares the diverging paths of the AI trade, as exemplified by the recent scandals surrounding Nvidia (NVDA) CEO Jensen Huang and the latest successes driving AMD (AMD) CEO Lisa Su."
+     "date": "2026-12-01T22:22:50Z",
+     "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
+     "resume": "While Jensen Huang apologizes to lawmakers on Capitol Hill, Nvidia is doing something it rarely does: playing nice. For the first time since 2009, Huang skipped the GTC stage, and the company used the spotlight to announce a partnership with Cerebras, a rival it has spent years t"
     },
     {
-     "titre": "3 things to watch as Nvidia's Jensen Huang testifies before Congress",
+     "titre": "Nvidia can't have it both ways: Fmr. Trump official weighs in on Jensen Huang hearing",
      "source": "Yahoo Finance Video",
-     "date": "2026-11-30T15:27:27Z",
-     "url": "https://finance.yahoo.com/video/3-things-to-watch-as-nvidias-jensen-huang-testifies-before-congress-152727937.html",
-     "resume": "Yahoo Finance Executive Editor Brian Sozzi takes a closer look at what Jensen Huang's upcoming congressional testimonies could mean for Nvidia (NVDA) stock's resilience. "
+     "date": "2026-12-01T22:08:26Z",
+     "url": "https://finance.yahoo.com/video/nvidia-cant-have-it-both-ways-fmr-trump-official-weighs-in-on-jensen-huang-hearing-220826795.html",
+     "resume": "The Kissel Group CEO Mary Kissel joins Deirdre Bosa for a conversation about why Nvidia (NVDA) may not have had various measures in place to enforce export controls and indirect chip sales to China.\n\nKissel was the senior adviser to the Secretary of State under President Trump's "
+    },
+    {
+     "titre": "Nvidia plays nice: A closer look at the Cerebras deal, Jensen Huang, & more",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-01T21:33:46Z",
+     "url": "https://finance.yahoo.com/video/nvidia-plays-nice-a-closer-look-at-the-cerebras-deal-jensen-huang--more-213346108.html",
+     "resume": "Deirdre Bosa takes a closer look at how Nvidia (NVDA) CEO Jensen Huang's approach to lawmakers and chip competitors is shifting now that he's under the microscope."
     }
    ]
   },
@@ -7533,23 +7533,23 @@
    "sym": "ANT",
    "nom": "Anthropic",
    "ticker": "ANT",
-   "date": "2026-11-30",
-   "prix": 100.63,
-   "var1j": 9.52,
-   "var1s": 13.18,
+   "date": "2026-12-01",
+   "prix": 110.76,
+   "var1j": 4.05,
+   "var1s": 26.38,
    "var1m": null,
    "var3m": null,
    "var1a": null,
    "sma20": null,
    "sma50": null,
    "sma200": null,
-   "rsi": 17.4,
+   "rsi": 25.0,
    "tendance": "neutre",
    "support": 73.85,
    "resistance": 115.1,
    "plusBas52s": 73.85,
    "plusHaut52s": 115.1,
-   "volatilite20j": 128.0,
+   "volatilite20j": 140.8,
    "closes": [
     [
      "2026-11-19",
@@ -7577,51 +7577,55 @@
     ],
     [
      "2026-11-30",
-     100.63
+     106.45
+    ],
+    [
+     "2026-12-01",
+     110.76
     ]
    ],
    "fondamentaux": {
     "nomComplet": "Anthropic, PBC",
     "secteur": "Technology",
     "pays": "United States",
-    "perPrevu": 196.4,
+    "perPrevu": 222.0,
     "rendementDiv": 0.0,
-    "capitalisation": 1345085243392.0,
-    "objectifAnalystes": 136.33,
-    "objectifBas": 92.0,
+    "capitalisation": 1480489435136.0,
+    "objectifAnalystes": 131.09,
+    "objectifBas": 90.0,
     "objectifHaut": 300.0,
-    "avisAnalystes": "strong_buy",
-    "nbAnalystes": 14.0,
+    "avisAnalystes": "buy",
+    "nbAnalystes": 17.0,
     "description": "Anthropic, PBC develops and maintains advanced artificial intelligence (AI) models in the United States and internationally. The company's Claude Platform lets developers and businesses build, manage, and deploy agentic AI applications on infrastructure. Its direct applications and integrations include Claude Code, a coding agent that handles multi-step software development tasks; Claude Cowork, a"
    },
    "actus": [
     {
-     "titre": "Anthropic delays training of its latest model for 6 weeks as part of safety push",
-     "source": "Yahoo Finance",
-     "date": "2026-11-30T16:07:51Z",
-     "url": "https://finance.yahoo.com/technology/article/anthropic-delays-training-of-its-latest-model-for-6-weeks-as-part-of-safety-push-160751461.html",
-     "resume": "Anthropic will delay training next frontier model for six weeks."
+     "titre": "Nvidia is playing nice with Washington: Microsoft shows the risk",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-01T22:22:50Z",
+     "url": "https://finance.yahoo.com/video/nvidia-is-playing-nice-with-washington-microsoft-shows-the-risk-222250211.html",
+     "resume": "While Jensen Huang apologizes to lawmakers on Capitol Hill, Nvidia is doing something it rarely does: playing nice. For the first time since 2009, Huang skipped the GTC stage, and the company used the spotlight to announce a partnership with Cerebras, a rival it has spent years t"
     },
     {
-     "titre": "Tech moves higher as Anthropic stock extends gains, Nvidia stock slips: AlphaCheck",
-     "source": "Yahoo Finance",
-     "date": "2026-11-30T14:45:23Z",
-     "url": "https://finance.yahoo.com/markets/article/tech-moves-higher-as-anthropic-extends-gains-nvdia-stock-slips-alphacheck-144523932.html",
-     "resume": "Stocks were on pace to extend gains on Monday following Friday's rally."
+     "titre": "Anthropic vs. OpenAI valuations: 'The market is going to demand some reality checks'",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-01T21:50:02Z",
+     "url": "https://finance.yahoo.com/video/anthropic-vs-openai-valuations-the-market-is-going-to-demand-some-reality-checks-215002716.html",
+     "resume": "Aswath Damodaran, professor at New York University's Stern School of Business, sits down with Deirdre Bosa to share his thoughts on Anthropic's (ANT) future valuation, OpenAI's (OPAI.PVT) path to going public, and more."
     },
     {
-     "titre": "Anthropic's stunning stock rebound is continuing",
-     "source": "Yahoo Finance",
-     "date": "2026-11-30T10:53:02Z",
-     "url": "https://finance.yahoo.com/markets/stocks/article/anthropics-stunning-stock-rebound-is-continuing-105302372.html",
-     "resume": "Anthropic's rally off the lows continues in a meaningful way."
+     "titre": "The dilemma behind OpenAI & Anthropic's AI slowdowns",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-01T18:57:51Z",
+     "url": "https://finance.yahoo.com/video/the-dilemma-behind-openai--anthropics-ai-slowdowns-185751245.html",
+     "resume": "\"In The Loop\" host Ejaaz Ahamadeen outlines some of the risks and implications of OpenAI's (OPAI.PVT) and Anthropic's (ANT) calls for AI slowdowns."
     },
     {
-     "titre": "Nvidia, the OpenAI crystal ball, and a curiously strong US consumer: What to watch this week",
-     "source": "Yahoo Finance",
-     "date": "2026-11-29T17:58:46Z",
-     "url": "https://finance.yahoo.com/technology/article/nvidia-the-openai-crystal-ball-and-a-curiously-strong-us-consumer-what-to-watch-this-week-175846096.html",
-     "resume": "After a whirlwind week, a five-day stretch headlined by Friday's jobs report should prove a bit calmer for investors."
+     "titre": "AI is advancing faster than safety measures can keep up",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-01T18:19:57Z",
+     "url": "https://finance.yahoo.com/video/ai-is-advancing-faster-than-safety-measures-can-keep-up-181957794.html",
+     "resume": "In the Loop host Ejazz Ahamadeen breaks down why growing concerns around AI safety should be taken seriously. Ahamadeen examines Anthropic (ANT) CEO Dario Amodei's decision to delay training the company's latest AI model by six weeks to strengthen its security, highlighting the g"
     }
    ]
   },
@@ -7629,29 +7633,25 @@
    "sym": "BTC",
    "nom": "Bitcoin",
    "ticker": "BTC-USD",
-   "date": "2026-11-30",
-   "prix": 58878.4492,
-   "var1j": -1.8,
-   "var1s": -2.48,
-   "var1m": -21.73,
-   "var3m": -29.49,
-   "var1a": -16.97,
-   "sma20": 62877.0533,
-   "sma50": 72822.7743,
-   "sma200": 71497.6957,
-   "rsi": 27.0,
+   "date": "2026-12-01",
+   "prix": 59627.9414,
+   "var1j": 0.16,
+   "var1s": -1.43,
+   "var1m": -19.12,
+   "var3m": -28.69,
+   "var1a": -15.44,
+   "sma20": 62193.0875,
+   "sma50": 72393.2261,
+   "sma200": 71403.7931,
+   "rsi": 28.7,
    "tendance": "baissiere",
    "support": 55149.5664,
-   "resistance": 74703.4531,
+   "resistance": 74115.2188,
    "plusBas52s": 55149.5664,
    "plusHaut52s": 87363.7578,
-   "volatilite20j": 37.5,
+   "volatilite20j": 37.3,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-02-04",
-     73019.7031
-    ],
     [
      "2026-02-05",
      62702.0977
@@ -8846,37 +8846,41 @@
     ],
     [
      "2026-11-30",
-     58878.4492
+     59535.6602
+    ],
+    [
+     "2026-12-01",
+     59627.9414
     ]
    ],
    "actus": [
     {
-     "titre": "Michael Saylor's Strategy buys $71.5M in bitcoin this week",
-     "source": "Yahoo Finance Video",
-     "date": "2026-11-30T16:31:35Z",
-     "url": "https://finance.yahoo.com/video/michael-saylors-strategy-buys-715m-in-bitcoin-this-week-163135489.html",
-     "resume": "Scott Melker takes a closer look at Strategy's (MSTR) latest bitcoin (BTC-USD) holdings update.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
+     "titre": "Bitcoin's bear market is now the longest ever — and by far the shallowest",
+     "source": "Yahoo Finance",
+     "date": "2026-12-01T15:41:03Z",
+     "url": "https://finance.yahoo.com/markets/article/bitcoins-bear-market-is-now-the-longest-ever--and-by-far-the-shallowest-154103549.html",
+     "resume": "The longest crypto winter on record has also been unusually mild, and it's testing Strategy's bitcoin bet."
     },
     {
-     "titre": "Bitcoin is on track for its worst month since June 2022",
+     "titre": "Trump Media borrowed against bitcoin to pay off its bitcoin debt",
      "source": "Yahoo Finance Video",
-     "date": "2026-11-30T16:25:23Z",
-     "url": "https://finance.yahoo.com/video/bitcoin-is-on-track-for-its-worst-month-since-june-2022-162523643.html",
-     "resume": "Scott Melker discusses bitcoin's (BTC-USD) price action over the month of November.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
+     "date": "2026-12-01T17:04:58Z",
+     "url": "https://finance.yahoo.com/video/trump-media-borrowed-against-bitcoin-to-pay-off-its-bitcoin-debt-170458773.html",
+     "resume": "Trump Media took a $450M loan against its bitcoin to retire the notes it originally borrowed to buy that bitcoin, World Liberty Financial is dumping assets at a 50% haircut to repay loans it took from itself, and Galaxy is stepping in with a $103M bailout of Sky tokens. Plus, why"
     },
     {
-     "titre": "Cyber Monday and the fight inside the White House over Nvidia",
-     "source": "Yahoo Finance Video",
-     "date": "2026-11-30T14:57:28Z",
-     "url": "https://finance.yahoo.com/video/cyber-monday-and-the-fight-inside-the-white-house-over-nvidia-145728103.html",
-     "resume": "The 8:30 hosts Julie Hyman, Jake Conley, and Pras Subramanian discuss reports of a rift inside the White House over Jensen Huang's reinstatement, with Secretary of State Marco Rubio reportedly learning of it from Nvidia's press release, and the succession questions Huang will fac"
+     "titre": "Crypto breathes a sigh of relief after Anthropic's encryption disclosure",
+     "source": "Yahoo Finance",
+     "date": "2026-12-01T16:05:20Z",
+     "url": "https://finance.yahoo.com/markets/crypto/article/crypto-breathes-a-sigh-of-relief-after-anthropics-encryption-disclosure-160520628.html",
+     "resume": "Bitcoin climbed back above $60,000 early Tuesday after AI giant Anthropic said its latest research into cryptography posed no immediate threat to real-world security systems."
     },
     {
-     "titre": "Core Scientific Lands $1.125B Loan to Expand AI Data Center Business",
-     "source": "CryptoProwl",
-     "date": "2026-11-30T16:43:00Z",
-     "url": "https://www.cryptoprowl.com/releases/core-scientific-lands-1125b-loan-to-expand-ai-data-center-business-8141",
-     "resume": "Core Scientific (NASDAQ: $CORZ) has secured a $1.125 billion loan to finance the expansion of its AI data center bu..."
+     "titre": "AI may have found a crack in quantum-proof encryption",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-01T12:00:00Z",
+     "url": "https://finance.yahoo.com/video/ai-may-found-crack-quantum-120000638.html",
+     "resume": "A rumor that an AI lab had broken RSA spread over Thanksgiving week, but the reported result targets something else: the lattice math behind post-quantum encryption. Host Ejaaz Ahamadeen breaks down how encryption works, why quantum computers threaten it, why our security was onl"
     }
    ]
   },
@@ -8884,29 +8888,25 @@
    "sym": "ETH",
    "nom": "Ethereum",
    "ticker": "ETH-USD",
-   "date": "2026-11-30",
-   "prix": 1634.5699,
-   "var1j": -1.21,
-   "var1s": -3.32,
-   "var1m": -23.31,
-   "var3m": -39.21,
-   "var1a": -24.05,
-   "sma20": 1758.0576,
-   "sma50": 2099.1799,
-   "sma200": 2096.8464,
-   "rsi": 27.4,
+   "date": "2026-12-01",
+   "prix": 1661.28,
+   "var1j": -0.11,
+   "var1s": -1.57,
+   "var1m": -18.97,
+   "var3m": -37.94,
+   "var1a": -22.94,
+   "sma20": 1739.7531,
+   "sma50": 2084.0884,
+   "sma200": 2094.1787,
+   "rsi": 29.6,
    "tendance": "baissiere",
    "support": 1538.6019,
-   "resistance": 2100.6106,
+   "resistance": 2063.394,
    "plusBas52s": 1506.5057,
    "plusHaut52s": 2805.499,
-   "volatilite20j": 48.9,
+   "volatilite20j": 49.1,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-02-04",
-     2143.5042
-    ],
     [
      "2026-02-05",
      1821.6831
@@ -10101,37 +10101,41 @@
     ],
     [
      "2026-11-30",
-     1634.5699
+     1663.0746
+    ],
+    [
+     "2026-12-01",
+     1661.28
     ]
    ],
    "actus": [
     {
-     "titre": "World Liberty Financial crashes while project defends its loan",
-     "source": "Yahoo Finance Video",
-     "date": "2026-11-30T16:31:40Z",
-     "url": "https://finance.yahoo.com/video/world-liberty-financial-crashes-while-project-defends-its-loan-163140140.html",
-     "resume": "Scott Melker discusses the recent plunge experienced by the Trump family-backed World Liberty Financial token (WLFI33251-USD), leading to its stablecoin briefly decoupling from its US dollar peg.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your da"
+     "titre": "Coinbase Says Anthropic's Quantum Research Leaves Bitcoin and Ethereum Security Intact",
+     "source": "CryptoProwl",
+     "date": "2026-12-01T23:24:00Z",
+     "url": "https://www.cryptoprowl.com/releases/coinbase-says-anthropics-quantum-research-leaves-bitcoin-and-ethereum-security-intact-8170",
+     "resume": "Coinbase (NASDAQ: $COIN) said Tuesday that new quantum computing research released by Anthropic poses no threat to ..."
     },
     {
-     "titre": "Cyber Monday and the fight inside the White House over Nvidia",
-     "source": "Yahoo Finance Video",
-     "date": "2026-11-30T14:57:28Z",
-     "url": "https://finance.yahoo.com/video/cyber-monday-and-the-fight-inside-the-white-house-over-nvidia-145728103.html",
-     "resume": "The 8:30 hosts Julie Hyman, Jake Conley, and Pras Subramanian discuss reports of a rift inside the White House over Jensen Huang's reinstatement, with Secretary of State Marco Rubio reportedly learning of it from Nvidia's press release, and the succession questions Huang will fac"
+     "titre": "Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner?",
+     "source": "Motley Fool",
+     "date": "2026-12-01T22:29:25Z",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/",
+     "resume": "Bitcoin reclaimed $60,000 as cryptocurrencies rebounded from November's steep sell-off."
     },
     {
-     "titre": "Before the bell: Bitcoin is having its worst month since 2022",
-     "source": "TheStreet",
-     "date": "2026-11-30T16:37:48Z",
-     "url": "https://www.thestreet.com/crypto/markets/before-the-bell-bitcoin-is-having-its-worst-month-since-2022",
-     "resume": "November has one session left, and the damage isn’t only on the chart."
+     "titre": "Algorand Price Turns Bullish After Key Ecosystem Changes",
+     "source": "BeInCrypto",
+     "date": "2026-12-01T19:53:34Z",
+     "url": "https://beincrypto.com/algorand-algo-rises-evm-ecosystem/",
+     "resume": "ALGO rose 4% after Algorand opened its network to the EVM ecosystem. Here is what the new tools mean for users."
     },
     {
-     "titre": "Bitmine’s Holdings Fall for an Eighth Straight Week, to $10.9 Billion, as Ether Slides",
-     "source": "Unchained",
-     "date": "2026-11-30T15:31:20Z",
-     "url": "https://unchainedcrypto.com/bitmines-holdings-fall-for-an-eighth-straight-week-to-10-9-billion-as-ether-slides/",
-     "resume": "The Tom Lee-chaired firm added 7,640 ETH last week and now owns 4.98% of ether’s supply, about 21,800 ETH short of its 5% goal."
+     "titre": "ETHBEAT Launches a Liquid Staking Risk Dashboard",
+     "source": "Bankless",
+     "date": "2026-12-01T19:04:02Z",
+     "url": "https://www.bankless.com/read/news/ethbeat-launches-a-liquid-staking-risk-dashboard",
+     "resume": "The onchain risk tracker formerly known as L2BEAT now grades who you’re trusting with your staked ETH."
     }
    ]
   },
@@ -10139,29 +10143,25 @@
    "sym": "SOL",
    "nom": "Solana",
    "ticker": "SOL-USD",
-   "date": "2026-11-30",
-   "prix": 70.85,
-   "var1j": -0.69,
-   "var1s": 0.65,
-   "var1m": -18.14,
-   "var3m": -40.38,
-   "var1a": -22.5,
-   "sma20": 72.7971,
-   "sma50": 88.1645,
-   "sma200": 87.4338,
-   "rsi": 34.4,
+   "date": "2026-12-01",
+   "prix": 72.41,
+   "var1j": -0.08,
+   "var1s": 2.08,
+   "var1m": -13.03,
+   "var3m": -39.18,
+   "var1a": -20.27,
+   "sma20": 72.3325,
+   "sma50": 87.5339,
+   "sma200": 87.3579,
+   "rsi": 38.2,
    "tendance": "baissiere",
    "support": 65.2031,
-   "resistance": 85.6017,
+   "resistance": 83.6991,
    "plusBas52s": 60.4147,
    "plusHaut52s": 124.6174,
-   "volatilite20j": 54.2,
+   "volatilite20j": 54.8,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-02-04",
-     92.0293
-    ],
     [
      "2026-02-05",
      78.1874
@@ -11356,37 +11356,41 @@
     ],
     [
      "2026-11-30",
-     70.85
+     72.4694
+    ],
+    [
+     "2026-12-01",
+     72.41
     ]
    ],
    "actus": [
     {
-     "titre": "Franklin Templeton just updated its crypto ETF. Here's what you should know.",
-     "source": "Yahoo Finance Video",
-     "date": "2026-11-27T17:30:00Z",
-     "url": "https://finance.yahoo.com/video/franklin-templeton-just-updated-crypto-173000925.html",
-     "resume": "Scott Melker explains why Franklin Templeton (BEN) just added Hyperliquid (HYPE32196-USD) to its crypto exchange-traded fund (ETF), which holds coins such as bitcoin (BTC-USD), ether (ETH-USD), solana (SOL-USD), XRP (XRP), and more.\n\n\"The Daily Wolf with Scott Melker\" airs every "
+     "titre": "Crypto Market Today, Dec. 1: Bitcoin, Ethereum, and Solana Rally to Start December. Is Crypto Finally Turning a Corner?",
+     "source": "Motley Fool",
+     "date": "2026-12-01T22:29:25Z",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/crypto-market-today-dec-1-bitcoin-ethereum-and-solana-rally-to-start-december-is-crypto-finally-turning-a-corner/",
+     "resume": "Bitcoin reclaimed $60,000 as cryptocurrencies rebounded from November's steep sell-off."
     },
     {
-     "titre": "Solana Price Prediction: $70 Support Holds as Technical Rebound Signals Appear",
-     "source": "FX Empire",
-     "date": "2026-11-27T13:49:33Z",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/solana-price-prediction-70-support-134933433.html",
-     "resume": "Solana holds $70 support, hinting at a technical rebound. However, weak sentiment and on-chain data suggest caution as mid-term outlook remains bearish."
+     "titre": "Payward director says tokenized stocks should earn yield and work as margin",
+     "source": "TheStreet",
+     "date": "2026-12-01T21:48:19Z",
+     "url": "https://www.thestreet.com/crypto/markets/payward-director-says-tokenized-stocks-should-earn-yield-and-work-as-margin-",
+     "resume": "Andrew Price says xStocks holders can earn yield or post the tokens as margin, though the product is not offered to investors in the U.S. or the U.K."
     },
     {
-     "titre": "Korea pulls the plug on crypto barons' grip over exchanges",
-     "source": "IntelliNews",
-     "date": "2026-11-27T00:06:26Z",
-     "url": "http://www.intellinews.com/korea-pulls-the-plug-on-crypto-barons-grip-over-exchanges-488533/",
-     "resume": "IntelliNews summary: Banks must jointly own more than half of an issuer, but a fintech can be the largest shareholder; issuers need KRW5bn ($3. 7mn) of capital and full reserves."
+     "titre": "Solana Meme Coin Creator Made $2 Million. Buyers Paid the Price",
+     "source": "BeInCrypto",
+     "date": "2026-12-01T12:34:10Z",
+     "url": "https://beincrypto.com/crypto-developer-2-million-two-days-solana-meme-coins/",
+     "resume": "A Solana developer made $2 million in two days by launching meme coins on Pump.fun. Here is the exact strategy."
     },
     {
-     "titre": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-     "source": "decrypt",
-     "date": "2026-11-26T14:01:02Z",
-     "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
-     "resume": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network."
+     "titre": "Bitcoin ETFs Lost a Record $6.2 Billion: Which Two Altcoins Escaped?",
+     "source": "BeInCrypto",
+     "date": "2026-12-01T07:38:36Z",
+     "url": "https://beincrypto.com/near-hbar-etfs-bitcoin-record-outflows/",
+     "resume": "The NEAR ETF and HBAR ETF drew net inflows in November, while US spot Bitcoin ETF outflows hit a monthly record."
     }
    ]
   }
@@ -11419,63 +11423,63 @@
    "sym": "SP500",
    "nom": "S&P 500",
    "ticker": "^GSPC",
-   "date": "2026-11-30",
-   "prix": 7336.0801,
-   "var1j": 0.53,
-   "var1s": 6.16,
-   "var1m": -4.98,
-   "var3m": -4.55,
-   "var1a": 7.68,
-   "sma20": 7389.7715,
-   "sma50": 7589.433,
-   "sma200": 7356.7876,
-   "rsi": 46.5,
-   "tendance": "baissiere",
+   "date": "2026-12-01",
+   "prix": 7404.2002,
+   "var1j": 0.81,
+   "var1s": 2.31,
+   "var1m": -2.32,
+   "var3m": -2.98,
+   "var1a": 8.1,
+   "sma20": 7383.344,
+   "sma50": 7582.396,
+   "sma200": 7359.671,
+   "rsi": 49.4,
+   "tendance": "neutre",
    "support": 6882.6602,
    "resistance": 7715.5698,
    "plusBas52s": 6316.9102,
    "plusHaut52s": 7844.52,
-   "volatilite20j": 32.0,
+   "volatilite20j": 32.2,
    "sma50Pente": "baisse"
   },
   "NASDAQ": {
    "sym": "NASDAQ",
    "nom": "Nasdaq",
    "ticker": "^IXIC",
-   "date": "2026-11-30",
-   "prix": 24385.7969,
-   "var1j": 1.06,
-   "var1s": 7.82,
-   "var1m": -6.87,
-   "var3m": -7.53,
-   "var1a": 5.04,
-   "sma20": 24557.1983,
-   "sma50": 25890.1789,
-   "sma200": 25181.9056,
-   "rsi": 46.1,
+   "date": "2026-12-01",
+   "prix": 24800.0469,
+   "var1j": 1.31,
+   "var1s": 2.95,
+   "var1m": -2.5,
+   "var3m": -4.98,
+   "var1a": 6.14,
+   "sma20": 24543.6559,
+   "sma50": 25845.6063,
+   "sma200": 25193.6395,
+   "rsi": 49.7,
    "tendance": "baissiere",
    "support": 22513.0098,
    "resistance": 26048.8301,
    "plusBas52s": 20690.25,
    "plusHaut52s": 27722.75,
-   "volatilite20j": 42.8,
+   "volatilite20j": 43.1,
    "sma50Pente": "baisse"
   },
   "DOW": {
    "sym": "DOW",
    "nom": "Dow Jones",
    "ticker": "^DJI",
-   "date": "2026-11-30",
-   "prix": 50822.5508,
-   "var1j": 0.09,
-   "var1s": 5.56,
-   "var1m": -2.9,
-   "var3m": -4.44,
-   "var1a": 7.16,
-   "sma20": 51144.649,
-   "sma50": 51544.8566,
-   "sma200": 50783.3159,
-   "rsi": 48.1,
+   "date": "2026-12-01",
+   "prix": 50935.3281,
+   "var1j": 0.22,
+   "var1s": 2.7,
+   "var1m": -1.61,
+   "var3m": -3.47,
+   "var1a": 6.75,
+   "sma20": 51092.2754,
+   "sma50": 51522.6102,
+   "sma200": 50790.4938,
+   "rsi": 48.9,
    "tendance": "neutre",
    "support": 47998.8594,
    "resistance": 53710.6094,
@@ -11488,82 +11492,78 @@
    "sym": "VIX",
    "nom": "VIX (peur des marchés US)",
    "ticker": "^VIX",
-   "date": "2026-11-30",
-   "prix": 23.06,
-   "var1j": -3.15,
-   "var1s": -13.37,
-   "var1m": 18.74,
-   "var3m": 51.71,
-   "var1a": 39.0,
-   "sma20": 23.9165,
-   "sma50": 19.5914,
-   "sma200": 18.8499,
-   "rsi": 50.0,
-   "tendance": "haussiere",
+   "date": "2026-12-01",
+   "prix": 19.26,
+   "var1j": -12.3,
+   "var1s": -26.93,
+   "var1m": -8.94,
+   "var3m": 34.5,
+   "var1a": 19.78,
+   "sma20": 23.783,
+   "sma50": 19.6704,
+   "sma200": 18.8396,
+   "rsi": 44.9,
+   "tendance": "neutre",
    "support": 15.39,
    "resistance": 40.03,
    "plusBas52s": 13.38,
    "plusHaut52s": 40.03,
-   "volatilite20j": 330.2,
+   "volatilite20j": 335.3,
    "sma50Pente": "monte"
   },
   "US10Y": {
    "sym": "US10Y",
    "nom": "Taux US 10 ans",
    "ticker": "^TNX",
-   "date": "2026-11-30",
-   "prix": 4.976,
-   "var1j": 0.81,
-   "var1s": 1.3,
-   "var1m": -0.26,
-   "var3m": 4.58,
-   "var1a": 24.46,
-   "sma20": 4.9687,
-   "sma50": 5.0703,
-   "sma200": 4.6217,
-   "rsi": 48.8,
+   "date": "2026-12-01",
+   "prix": 5.054,
+   "var1j": 2.66,
+   "var1s": 2.77,
+   "var1m": 2.54,
+   "var3m": 5.38,
+   "var1a": 25.82,
+   "sma20": 4.974,
+   "sma50": 5.0711,
+   "sma200": 4.6264,
+   "rsi": 54.6,
    "tendance": "neutre",
    "support": 4.801,
    "resistance": 5.174,
    "plusBas52s": 3.956,
    "plusHaut52s": 5.364,
-   "volatilite20j": 20.1,
+   "volatilite20j": 21.8,
    "sma50Pente": "monte"
   },
   "EURUSD": {
    "sym": "EURUSD",
    "nom": "Euro / dollar",
    "ticker": "EURUSD=X",
-   "date": "2026-11-30",
-   "prix": 1.0871,
-   "var1j": -0.92,
-   "var1s": -0.92,
-   "var1m": -2.79,
-   "var3m": -6.25,
-   "var1a": -6.62,
-   "sma20": 1.1058,
-   "sma50": 1.1175,
-   "sma200": 1.148,
-   "rsi": 27.1,
+   "date": "2026-12-01",
+   "prix": 1.0862,
+   "var1j": -0.65,
+   "var1s": -0.42,
+   "var1m": -2.64,
+   "var3m": -6.24,
+   "var1a": -6.59,
+   "sma20": 1.1045,
+   "sma50": 1.1164,
+   "sma200": 1.1475,
+   "rsi": 26.4,
    "tendance": "baissiere",
-   "support": 1.0867,
+   "support": 1.086,
    "resistance": 1.1275,
-   "plusBas52s": 1.0867,
+   "plusBas52s": 1.086,
    "plusHaut52s": 1.2024,
-   "volatilite20j": 6.6,
+   "volatilite20j": 6.0,
    "sma50Pente": "baisse"
   }
  },
  "erreurs": {},
  "peurAvidite": {
-  "valeur": 19,
+  "valeur": 12,
   "label": "Extreme Fear",
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "historique": [
-   [
-    "2026-11-01",
-    34
-   ],
    [
     "2026-11-02",
     37
@@ -11679,6 +11679,10 @@
    [
     "2026-11-30",
     19
+   ],
+   [
+    "2026-12-01",
+    12
    ]
   ],
   "source": "alternative.me (Crypto Fear & Greed Index)"
