@@ -1,34 +1,30 @@
 {
- "majLe": "2026-12-03T05:06:42+00:00",
+ "majLe": "2026-12-04T06:00:11+00:00",
  "source": "OpenBB (yfinance)",
  "valeurs": {
   "DCAM": {
    "sym": "DCAM",
    "nom": "Amundi PEA Monde (MSCI World)",
    "ticker": "DCAM.PA",
-   "date": "2026-12-01",
-   "prix": 6.306,
-   "var1j": 1.07,
-   "var1s": 4.25,
-   "var1m": 0.03,
-   "var3m": 1.71,
-   "var1a": 16.63,
-   "sma20": 6.1982,
-   "sma50": 6.2755,
-   "sma200": 5.9752,
-   "rsi": 54.9,
+   "date": "2026-12-02",
+   "prix": 6.332,
+   "var1j": 0.41,
+   "var1s": 6.69,
+   "var1m": 1.2,
+   "var3m": 2.41,
+   "var1a": 16.68,
+   "sma20": 6.1981,
+   "sma50": 6.2769,
+   "sma200": 5.9792,
+   "rsi": 56.1,
    "tendance": "neutre",
    "support": 5.918,
    "resistance": 6.399,
    "plusBas52s": 5.2,
    "plusHaut52s": 6.425,
-   "volatilite20j": 26.7,
+   "volatilite20j": 26.3,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-09-30",
-     5.214
-    ],
     [
      "2025-10-01",
      5.25
@@ -1224,11 +1220,15 @@
     [
      "2026-12-01",
      6.306
+    ],
+    [
+     "2026-12-02",
+     6.332
     ]
    ],
    "fondamentaux": {
     "nomComplet": "Amundi PEA Monde (MSCI World) UCITS ETF",
-    "per": 21.7,
+    "per": 21.8,
     "rendementDiv": 0.0
    },
    "actus": []
@@ -1237,29 +1237,25 @@
    "sym": "PSP5",
    "nom": "Amundi PEA S&P 500 Screened",
    "ticker": "PSP5.PA",
-   "date": "2026-12-01",
-   "prix": 59.96,
-   "var1j": 1.03,
-   "var1s": 4.37,
-   "var1m": 0.07,
-   "var3m": 2.41,
-   "var1a": 16.77,
-   "sma20": 58.847,
-   "sma50": 59.7722,
-   "sma200": 56.4755,
-   "rsi": 54.6,
+   "date": "2026-12-02",
+   "prix": 60.11,
+   "var1j": 0.25,
+   "var1s": 6.88,
+   "var1m": 1.06,
+   "var3m": 3.12,
+   "var1a": 16.54,
+   "sma20": 58.843,
+   "sma50": 59.7828,
+   "sma200": 56.5202,
+   "rsi": 55.2,
    "tendance": "neutre",
    "support": 56.01,
    "resistance": 60.85,
    "plusBas52s": 48.555,
    "plusHaut52s": 61.56,
-   "volatilite20j": 29.9,
+   "volatilite20j": 29.6,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-09-30",
-     49.49
-    ],
     [
      "2025-10-01",
      49.787
@@ -2455,11 +2451,15 @@
     [
      "2026-12-01",
      59.96
+    ],
+    [
+     "2026-12-02",
+     60.11
     ]
    ],
    "fondamentaux": {
     "nomComplet": "Amundi PEA S&P 500 UCITS ETF Acc",
-    "per": 23.6,
+    "per": 23.7,
     "rendementDiv": 0.0,
     "frais": 0.12
    },
@@ -2469,29 +2469,25 @@
    "sym": "SU",
    "nom": "Schneider Electric",
    "ticker": "SU.PA",
-   "date": "2026-12-01",
-   "prix": 230.2,
-   "var1j": 2.15,
-   "var1s": 1.81,
-   "var1m": -4.26,
-   "var3m": -19.89,
-   "var1a": -3.09,
-   "sma20": 231.9975,
-   "sma50": 250.248,
-   "sma200": 267.0908,
-   "rsi": 45.5,
+   "date": "2026-12-02",
+   "prix": 232.95,
+   "var1j": 1.19,
+   "var1s": 7.52,
+   "var1m": -2.84,
+   "var3m": -19.11,
+   "var1a": -1.08,
+   "sma20": 232.0675,
+   "sma50": 249.04,
+   "sma200": 266.946,
+   "rsi": 47.8,
    "tendance": "baissiere",
    "support": 215.5,
    "resistance": 246.3,
    "plusBas52s": 215.5,
    "plusHaut52s": 312.3,
-   "volatilite20j": 38.9,
+   "volatilite20j": 37.2,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-09-30",
-     237.6
-    ],
     [
      "2025-10-01",
      244.85
@@ -3687,24 +3683,42 @@
     [
      "2026-12-01",
      230.2
+    ],
+    [
+     "2026-12-02",
+     232.95
     ]
    ],
    "fondamentaux": {
     "nomComplet": "Schneider Electric S.E.",
     "secteur": "Industrials",
     "pays": "France",
-    "per": 27.4,
-    "perPrevu": 18.5,
-    "rendementDiv": 1.82,
-    "capitalisation": 136889139200.0,
-    "objectifAnalystes": 323.22,
-    "objectifBas": 249.95,
+    "per": 28.6,
+    "perPrevu": 18.9,
+    "rendementDiv": 1.8,
+    "capitalisation": 139797921792.0,
+    "objectifAnalystes": 320.18,
+    "objectifBas": 240.0,
     "objectifHaut": 370.0,
     "avisAnalystes": "buy",
     "nbAnalystes": 23.0,
     "description": "Schneider Electric S.E. engages in the energy management and industrial automation businesses worldwide. The company offers inverters, mounting frames, solar panels, other solar equipment, wind farm microgrid, and others; building management systems; power metering systems for buildings; smart monitoring and regulation of electricity or heat in buildings, such as thermostats and controls for light"
    },
    "actus": [
+    {
+     "titre": "Water Technology Expansion Might Change The Case For Investing In Veolia (ENXTPA:VIE)",
+     "source": "Simply Wall St.",
+     "date": "2026-12-03T19:08:42Z",
+     "url": "https://finance.yahoo.com/technology/articles/water-technology-expansion-might-change-190842438.html",
+     "resume": "Schneider Electric and Veolia Environnement recently agreed a collaboration on liquid cooled data centers and proactive fluid management, while Veolia also advanced its water technology expansion through a 90% stake in Chinese membrane producer N Tech and targeted growth in micro"
+    },
+    {
+     "titre": "Europe's STOXX 600 ends slightly higher as defence, tech offset financials' slide",
+     "source": "Reuters",
+     "date": "2026-12-03T17:49:34Z",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-gain-industrials-tech-082811434.html",
+     "resume": "By Anjana Jayakrishnan Nair, Purvi Agarwal and Anand Gopal R Dec 3 (Reuters) - European shares closed a touch higher on Thursday as gains in defence and AI stocks outweighed weakness in financials,"
+    },
     {
      "titre": "AMD makes a major move in its battle with Nvidia",
      "source": "GuruFocus.com",
@@ -3718,20 +3732,6 @@
      "date": "2026-12-02T01:16:46Z",
      "url": "https://finance.yahoo.com/energy/articles/nestl-swx-nesn-standardizing-energy-011646552.html",
      "resume": "Nestlé (SWX:NESN) is partnering with Schneider Electric to standardize energy management across its global factory network. The collaboration focuses on rolling out energy-monitoring systems and efficiency tools that build on an initial factory pilot. Pilot site results include t"
-    },
-    {
-     "titre": "Schneider Electric and Nestlé Launch Factory Energy Efficiency Project Following Pilot Delivering Up to 50% Energy Savings",
-     "source": "InvestorsHub",
-     "date": "2026-11-30T15:39:24Z",
-     "url": "https://investorshub.advfn.com/market-news/article/40914/schneider-electric-and-nestle-launch-factory-energy-efficiency-project-following-pilot-delivering-up-to-50-energy-savings",
-     "resume": "Schneider Electric (NYSE:SNDR) and Nestlé announced a collaboration to standardise and optimise air handling unit (AHU) performance across Nestlé’s global manufacturing network, following a pilot project that delivered energy savings of up to 50% and an investment payback period "
-    },
-    {
-     "titre": "Schneider Electric Stock And Eurozone Exporters Facing The Next ECB Shift",
-     "source": "Simply Wall St.",
-     "date": "2026-11-27T12:12:40Z",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/schneider-electric-stock-eurozone-exporters-121240935.html",
-     "resume": "Eurozone exporters now sit at the crossroads of a fresh ECB era as Pablo Hernández de Cos prepares to take the helm. That policy mix of hawkish instincts with a history of favouring rate cuts in 2024 could reshape how large caps trade against the euro and bond yields. If you care"
     }
    ]
   },
@@ -3739,29 +3739,25 @@
    "sym": "BNP",
    "nom": "BNP Paribas",
    "ticker": "BNP.PA",
-   "date": "2026-12-01",
-   "prix": 92.76,
-   "var1j": 1.55,
-   "var1s": 2.75,
-   "var1m": 6.57,
-   "var3m": -10.93,
-   "var1a": 22.55,
-   "sma20": 92.5865,
-   "sma50": 91.3112,
-   "sma200": 95.4713,
-   "rsi": 53.3,
+   "date": "2026-12-02",
+   "prix": 94.41,
+   "var1j": 1.78,
+   "var1s": 7.02,
+   "var1m": 7.76,
+   "var3m": -9.69,
+   "var1a": 25.23,
+   "sma20": 92.722,
+   "sma50": 91.1954,
+   "sma200": 95.4697,
+   "rsi": 57.5,
    "tendance": "neutre",
    "support": 88.16,
    "resistance": 97.1,
-   "plusBas52s": 75.39,
+   "plusBas52s": 75.43,
    "plusHaut52s": 113.82,
-   "volatilite20j": 29.6,
+   "volatilite20j": 25.5,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-09-30",
-     77.33
-    ],
     [
      "2025-10-01",
      78.34
@@ -4957,16 +4953,20 @@
     [
      "2026-12-01",
      92.76
+    ],
+    [
+     "2026-12-02",
+     94.41
     ]
    ],
    "fondamentaux": {
     "nomComplet": "BNP Paribas SA",
     "secteur": "Financial Services",
     "pays": "France",
-    "per": 8.1,
-    "perPrevu": 7.3,
-    "rendementDiv": 6.25,
-    "capitalisation": 103473364992.0,
+    "per": 8.2,
+    "perPrevu": 7.2,
+    "rendementDiv": 6.14,
+    "capitalisation": 102475997184.0,
     "objectifAnalystes": 121.08,
     "objectifBas": 96.5,
     "objectifHaut": 142.0,
@@ -4975,6 +4975,13 @@
     "description": "BNP Paribas SA provides various banking and financial products and services in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. It operates through three divisions: Corporate & Institutional Banking; Commercial, Personal Banking & Services; and Investment & Protection Services. The Corporate & Institutional Banking division offers capital market, securities, financing, risk man"
    },
    "actus": [
+    {
+     "titre": "Portugal’s Caixa Geral enters bidding for BNP Paribas’s Cetelem unit - Bloomberg",
+     "source": "Investing.com",
+     "date": "2026-12-03T17:52:18Z",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/portugal-caixa-geral-enters-bidding-175218935.html",
+     "resume": "Investing.com -- Caixa Geral de Depósitos SA has entered the bidding for the Portuguese consumer-finance division of BNP Paribas SA (EPA:BNPP), setting up a cross-border contest for market share in the Iberian Peninsula, according to a report from Bloomberg. The state-owned bank,"
+    },
     {
      "titre": "Is DCC Energy (LSE:DCC) Below Fair Value During The Takeover Offer?",
      "source": "Simply Wall St.",
@@ -4995,13 +5002,6 @@
      "date": "2026-12-01T21:11:43Z",
      "url": "https://www.tikr.com/blog/dell-sees-nothing-that-suggests-server-memory-prices-will-fall-good-news-for-micron?ref=yahoofinance&tlnk=yf-261202-wff444v5",
      "resume": "Key TakeawaysMicron fell 11% on Nov. 24 after a BNP Paribas downgrade, the same day Dell’s Jeff Clarke said nothing suggests server memory prices will fall."
-    },
-    {
-     "titre": "Crux AI seeks to expand $22B AI chips loan to $29B - report",
-     "source": "Investing.com",
-     "date": "2026-11-30T19:44:00Z",
-     "url": "https://finance.yahoo.com/technology/ai/articles/crux-ai-seeks-expand-22b-194400328.html",
-     "resume": "Investing.com -- Crux AI, a cloud computing venture backed by Blackstone Inc. and Alphabet Inc., is in talks with banks to raise its existing loan by roughly 30%, seeking funds to purchase more artificial intelligence chips, Bloomberg reported Monday, citing people familiar with "
     }
    ]
   },
@@ -5009,29 +5009,25 @@
    "sym": "LVMH",
    "nom": "LVMH",
    "ticker": "MC.PA",
-   "date": "2026-12-01",
-   "prix": 398.0,
-   "var1j": 0.57,
-   "var1s": 0.84,
-   "var1m": 1.11,
-   "var3m": -7.67,
-   "var1a": -37.13,
-   "sma20": 399.3775,
-   "sma50": 392.998,
-   "sma200": 453.5717,
-   "rsi": 51.2,
+   "date": "2026-12-02",
+   "prix": 395.45,
+   "var1j": -0.64,
+   "var1s": 1.14,
+   "var1m": -1.51,
+   "var3m": -7.84,
+   "var1a": -37.04,
+   "sma20": 398.3375,
+   "sma50": 392.969,
+   "sma200": 452.7755,
+   "rsi": 49.2,
    "tendance": "neutre",
    "support": 379.35,
    "resistance": 431.15,
    "plusBas52s": 375.65,
    "plusHaut52s": 654.3,
-   "volatilite20j": 26.7,
+   "volatilite20j": 22.9,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-09-30",
-     520.5
-    ],
     [
      "2025-10-01",
      524.0
@@ -6227,16 +6223,20 @@
     [
      "2026-12-01",
      398.0
+    ],
+    [
+     "2026-12-02",
+     395.45
     ]
    ],
    "fondamentaux": {
     "nomComplet": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
     "secteur": "Consumer Cyclical",
     "pays": "France",
-    "per": 17.8,
-    "perPrevu": 16.5,
-    "rendementDiv": 3.27,
-    "capitalisation": 194019704832.0,
+    "per": 17.9,
+    "perPrevu": 16.7,
+    "rendementDiv": 3.29,
+    "capitalisation": 195663314944.0,
     "objectifAnalystes": 486.65,
     "objectifBas": 380.0,
     "objectifHaut": 590.0,
@@ -6279,29 +6279,25 @@
    "sym": "NVDA",
    "nom": "Nvidia",
    "ticker": "NVDA",
-   "date": "2026-12-02",
-   "prix": 151.72,
-   "var1j": -3.16,
-   "var1s": -2.36,
-   "var1m": -24.91,
-   "var3m": -32.39,
-   "var1a": -15.67,
-   "sma20": 161.6965,
-   "sma50": 197.9258,
-   "sma200": 202.2074,
-   "rsi": 39.7,
+   "date": "2026-12-03",
+   "prix": 150.57,
+   "var1j": -0.76,
+   "var1s": 0.85,
+   "var1m": -27.15,
+   "var3m": -34.09,
+   "var1a": -17.02,
+   "sma20": 159.2185,
+   "sma50": 196.427,
+   "sma200": 202.0204,
+   "rsi": 39.2,
    "tendance": "baissiere",
    "support": 124.5,
-   "resistance": 206.79,
+   "resistance": 196.25,
    "plusBas52s": 124.5,
    "plusHaut52s": 243.37,
-   "volatilite20j": 138.5,
+   "volatilite20j": 138.3,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-09-29",
-     181.85
-    ],
     [
      "2025-09-30",
      186.58
@@ -7485,16 +7481,20 @@
     [
      "2026-12-02",
      151.72
+    ],
+    [
+     "2026-12-03",
+     150.57
     ]
    ],
    "fondamentaux": {
     "nomComplet": "NVIDIA Corporation",
     "secteur": "Technology",
     "pays": "United States",
-    "per": 16.4,
+    "per": 16.2,
     "perPrevu": 9.1,
-    "rendementDiv": 0.33,
-    "capitalisation": 3663582724096.0,
+    "rendementDiv": 0.34,
+    "capitalisation": 3635813810176.0,
     "objectifAnalystes": 239.11,
     "objectifBas": 130.0,
     "objectifHaut": 369.0,
@@ -7504,32 +7504,32 @@
    },
    "actus": [
     {
-     "titre": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
+     "titre": "Nvidia admits its chips reach China: What that costs shareholders",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-03T22:13:02Z",
+     "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
+     "resume": "Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia chips are being smuggled into China. Deirdre Bosa explains why that admission means Washington is about to make tracking t"
+    },
+    {
+     "titre": "Why Trump is backing away from being Jensen Huang's political shield",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-03T22:00:24Z",
+     "url": "https://finance.yahoo.com/video/why-trump-is-backing-away-from-being-jensen-huangs-political-shield-220024450.html",
+     "resume": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nRobust.AI and Geometric Intelligence founder Gary Marcus sits down with Deirdre Bosa to take a closer look at President Trump's tone shift when "
+    },
+    {
+     "titre": "What to make of Jensen Huang's admission on Chinese smuggling",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-03T21:25:31Z",
+     "url": "https://finance.yahoo.com/video/what-to-make-of-jensen-huangs-admission-on-chinese-smuggling-212531744.html",
+     "resume": "Nvidia (NVDA) CEO Jensen Huang testified before the Senate Banking Committee on Thursday, defending the chipmaker's export compliance.\n\nDeirdre Bosa takes a closer look at Huang's public statement about computers loaded with Nvidia chips being smuggled into China."
+    },
+    {
+     "titre": "Nvidia says CEO Huang's testimony shows commitment to 'promote national security'",
      "source": "Yahoo Finance",
-     "date": "2026-12-03T03:11:14Z",
-     "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-commits-to-stopping-chip-smuggling-ahead-of-senate-testimony-031114430.html",
-     "resume": "Nvidia CEO Jensen Huang says the company is committed to stopping chip smuggling."
-    },
-    {
-     "titre": "Jensen Huang returns to offense ahead of his Senate testimony",
-     "source": "Yahoo Finance Video",
-     "date": "2026-12-02T22:16:27Z",
-     "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-     "resume": "Deirdre Bosa examines why Jensen Huang's unapologetic swagger is exactly what shareholders, the AI trade, and America's position in the race need, especially as Huawei and DeepSeek build a rival stack in China."
-    },
-    {
-     "titre": "Rental prices for Nvidia H100 and B200 chips are spiking this year, data shows",
-     "source": "Yahoo Finance Video",
-     "date": "2026-12-02T22:07:54Z",
-     "url": "https://finance.yahoo.com/video/rental-prices-for-nvidia-h100-and-b200-chips-are-spiking-this-year-data-shows-220754419.html",
-     "resume": "Silicon Data head of research Steve Hou sits down with Deirdre Bosa to discuss the rising cost of AI compute, especially when it comes to Nvidia (NVDA) chips."
-    },
-    {
-     "titre": "Jensen Huang gets his swagger back at Nvidia's GTC",
-     "source": "Yahoo Finance Video",
-     "date": "2026-12-02T21:36:47Z",
-     "url": "https://finance.yahoo.com/video/jensen-huang-gets-his-swagger-back-at-nvidias-gtc-213647600.html",
-     "resume": "Deirdre Bosa kicks off her Yahoo Finance show, Deirdre Bosa Live, with a look at Nvidia (NVDA) CEO Jensen Huang's renewed swagger following a surprise appearance at the company's GTC conference in Washington, D.C. After a turbulent few weeks for both Huang and the AI chip giant."
+     "date": "2026-12-03T21:18:08Z",
+     "url": "https://finance.yahoo.com/technology/article/nvidia-says-ceo-huangs-testimony-shows-commitment-to-promote-national-security-211808178.html",
+     "resume": "Nvidia says CEO Jensen Huang showed his commitment to national security during the his testimony before the Senate Banking Committee."
     }
    ]
   },
@@ -7537,23 +7537,23 @@
    "sym": "ANT",
    "nom": "Anthropic",
    "ticker": "ANT",
-   "date": "2026-12-02",
-   "prix": 111.78,
-   "var1j": 0.92,
-   "var1s": 36.47,
+   "date": "2026-12-03",
+   "prix": 121.04,
+   "var1j": 8.28,
+   "var1s": 46.2,
    "var1m": null,
    "var3m": null,
    "var1a": null,
    "sma20": null,
    "sma50": null,
    "sma200": null,
-   "rsi": 25.7,
+   "rsi": 32.5,
    "tendance": "neutre",
    "support": 73.85,
-   "resistance": 115.1,
+   "resistance": 123.2,
    "plusBas52s": 73.85,
-   "plusHaut52s": 115.1,
-   "volatilite20j": 130.6,
+   "plusHaut52s": 123.2,
+   "volatilite20j": 126.5,
    "closes": [
     [
      "2026-11-19",
@@ -7590,15 +7590,19 @@
     [
      "2026-12-02",
      111.78
+    ],
+    [
+     "2026-12-03",
+     121.04
     ]
    ],
    "fondamentaux": {
     "nomComplet": "Anthropic, PBC Class A Common Stock",
     "secteur": "Technology",
     "pays": "United States",
-    "perPrevu": 224.1,
+    "perPrevu": 242.6,
     "rendementDiv": 0.0,
-    "capitalisation": 1494123282432.0,
+    "capitalisation": 1617898504192.0,
     "objectifAnalystes": 131.09,
     "objectifBas": 90.0,
     "objectifHaut": 300.0,
@@ -7608,32 +7612,32 @@
    },
    "actus": [
     {
-     "titre": "Jensen Huang returns to offense ahead of his Senate testimony",
+     "titre": "Nvidia admits its chips reach China: What that costs shareholders",
      "source": "Yahoo Finance Video",
-     "date": "2026-12-02T22:16:27Z",
-     "url": "https://finance.yahoo.com/video/jensen-huang-returns-to-offense-ahead-of-his-senate-testimony-221627119.html",
-     "resume": "Deirdre Bosa examines why Jensen Huang's unapologetic swagger is exactly what shareholders, the AI trade, and America's position in the race need, especially as Huawei and DeepSeek build a rival stack in China."
+     "date": "2026-12-03T22:13:02Z",
+     "url": "https://finance.yahoo.com/video/nvidia-admits-its-chips-reach-china-what-that-costs-shareholders-221302172.html",
+     "resume": "Jensen Huang said something on Capitol Hill today that hits Nvidia's business directly: for the first time, he publicly admitted computers loaded with Nvidia chips are being smuggled into China. Deirdre Bosa explains why that admission means Washington is about to make tracking t"
     },
     {
-     "titre": "'Reality checks' are coming for OpenAI, Anthropic next year, expert says",
+     "titre": "Anthropic stock hit a new all-time high, but the moat still isn't 'deep enough'",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-03T21:42:22Z",
+     "url": "https://finance.yahoo.com/video/anthropic-stock-hit-a-new-all-time-high-but-the-moat-still-isnt-deep-enough-214222008.html",
+     "resume": "Octahedron Capital founder and chief investment officer Ram Parameswaran sits down with Deirdre Bosa to take a closer look at Anthropic's (ANT) stock performance and explain why margins remain an ongoing concern."
+    },
+    {
+     "titre": "Anthropic stock surges over $500 billion to a record high, and its average investor is finally profitable",
      "source": "Yahoo Finance",
-     "date": "2026-12-02T18:38:50Z",
-     "url": "https://finance.yahoo.com/technology/article/reality-checks-are-coming-for-openai-anthropic-next-year-expert-says-183850301.html",
-     "resume": "OpenAI and Anthropic will face pressure from Wall Street next year to further grow revenue and manage their costs, one NYU professor told Yahoo Finance."
+     "date": "2026-12-03T19:03:52Z",
+     "url": "https://finance.yahoo.com/markets/article/anthropic-stock-surges-over-500-billion-to-a-record-high-and-its-average-investor-is-finally-profitable-190352569.html",
+     "resume": "Two weeks after a rocky debut, most Anthropic shareholders are back in the money."
     },
     {
-     "titre": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
-     "source": "The Wall Street Journal",
-     "date": "2026-12-03T01:00:00Z",
-     "url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?siteid=yhoof2&yptr=yahoo",
-     "resume": "Prominent figures in crypto and cybersecurity worry that AI-fueled discoveries could undermine encryption tools used by digital currencies."
-    },
-    {
-     "titre": "The AI Encryption Rumor Faded Fast. The Long-Term Bitcoin Risk Didn't.",
-     "source": "Motley Fool",
-     "date": "2026-12-03T00:58:02Z",
-     "url": "https://www.fool.com/investing/2026/12/02/ai-encryption-rumor-and-long-term-bitcoin-risk/",
-     "resume": "Anthropic's research doesn't directly threaten Bitcoin, but a powerful enough quantum computer could someday."
+     "titre": "The NSA never said bitcoin was at risk: Why it fell 13% anyway",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-03T18:22:32Z",
+     "url": "https://finance.yahoo.com/video/the-nsa-never-said-bitcoin-was-at-risk-why-it-fell-13-anyway-182232354.html",
+     "resume": "Bitcoin plunged as much as 13% to the low $50Ks, and $2.37 billion was liquidated after the NSA told government systems to switch to quantum-proof encryption now. Scott Melker, host of The Daily Wolf on Yahoo Finance, walks through what the NSA actually said, the since-deleted \"v"
     }
    ]
   },
@@ -7641,29 +7645,25 @@
    "sym": "BTC",
    "nom": "Bitcoin",
    "ticker": "BTC-USD",
-   "date": "2026-12-03",
-   "prix": 58523.0312,
-   "var1j": -1.84,
-   "var1s": -2.24,
-   "var1m": -20.88,
-   "var3m": -29.96,
-   "var1a": -17.93,
-   "sma20": 61551.7727,
-   "sma50": 71901.657,
-   "sma200": 71305.7193,
-   "rsi": 26.4,
+   "date": "2026-12-04",
+   "prix": 51430.4688,
+   "var1j": -12.63,
+   "var1s": -13.3,
+   "var1m": -27.91,
+   "var3m": -39.39,
+   "var1a": -25.24,
+   "sma20": 60728.0805,
+   "sma50": 71305.9158,
+   "sma200": 71177.4496,
+   "rsi": 17.0,
    "tendance": "baissiere",
-   "support": 55149.5664,
-   "resistance": 71428.5312,
-   "plusBas52s": 55149.5664,
+   "support": 51346.9648,
+   "resistance": 68377.5391,
+   "plusBas52s": 51346.9648,
    "plusHaut52s": 87363.7578,
-   "volatilite20j": 36.3,
+   "volatilite20j": 54.1,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-02-06",
-     70555.3906
-    ],
     [
      "2026-02-07",
      69281.9688
@@ -8857,38 +8857,42 @@
      59621.582
     ],
     [
-     "2026-12-03",
-     58523.0312
+     "2026-12-02",
+     58867.9922
+    ],
+    [
+     "2026-12-04",
+     51430.4688
     ]
    ],
    "actus": [
     {
-     "titre": "Warren Buffett's greatest lesson for bitcoin holders",
+     "titre": "Why bitcoin investors shouldn't panic over NSA warnings",
      "source": "Yahoo Finance Video",
-     "date": "2026-12-02T17:00:00Z",
-     "url": "https://finance.yahoo.com/video/warren-buffetts-greatest-lesson-bitcoin-170000005.html",
-     "resume": "Scott Melker pays tribute to Warren Buffett, the man who called bitcoin \"rat poison squared,\" and makes the case that his patience, conviction, and buy-it-and-hold-it-forever discipline are exactly what bitcoiners need right now. Melker runs the numbers and reads his favorite Buf"
+     "date": "2026-12-03T22:20:00Z",
+     "url": "https://finance.yahoo.com/video/why-bitcoin-investors-shouldnt-panic-222000785.html",
+     "resume": "Algorand Chief Scientific Officer &amp; University of Michigan professor Chris Peikert joins Dierdre Bosa Live to discuss mounting concerns over encryption security as Big Tech executives sound the alarm.\n\nPeikert explains that while existing cryptographic systems aren't broken, "
     },
     {
-     "titre": "Why Warren Buffett's investing philosophy is perfect for bitcoin investors",
+     "titre": "Are encryption concerns a real threat or premature fear-mongering?",
      "source": "Yahoo Finance Video",
-     "date": "2026-12-02T16:44:29Z",
-     "url": "https://finance.yahoo.com/video/why-warren-buffetts-investing-philosophy-is-perfect-for-bitcoin-investors-164429586.html",
-     "resume": "Scott Melker shares some of his favorite quotes from investing legend Warren Buffett and reflects on the Oracle of Omaha's investing wisdom. Melker also explains why Buffett's investing principles are perfect for bitcoin (BTC-USD) investors, even though he himself was not a fan o"
+     "date": "2026-12-03T21:42:37Z",
+     "url": "https://finance.yahoo.com/video/are-encryption-concerns-a-real-threat-or-premature-fear-mongering-214237015.html",
+     "resume": "Snyk CTO Manoj Nair and Salesforce (CRM) CTO, Security Taher Elgamal, join Deirdre Bosa Live to discuss the legitimacy of AI's threat to encryption that sent the market into sell-off territory, and its effect on bitcoin (BTC-USD) and other cryptocurrencies."
     },
     {
-     "titre": "Bitcoin Holders Accumulate Most Since December 2022, but Price Only Holds Steady",
-     "source": "BeInCrypto",
-     "date": "2026-12-03T03:10:00Z",
-     "url": "https://beincrypto.com/bitcoin-accumulation-addresses-biggest-inflow-2022/",
-     "resume": "Glassnode data shows accumulation addresses added 85K BTC in 30 days, the most since Dec 2022, yet price is only holding."
+     "titre": "Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
+     "source": "Yahoo Finance",
+     "date": "2026-12-03T14:03:03Z",
+     "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html",
+     "resume": "A late-night encryption warning from Washington and Big Tech came hours before bitcoin's slide to a two-year low."
     },
     {
-     "titre": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday",
-     "source": "The Wall Street Journal",
-     "date": "2026-12-03T01:00:00Z",
-     "url": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609?siteid=yhoof2&yptr=yahoo",
-     "resume": "Prominent figures in crypto and cybersecurity worry that AI-fueled discoveries could undermine encryption tools used by digital currencies."
+     "titre": "The NSA never said bitcoin was at risk: Why it fell 13% anyway",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-03T18:22:32Z",
+     "url": "https://finance.yahoo.com/video/the-nsa-never-said-bitcoin-was-at-risk-why-it-fell-13-anyway-182232354.html",
+     "resume": "Bitcoin plunged as much as 13% to the low $50Ks, and $2.37 billion was liquidated after the NSA told government systems to switch to quantum-proof encryption now. Scott Melker, host of The Daily Wolf on Yahoo Finance, walks through what the NSA actually said, the since-deleted \"v"
     }
    ]
   },
@@ -8896,29 +8900,25 @@
    "sym": "ETH",
    "nom": "Ethereum",
    "ticker": "ETH-USD",
-   "date": "2026-12-03",
-   "prix": 1641.14,
-   "var1j": -1.23,
-   "var1s": -1.2,
-   "var1m": -20.17,
-   "var3m": -38.85,
-   "var1a": -24.3,
-   "sma20": 1720.9872,
-   "sma50": 2066.9862,
-   "sma200": 2091.4875,
-   "rsi": 28.3,
+   "date": "2026-12-04",
+   "prix": 1544.38,
+   "var1j": -6.12,
+   "var1s": -6.17,
+   "var1m": -23.43,
+   "var3m": -42.92,
+   "var1a": -25.01,
+   "sma20": 1702.0206,
+   "sma50": 2049.5871,
+   "sma200": 2088.5905,
+   "rsi": 23.0,
    "tendance": "baissiere",
    "support": 1538.6019,
-   "resistance": 2018.6504,
+   "resistance": 1933.9482,
    "plusBas52s": 1506.5057,
    "plusHaut52s": 2805.499,
-   "volatilite20j": 49.0,
+   "volatilite20j": 50.9,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-02-06",
-     2063.387
-    ],
     [
      "2026-02-07",
      2090.5493
@@ -10112,38 +10112,42 @@
      1661.6531
     ],
     [
-     "2026-12-03",
-     1641.14
+     "2026-12-02",
+     1645.0164
+    ],
+    [
+     "2026-12-04",
+     1544.38
     ]
    ],
    "actus": [
     {
-     "titre": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming?",
-     "source": "Motley Fool",
-     "date": "2026-12-02T22:33:24Z",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/crypto-market-today-dec-2-bitcoin-ethereum-and-solana-face-renewed-pressure-is-another-crypto-sell-off-coming/",
-     "resume": "Bitcoin is struggling to hold $60,000 as rising Treasury yields, persistent fund outflows, and weak buying demand weigh on cryptocurrency markets."
+     "titre": "Bitcoin Selloff Sparks Quantum Fears, But MSTR, ASST, COIN Stocks Recover Overnight – Crypto Bulls Say ‘No Need To Panic’",
+     "source": "Stocktwits",
+     "date": "2026-12-04T01:39:35Z",
+     "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-selloff-sparks-quantum-fears-but-mstr-asst-coin-stocks-recover-overnight/cN54L7YR9As",
+     "resume": "Bitcoin fell below $53,000 late on Thursday after a joint statement from eight technology and AI companies urged organizations to speed up the transition to post-quantum cryptography (PQC) standards amid growing risks."
     },
     {
-     "titre": "Could XRP Reach $5 by 2031?",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-02T22:08:45Z",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/02/could-xrp-reach-5-by-2031/",
-     "resume": "XRP has shed nearly half its value this year, yet many holders still dream of a fivefold rebound. Between a growing coin supply, stalled ETF inflows, and a lending launch that lost its backers overnight, the math gets harder than it looks."
+     "titre": "Bitcoin crashes to its lowest since August 2024",
+     "source": "TheStreet",
+     "date": "2026-12-04T00:45:00Z",
+     "url": "https://www.thestreet.com/crypto/markets/bitcoin-sees-worst-crash-since-ftx-collapse-in-2022",
+     "resume": "Bitcoin’s price plunges on quantum threat scare."
     },
     {
-     "titre": "Ethereum Treasury Firm Sells 97% of Its Holding After Just 18 Months",
+     "titre": "BlackRock reveals how ready crypto is for quantum threat",
+     "source": "TheStreet",
+     "date": "2026-12-04T00:10:00Z",
+     "url": "https://www.thestreet.com/crypto/markets/blackrock-reveals-how-ready-crypto-is-for-quantum-threat",
+     "resume": "BlackRock analyzes post-quantum security plans of seven blockchains."
+    },
+    {
+     "titre": "Will AI and Quantum Break Bitcoin in 2027? What Experts are Saying",
      "source": "BeInCrypto",
-     "date": "2026-12-02T20:58:21Z",
-     "url": "https://beincrypto.com/gamesquare-sells-97-percent-ethereum-holdings/",
-     "resume": "GameSquare sold 97% of its Ethereum holdings for $19.3 million. Here is why ETH treasury firms keep selling."
-    },
-    {
-     "titre": "Bitmine's Tom Lee Is Making the Case That \"ETH Is Money.\" Is It the Key to Unlocking Ethereum's Value?",
-     "source": "Motley Fool",
-     "date": "2026-12-02T18:45:02Z",
-     "url": "https://www.fool.com/investing/2026/12/02/bitmine-s-tom-lee-is-making-the-case-that-eth-is-money-is-it-the-key-to-unlocking-ethereum-s-value/",
-     "resume": "The prolific crypto investor still sees a bright future for Ether."
+     "date": "2026-12-03T23:21:27Z",
+     "url": "https://beincrypto.com/will-ai-quantum-break-bitcoin-2027/",
+     "resume": "Bitcoin's biggest names say AI and quantum cannot break it yet. One Ethereum researcher disagrees. Here is the split."
     }
    ]
   },
@@ -10151,29 +10155,25 @@
    "sym": "SOL",
    "nom": "Solana",
    "ticker": "SOL-USD",
-   "date": "2026-12-03",
-   "prix": 70.34,
-   "var1j": -2.86,
-   "var1s": -1.73,
-   "var1m": -15.58,
-   "var3m": -40.39,
-   "var1a": -23.3,
-   "sma20": 71.7665,
-   "sma50": 86.8062,
-   "sma200": 87.277,
-   "rsi": 34.6,
+   "date": "2026-12-04",
+   "prix": 66.69,
+   "var1j": -5.33,
+   "var1s": -5.35,
+   "var1m": -18.33,
+   "var3m": -43.67,
+   "var1a": -22.85,
+   "sma20": 71.2014,
+   "sma50": 86.0606,
+   "sma200": 87.1851,
+   "rsi": 29.4,
    "tendance": "baissiere",
    "support": 65.2031,
-   "resistance": 82.1181,
+   "resistance": 78.3917,
    "plusBas52s": 60.4147,
    "plusHaut52s": 124.6174,
-   "volatilite20j": 55.2,
+   "volatilite20j": 56.0,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-02-06",
-     87.4648
-    ],
     [
      "2026-02-07",
      87.6398
@@ -11367,38 +11367,42 @@
      72.412
     ],
     [
-     "2026-12-03",
-     70.34
+     "2026-12-02",
+     70.4426
+    ],
+    [
+     "2026-12-04",
+     66.69
     ]
    ],
    "actus": [
     {
-     "titre": "Why MoneyGram and Solflare Are Bringing Stablecoin Cash-Outs to More Than 170 Countries",
-     "source": "Coinage Coop",
-     "date": "2026-12-03T03:21:00Z",
-     "url": "https://www.coinage.media/2026/why-moneygram-and-solflare-are-bringing-stablecoin-cash-outs-to-more-than-170-countries",
-     "resume": "Privacy and ease of use are two major breakthroughs for stablecoins, says Solflare's CEO"
+     "titre": "Solana sets post-quantum date for March 2027",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-03T16:25:49Z",
+     "url": "https://finance.yahoo.com/video/solana-sets-post-quantum-date-for-march-2027-162549503.html",
+     "resume": "Scott Melker discusses how bitcoin (BTC-USD) miners are moving tokens while Solana sets a date in March 2027 to bring post-quantum asset protection to mainnet.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto.\n\nMake"
     },
     {
-     "titre": "Why Privacy Could Be The Last Major Unlock for Crypto: Solflare CEO",
-     "source": "Coinage Coop",
-     "date": "2026-12-03T03:21:00Z",
-     "url": "https://www.coinage.media/2026/why-moneygram-and-solflare-are-bringing-stablecoin-cash-outs-to-more-than-170-countries",
-     "resume": "Privacy and ease of use are two major breakthroughs for stablecoins, says Solflare's CEO"
-    },
-    {
-     "titre": "70% of Ramp's stablecoin volume now happens outside banking hours",
-     "source": "TheStreet",
-     "date": "2026-12-03T00:30:00Z",
-     "url": "https://www.thestreet.com/crypto/markets/70-of-ramps-stablecoin-volume-now-happens-outside-banking-hours",
-     "resume": "Ramp’s head of digital assets says 2,500 customers already pay vendors in stablecoins, and the firm is edging toward the on- and off-ramp business."
-    },
-    {
-     "titre": "Crypto Market Today, Dec. 2: Bitcoin, Ethereum, and Solana Face Renewed Pressure. Is Another Crypto Sell-Off Coming?",
+     "titre": "Crypto Market Today, Dec. 3: Bitcoin Crashes Toward $50,000 as Encryption Fears Spark a Sell-Off",
      "source": "Motley Fool",
-     "date": "2026-12-02T22:33:24Z",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/crypto-market-today-dec-2-bitcoin-ethereum-and-solana-face-renewed-pressure-is-another-crypto-sell-off-coming/",
-     "resume": "Bitcoin is struggling to hold $60,000 as rising Treasury yields, persistent fund outflows, and weak buying demand weigh on cryptocurrency markets."
+     "date": "2026-12-03T22:36:47Z",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/crypto-market-today-dec-3-bitcoin-crashes-toward-usd50-000-as-encryption-fears-spark-a-sell-off/",
+     "resume": "Bitcoin plunged more than 11% as concerns over cryptographic security sparked billions in liquidations and sent shock waves through cryptocurrency markets."
+    },
+    {
+     "titre": "Why fears over quantum computing are tanking crypto token prices",
+     "source": "Yahoo Finance",
+     "date": "2026-12-03T17:40:59Z",
+     "url": "https://finance.yahoo.com/markets/article/why-fears-over-quantum-computing-are-tanking-crypto-token-prices-174059536.html",
+     "resume": "Concerns over the abilities of quantum computing are sparking a sell-off in cryptocurrencies. Here's why that's happening."
+    },
+    {
+     "titre": "Bitcoin takes beating on fears AI could crack crypto — as mysterious bitcoin holder moves giant trove",
+     "source": "NY Post",
+     "date": "2026-12-03T19:55:52Z",
+     "url": "https://nypost.com/2026/12/03/business/bitcoin-takes-a-beating-on-fears-ai-could-crack-crypto/",
+     "resume": "The investor panic sent Bitcoin falling by as much as 15% to its lowest level in more than two years and other large cryptocurrencies, including ether and solana, also tumbled."
     }
    ]
   }
@@ -11408,174 +11412,170 @@
    "sym": "CAC40",
    "nom": "CAC 40",
    "ticker": "^FCHI",
-   "date": "2026-12-02",
-   "prix": 8359.0898,
-   "var1j": 1.72,
-   "var1s": 4.74,
-   "var1m": 4.22,
-   "var3m": 0.97,
-   "var1a": 3.01,
-   "sma20": 8185.0561,
-   "sma50": 8022.5432,
-   "sma200": 8194.6855,
-   "rsi": 63.2,
-   "tendance": "neutre",
+   "date": "2026-12-03",
+   "prix": 8365.5898,
+   "var1j": 0.08,
+   "var1s": 3.17,
+   "var1m": 2.3,
+   "var3m": 0.72,
+   "var1a": 3.17,
+   "sma20": 8193.067,
+   "sma50": 8028.2264,
+   "sma200": 8194.0276,
+   "rsi": 63.5,
+   "tendance": "haussiere",
    "support": 7927.75,
    "resistance": 8401.8604,
    "plusBas52s": 7505.27,
    "plusHaut52s": 8755.0303,
    "volatilite20j": 16.1,
-   "sma50Pente": "baisse"
+   "sma50Pente": "monte"
   },
   "SP500": {
    "sym": "SP500",
    "nom": "S&P 500",
    "ticker": "^GSPC",
-   "date": "2026-12-02",
-   "prix": 7401.2598,
-   "var1j": -0.04,
-   "var1s": 2.78,
-   "var1m": -1.86,
-   "var3m": -3.46,
-   "var1a": 8.64,
-   "sma20": 7374.961,
-   "sma50": 7575.1284,
-   "sma200": 7362.4612,
-   "rsi": 49.2,
+   "date": "2026-12-03",
+   "prix": 7405.98,
+   "var1j": 0.06,
+   "var1s": 3.11,
+   "var1m": -2.15,
+   "var3m": -4.41,
+   "var1a": 8.44,
+   "sma20": 7360.829,
+   "sma50": 7569.1274,
+   "sma200": 7365.0845,
+   "rsi": 49.5,
    "tendance": "neutre",
    "support": 6882.6602,
-   "resistance": 7715.5698,
+   "resistance": 7681.29,
    "plusBas52s": 6316.9102,
    "plusHaut52s": 7844.52,
-   "volatilite20j": 32.1,
+   "volatilite20j": 31.5,
    "sma50Pente": "baisse"
   },
   "NASDAQ": {
    "sym": "NASDAQ",
    "nom": "Nasdaq",
    "ticker": "^IXIC",
-   "date": "2026-12-02",
-   "prix": 24689.0098,
-   "var1j": -0.45,
-   "var1s": 4.03,
-   "var1m": -1.89,
-   "var3m": -5.83,
-   "var1a": 6.07,
-   "sma20": 24509.5061,
-   "sma50": 25794.501,
-   "sma200": 25204.1927,
-   "rsi": 48.7,
+   "date": "2026-12-03",
+   "prix": 24773.0195,
+   "var1j": 0.34,
+   "var1s": 5.03,
+   "var1m": -2.36,
+   "var3m": -6.81,
+   "var1a": 5.81,
+   "sma20": 24461.3315,
+   "sma50": 25751.2406,
+   "sma200": 25214.2896,
+   "rsi": 49.5,
    "tendance": "baissiere",
    "support": 22513.0098,
-   "resistance": 26048.8301,
+   "resistance": 25649.8496,
    "plusBas52s": 20690.25,
    "plusHaut52s": 27722.75,
-   "volatilite20j": 43.0,
+   "volatilite20j": 42.6,
    "sma50Pente": "baisse"
   },
   "DOW": {
    "sym": "DOW",
    "nom": "Dow Jones",
    "ticker": "^DJI",
-   "date": "2026-12-02",
-   "prix": 51257.3203,
-   "var1j": 0.63,
-   "var1s": 2.48,
-   "var1m": -1.4,
-   "var3m": -3.4,
-   "var1a": 8.39,
-   "sma20": 51065.8055,
-   "sma50": 51510.4827,
-   "sma200": 50799.1145,
-   "rsi": 51.3,
+   "date": "2026-12-03",
+   "prix": 51156.8711,
+   "var1j": -0.2,
+   "var1s": 1.94,
+   "var1m": -1.22,
+   "var3m": -4.71,
+   "var1a": 7.76,
+   "sma20": 50955.843,
+   "sma50": 51503.3884,
+   "sma200": 50806.5855,
+   "rsi": 50.5,
    "tendance": "neutre",
    "support": 47998.8594,
    "resistance": 53710.6094,
    "plusBas52s": 45057.2812,
    "plusHaut52s": 54744.3281,
-   "volatilite20j": 26.4,
+   "volatilite20j": 23.8,
    "sma50Pente": "baisse"
   },
   "VIX": {
    "sym": "VIX",
    "nom": "VIX (peur des marchés US)",
    "ticker": "^VIX",
-   "date": "2026-12-02",
-   "prix": 18.38,
-   "var1j": -4.57,
-   "var1s": -35.03,
-   "var1m": -11.76,
-   "var3m": 26.5,
-   "var1a": 16.48,
-   "sma20": 23.8715,
-   "sma50": 19.7344,
-   "sma200": 18.836,
-   "rsi": 43.8,
+   "date": "2026-12-03",
+   "prix": 18.46,
+   "var1j": 0.44,
+   "var1s": -31.12,
+   "var1m": 11.14,
+   "var3m": 20.65,
+   "var1a": 19.79,
+   "sma20": 23.3855,
+   "sma50": 19.7902,
+   "sma200": 18.8233,
+   "rsi": 43.9,
    "tendance": "neutre",
    "support": 15.39,
    "resistance": 40.03,
    "plusBas52s": 13.38,
    "plusHaut52s": 40.03,
-   "volatilite20j": 326.3,
+   "volatilite20j": 207.3,
    "sma50Pente": "monte"
   },
   "US10Y": {
    "sym": "US10Y",
    "nom": "Taux US 10 ans",
    "ticker": "^TNX",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "prix": 5.076,
-   "var1j": 0.44,
-   "var1s": 3.51,
-   "var1m": 3.72,
-   "var3m": 5.84,
-   "var1a": 23.93,
-   "sma20": 4.9802,
-   "sma50": 5.0732,
-   "sma200": 4.6316,
+   "var1j": 0.0,
+   "var1s": 4.7,
+   "var1m": 2.5,
+   "var3m": 6.59,
+   "var1a": 24.23,
+   "sma20": 4.9894,
+   "sma50": 5.0725,
+   "sma200": 4.6365,
    "rsi": 56.0,
-   "tendance": "haussiere",
+   "tendance": "neutre",
    "support": 4.801,
    "resistance": 5.174,
    "plusBas52s": 3.956,
    "plusHaut52s": 5.364,
-   "volatilite20j": 21.5,
-   "sma50Pente": "monte"
+   "volatilite20j": 21.0,
+   "sma50Pente": "baisse"
   },
   "EURUSD": {
    "sym": "EURUSD",
    "nom": "Euro / dollar",
    "ticker": "EURUSD=X",
-   "date": "2026-12-03",
-   "prix": 1.082,
-   "var1j": -0.35,
-   "var1s": -1.37,
-   "var1m": -3.45,
-   "var3m": -6.84,
-   "var1a": -7.83,
-   "sma20": 1.1007,
-   "sma50": 1.1142,
-   "sma200": 1.1466,
-   "rsi": 23.7,
+   "date": "2026-12-04",
+   "prix": 1.0813,
+   "var1j": -0.29,
+   "var1s": -1.45,
+   "var1m": -3.75,
+   "var3m": -7.0,
+   "var1a": -7.88,
+   "sma20": 1.0988,
+   "sma50": 1.1131,
+   "sma200": 1.1461,
+   "rsi": 23.2,
    "tendance": "baissiere",
-   "support": 1.0815,
+   "support": 1.0807,
    "resistance": 1.1251,
-   "plusBas52s": 1.0815,
+   "plusBas52s": 1.0807,
    "plusHaut52s": 1.2024,
-   "volatilite20j": 5.6,
+   "volatilite20j": 5.5,
    "sma50Pente": "baisse"
   }
  },
  "erreurs": {},
  "peurAvidite": {
-  "valeur": 13,
+  "valeur": 6,
   "label": "Extreme Fear",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "historique": [
-   [
-    "2026-11-04",
-    34
-   ],
    [
     "2026-11-05",
     50
@@ -11691,6 +11691,10 @@
    [
     "2026-12-03",
     13
+   ],
+   [
+    "2026-12-04",
+    6
    ]
   ],
   "source": "alternative.me (Crypto Fear & Greed Index)"
