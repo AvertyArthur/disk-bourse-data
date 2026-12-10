@@ -1,34 +1,30 @@
 {
- "majLe": "2026-12-09T19:00:42+00:00",
+ "majLe": "2026-12-10T20:56:45+00:00",
  "source": "OpenBB (yfinance)",
  "valeurs": {
   "DCAM": {
    "sym": "DCAM",
    "nom": "Amundi PEA Monde (MSCI World)",
    "ticker": "DCAM.PA",
-   "date": "2026-12-09",
-   "prix": 6.225,
-   "var1j": 0.61,
-   "var1s": -1.69,
-   "var1m": -0.32,
-   "var3m": 1.27,
-   "var1a": 16.18,
-   "sma20": 6.2002,
-   "sma50": 6.277,
-   "sma200": 5.9975,
-   "rsi": 49.9,
+   "date": "2026-12-10",
+   "prix": 6.16,
+   "var1j": -1.04,
+   "var1s": -3.01,
+   "var1m": -3.08,
+   "var3m": 0.42,
+   "var1a": 14.8,
+   "sma20": 6.189,
+   "sma50": 6.2752,
+   "sma200": 6.0007,
+   "rsi": 46.2,
    "tendance": "neutre",
    "support": 5.918,
-   "resistance": 6.399,
+   "resistance": 6.393,
    "plusBas52s": 5.2,
    "plusHaut52s": 6.425,
-   "volatilite20j": 24.9,
+   "volatilite20j": 25.1,
    "sma50Pente": "monte",
    "closes": [
-    [
-     "2025-10-08",
-     5.345
-    ],
     [
      "2025-10-09",
      5.349
@@ -1224,11 +1220,15 @@
     [
      "2026-12-09",
      6.225
+    ],
+    [
+     "2026-12-10",
+     6.16
     ]
    ],
    "fondamentaux": {
     "nomComplet": "Amundi PEA Monde (MSCI World) UCITS ETF",
-    "per": 21.4,
+    "per": 21.2,
     "rendementDiv": 0.0
    },
    "actus": []
@@ -1237,29 +1237,25 @@
    "sym": "PSP5",
    "nom": "Amundi PEA S&P 500 Screened",
    "ticker": "PSP5.PA",
-   "date": "2026-12-09",
-   "prix": 58.74,
-   "var1j": 0.56,
-   "var1s": -2.28,
-   "var1m": -0.69,
-   "var3m": 1.08,
-   "var1a": 15.72,
-   "sma20": 58.8305,
-   "sma50": 59.7438,
-   "sma200": 56.7206,
-   "rsi": 48.0,
+   "date": "2026-12-10",
+   "prix": 58.2,
+   "var1j": -0.92,
+   "var1s": -3.43,
+   "var1m": -3.53,
+   "var3m": 0.33,
+   "var1a": 14.68,
+   "sma20": 58.7045,
+   "sma50": 59.714,
+   "sma200": 56.755,
+   "rsi": 45.1,
    "tendance": "neutre",
    "support": 56.01,
-   "resistance": 60.85,
+   "resistance": 60.8,
    "plusBas52s": 48.555,
    "plusHaut52s": 61.56,
    "volatilite20j": 27.9,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-10-08",
-     50.721
-    ],
     [
      "2025-10-09",
      50.778
@@ -2455,11 +2451,15 @@
     [
      "2026-12-09",
      58.74
+    ],
+    [
+     "2026-12-10",
+     58.2
     ]
    ],
    "fondamentaux": {
     "nomComplet": "Amundi PEA S&P 500 UCITS ETF Acc",
-    "per": 23.1,
+    "per": 22.9,
     "rendementDiv": 0.0,
     "frais": 0.12
    },
@@ -2469,29 +2469,25 @@
    "sym": "SU",
    "nom": "Schneider Electric",
    "ticker": "SU.PA",
-   "date": "2026-12-09",
-   "prix": 229.9,
-   "var1j": 1.34,
-   "var1s": -1.31,
-   "var1m": -2.32,
-   "var3m": -21.02,
-   "var1a": -2.34,
-   "sma20": 231.33,
-   "sma50": 242.927,
-   "sma200": 266.0318,
-   "rsi": 46.3,
+   "date": "2026-12-10",
+   "prix": 228.55,
+   "var1j": -0.59,
+   "var1s": -3.93,
+   "var1m": -5.75,
+   "var3m": -15.99,
+   "var1a": -5.83,
+   "sma20": 230.5175,
+   "sma50": 241.646,
+   "sma200": 265.8358,
+   "rsi": 45.3,
    "tendance": "baissiere",
    "support": 215.5,
-   "resistance": 246.3,
+   "resistance": 244.8,
    "plusBas52s": 215.5,
    "plusHaut52s": 312.3,
-   "volatilite20j": 36.6,
+   "volatilite20j": 36.3,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-10-08",
-     248.8
-    ],
     [
      "2025-10-09",
      249.0
@@ -3687,16 +3683,20 @@
     [
      "2026-12-09",
      229.9
+    ],
+    [
+     "2026-12-10",
+     228.55
     ]
    ],
    "fondamentaux": {
     "nomComplet": "Schneider Electric S.E.",
     "secteur": "Industrials",
     "pays": "France",
-    "per": 27.8,
-    "perPrevu": 18.3,
-    "rendementDiv": 1.85,
-    "capitalisation": 135096860672.0,
+    "per": 27.1,
+    "perPrevu": 18.2,
+    "rendementDiv": 1.83,
+    "capitalisation": 134303555584.0,
     "objectifAnalystes": 318.22,
     "objectifBas": 240.0,
     "objectifHaut": 370.0,
@@ -3739,29 +3739,25 @@
    "sym": "BNP",
    "nom": "BNP Paribas",
    "ticker": "BNP.PA",
-   "date": "2026-12-09",
-   "prix": 94.79,
-   "var1j": 0.97,
-   "var1s": 0.4,
-   "var1m": -0.91,
-   "var3m": -8.64,
-   "var1a": 21.39,
-   "sma20": 92.7505,
-   "sma50": 90.8246,
-   "sma200": 95.4264,
-   "rsi": 57.9,
+   "date": "2026-12-10",
+   "prix": 92.97,
+   "var1j": -1.92,
+   "var1s": -0.57,
+   "var1m": -2.92,
+   "var3m": -9.56,
+   "var1a": 17.56,
+   "sma20": 92.615,
+   "sma50": 90.8532,
+   "sma200": 95.4309,
+   "rsi": 51.4,
    "tendance": "neutre",
    "support": 88.16,
-   "resistance": 96.7,
-   "plusBas52s": 78.56,
+   "resistance": 96.59,
+   "plusBas52s": 78.81,
    "plusHaut52s": 113.82,
-   "volatilite20j": 24.1,
+   "volatilite20j": 25.0,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-10-08",
-     75.2
-    ],
     [
      "2025-10-09",
      75.54
@@ -4957,16 +4953,20 @@
     [
      "2026-12-09",
      94.79
+    ],
+    [
+     "2026-12-10",
+     92.97
     ]
    ],
    "fondamentaux": {
     "nomComplet": "BNP Paribas SA",
     "secteur": "Financial Services",
     "pays": "France",
-    "per": 8.3,
-    "perPrevu": 7.3,
-    "rendementDiv": 6.18,
-    "capitalisation": 103889838080.0,
+    "per": 8.1,
+    "perPrevu": 7.2,
+    "rendementDiv": 6.12,
+    "capitalisation": 101895118848.0,
     "objectifAnalystes": 121.5,
     "objectifBas": 96.5,
     "objectifHaut": 142.0,
@@ -4976,32 +4976,32 @@
    },
    "actus": [
     {
-     "titre": "Sell SpaceX Stock, Says Analyst, as Shares are Headed to $100",
-     "source": "Barrons.com",
-     "date": "2026-12-09T14:55:00Z",
-     "url": "https://www.barrons.com/articles/spacex-stock-sell-42e08453?siteid=yhoof2&yptr=yahoo",
-     "resume": "SpaceX might not have an easy time growing as fast as it wants to in 2027. BNP Paribas sees shares heading lower."
+     "titre": "Cathie Wood makes a $10.8 million bet on AMD as she trims Nvidia",
+     "source": "GuruFocus.com",
+     "date": "2026-12-10T14:28:44Z",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-makes-10-8-142844407.html",
+     "resume": "ARK Invest increases its exposure to AMD, Rocket Lab and Tesla while reducing holdings in Nvidia and other technology companies."
     },
     {
-     "titre": "BNP Paribas Initiates SpaceX Coverage With Underperform Rating and $100 Price Target",
-     "source": "InvestorsHub",
-     "date": "2026-12-09T14:39:48Z",
-     "url": "https://investorshub.advfn.com/market-news/article/41570/bnp-paribas-initiates-spacex-coverage-with-underperform-rating-and-100-price-target",
-     "resume": "BNP Paribas initiated coverage of SpaceX (NASDAQ:SPCX) with an Underperform rating and a price target of $100, implying approximately 22% downside from the stock’s December 7 closing price of $128. 20."
+     "titre": "Does BNP Paribas (ENXTPA:BNP) Look Fully Priced After Its Morocco Sale?",
+     "source": "Simply Wall St.",
+     "date": "2026-12-10T13:15:43Z",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/does-bnp-paribas-enxtpa-bnp-131543117.html",
+     "resume": "BNP Paribas has rewarded long term shareholders with a strong run in recent years, and that share price trajectory now puts fresh scrutiny on whether the returns it earns on its capital are enough to support today's valuation. With the stock recently closing at €94.79 and the bus"
     },
     {
-     "titre": "Elon Musk Must Wait Until June to Sell SpaceX Shares, but Tesla’s $2.9 Billion Stake Unlocks This Month. SpaceX Is Down 2% as BNP Paribas Exane Sees 25% Downside",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-09T14:06:55Z",
-     "url": "https://247wallst.com/investing/2026/12/09/elon-musk-must-wait-until-june-to-sell-spacex-shares-but-teslas-2-9-billion-stake-unlocks-this-month-spacex-is-down-2-as-bnp-paribas-exane-sees-25-downside/",
-     "resume": "A flood of unlocked SpaceX shares is hitting the market while Musk himself stays locked in. With Tesla's stake now in play and one bank calling the stock overvalued, who blinks first?"
+     "titre": "What BNP Paribas Shares Upgrade Means For Shareholders",
+     "source": "Simply Wall St.",
+     "date": "2026-12-10T07:16:01Z",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-shares-upgrade-means-071601766.html",
+     "resume": "BNP Paribas SA recently completed a €50 million fixed income offering of 3.82% senior unsecured preferred notes due December 3, 2029, issued under its Euro MTN programme to fixed income investors under Regulation S. Deutsche Bank’s upgrade of BNP Paribas, citing earnings strength"
     },
     {
-     "titre": "BNP Paribas starts SpaceX at Underperform, sees 22% downside",
-     "source": "Investing.com",
-     "date": "2026-12-09T12:55:56Z",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-starts-spacex-underperform-125556338.html",
-     "resume": "Investing.com -- BNP Paribas initiated coverage of SpaceX at Underperform with a $100 price target in a new note, implying 22% downside from the Dec. 7 close of $128.20."
+     "titre": "BNP Paribas (ENXTPA:BNP) Could Be 20% Undervalued As New Note Offers Funding Clues",
+     "source": "Simply Wall St.",
+     "date": "2026-12-10T06:15:16Z",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-enxtpa-bnp-could-061516726.html",
+     "resume": "BNP Paribas (ENXTPA:BNP) recently raised €50 million through a 3.82% fixed coupon preferred note maturing in December 2029, giving investors fresh information on the bank’s funding costs and capital market access. At a share price of €94.79, BNP Paribas has seen a 15.71% year to "
     }
    ]
   },
@@ -5009,29 +5009,25 @@
    "sym": "LVMH",
    "nom": "LVMH",
    "ticker": "MC.PA",
-   "date": "2026-12-09",
-   "prix": 395.85,
-   "var1j": 0.2,
-   "var1s": 0.1,
-   "var1m": -1.28,
-   "var3m": -4.68,
-   "var1a": -36.61,
-   "sma20": 395.9075,
-   "sma50": 393.129,
-   "sma200": 448.8597,
-   "rsi": 49.3,
-   "tendance": "neutre",
+   "date": "2026-12-10",
+   "prix": 386.7,
+   "var1j": -2.31,
+   "var1s": -3.03,
+   "var1m": -4.07,
+   "var3m": -7.37,
+   "var1a": -38.24,
+   "sma20": 395.0075,
+   "sma50": 393.273,
+   "sma200": 448.1907,
+   "rsi": 41.8,
+   "tendance": "baissiere",
    "support": 379.35,
-   "resistance": 412.1,
+   "resistance": 408.1,
    "plusBas52s": 375.65,
    "plusHaut52s": 654.3,
-   "volatilite20j": 21.3,
+   "volatilite20j": 22.7,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-10-08",
-     575.5
-    ],
     [
      "2025-10-09",
      559.2
@@ -6227,16 +6223,20 @@
     [
      "2026-12-09",
      395.85
+    ],
+    [
+     "2026-12-10",
+     386.7
     ]
    ],
    "fondamentaux": {
     "nomComplet": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
     "secteur": "Consumer Cyclical",
     "pays": "France",
-    "per": 17.9,
-    "perPrevu": 16.7,
-    "rendementDiv": 3.29,
-    "capitalisation": 194215952384.0,
+    "per": 17.6,
+    "perPrevu": 16.6,
+    "rendementDiv": 3.28,
+    "capitalisation": 189726687232.0,
     "objectifAnalystes": 477.54,
     "objectifBas": 350.0,
     "objectifHaut": 590.0,
@@ -6279,23 +6279,23 @@
    "sym": "NVDA",
    "nom": "Nvidia",
    "ticker": "NVDA",
-   "date": "2026-12-09",
-   "prix": 131.565,
-   "var1j": 1.31,
-   "var1s": -13.28,
-   "var1m": -26.36,
-   "var3m": -39.75,
-   "var1a": -29.09,
-   "sma20": 149.9838,
-   "sma50": 188.9347,
-   "sma200": 200.8653,
-   "rsi": 32.8,
+   "date": "2026-12-10",
+   "prix": 125.7073,
+   "var1j": -5.36,
+   "var1s": -16.51,
+   "var1m": -25.57,
+   "var3m": -42.41,
+   "var1a": -32.04,
+   "sma20": 147.6454,
+   "sma50": 186.9063,
+   "sma200": 200.5223,
+   "rsi": 31.1,
    "tendance": "baissiere",
    "support": 124.5,
-   "resistance": 177.54,
+   "resistance": 171.5,
    "plusBas52s": 124.5,
    "plusHaut52s": 243.37,
-   "volatilite20j": 136.4,
+   "volatilite20j": 136.8,
    "sma50Pente": "baisse",
    "closes": [
     [
@@ -7484,52 +7484,56 @@
     ],
     [
      "2026-12-09",
-     131.565
+     132.82
+    ],
+    [
+     "2026-12-10",
+     125.7073
     ]
    ],
    "fondamentaux": {
     "nomComplet": "NVIDIA Corporation",
     "secteur": "Technology",
     "pays": "United States",
-    "per": 14.2,
-    "perPrevu": 7.9,
-    "rendementDiv": 0.4,
-    "capitalisation": 3176054915072.0,
-    "objectifAnalystes": 236.59,
+    "per": 13.2,
+    "perPrevu": 7.5,
+    "rendementDiv": 0.39,
+    "capitalisation": 3035453980672.0,
+    "objectifAnalystes": 235.63,
     "objectifBas": 130.0,
     "objectifHaut": 369.0,
     "avisAnalystes": "buy",
-    "nbAnalystes": 58.0,
+    "nbAnalystes": 59.0,
     "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and"
    },
    "actus": [
     {
-     "titre": "Nvidia and PwC are Wall Street's 'will they, won't they' story right now",
-     "source": "Yahoo Finance Video",
-     "date": "2026-12-09T18:33:39Z",
-     "url": "https://finance.yahoo.com/video/nvidia-and-pwc-are-wall-streets-will-they-wont-they-story-right-now-183339563.html",
-     "resume": "Host Turney Duff and his panel of experts weigh in on what Nvidia's (NVDA) withdrawn reliance on long-time auditor PwC represents for the AI chipmaker as investors await its third quarter 10-Q filing.\n\nToday's panel includes ETF.com president Dave Nadig, J.P. Morgan Asset Managem"
-    },
-    {
-     "titre": "After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people",
+     "titre": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
      "source": "Yahoo Finance",
-     "date": "2026-12-09T18:00:00Z",
-     "url": "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html",
-     "resume": "Sen. Elizabeth Warren (D-Mass.) plans to call for possible jail time for executives who release dangerous AI models that end up hurting people."
+     "date": "2026-12-10T18:55:06Z",
+     "url": "https://finance.yahoo.com/technology/article/nvidia-ceo-huang-lays-out-sweeping-export-controls-in-statement-to-house-intelligence-committee-191504873.html",
+     "resume": "Jensen Huang has laid out new business model for Nvidia to prevent chip smuggling."
     },
     {
-     "titre": "Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch",
-     "source": "Yahoo Finance Video",
-     "date": "2026-12-09T15:40:05Z",
-     "url": "https://finance.yahoo.com/video/broadcom-earnings-microns-stock-buyback-the-fed--nvidia-key-stories-to-watch-154005341.html",
-     "resume": "It's a big day for Wall Street, with the Federal Reserve's policy decision on deck, Nvidia's (NVDA) 10-Q filing deadline looming, Broadcom's (AVGO) quarterly earnings release, and Micron's (MU) $130 billion stock buyback authorization.\n\nYahoo Finance Executive Editor Brian Sozzi "
+     "titre": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+     "source": "Yahoo Finance",
+     "date": "2026-12-10T17:52:29Z",
+     "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+     "resume": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street."
     },
     {
-     "titre": "Nvidia is not Enron: Why JPMorgan says the comparison goes too far",
+     "titre": "Amodei named Time's Person of the Year & sorting out new economic data and rate hikes",
      "source": "Yahoo Finance Video",
-     "date": "2026-12-09T15:28:42Z",
-     "url": "https://finance.yahoo.com/video/nvidia-is-not-enron-why-jpmorgan-says-the-comparison-goes-too-far-152842945.html",
-     "resume": "JPMorgan (JPM) released a note on Tuesday addressing the frequent comparisons between Nvidia (NVDA) and Enron. Yahoo Finance Executive Editor Brian Sozzi takes a closer look."
+     "date": "2026-12-10T18:44:18Z",
+     "url": "https://finance.yahoo.com/video/amodei-named-times-person-of-the-year--sorting-out-new-economic-data-and-rate-hikes-184418067.html",
+     "resume": "Market Hang Host Turney Duff and his panel of experts weigh in on all the hot topics regarding AI, including Anthropic CEO Dario Amodei being named Time's Person of the Year and whether the impact of AI fits the historical comparisons to other tech giants.\n\nToday's panel includes"
+    },
+    {
+     "titre": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward",
+     "source": "Yahoo Finance",
+     "date": "2026-12-10T16:03:10Z",
+     "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html",
+     "resume": "Nscale's data center pause shows how thin AI build-out finances have become."
     }
    ]
   },
@@ -7537,23 +7541,23 @@
    "sym": "ANT",
    "nom": "Anthropic",
    "ticker": "ANT",
-   "date": "2026-12-09",
-   "prix": 119.13,
-   "var1j": 1.99,
-   "var1s": 6.58,
+   "date": "2026-12-10",
+   "prix": 116.35,
+   "var1j": -1.79,
+   "var1s": -3.87,
    "var1m": null,
    "var3m": null,
    "var1a": null,
    "sma20": null,
    "sma50": null,
    "sma200": null,
-   "rsi": 34.8,
+   "rsi": 33.5,
    "tendance": "neutre",
    "support": 73.85,
    "resistance": 128.27,
    "plusBas52s": 73.85,
    "plusHaut52s": 128.27,
-   "volatilite20j": 114.3,
+   "volatilite20j": 110.9,
    "closes": [
     [
      "2026-11-19",
@@ -7609,16 +7613,20 @@
     ],
     [
      "2026-12-09",
-     119.13
+     118.47
+    ],
+    [
+     "2026-12-10",
+     116.35
     ]
    ],
    "fondamentaux": {
-    "nomComplet": "Anthropic, PBC",
+    "nomComplet": "Anthropic, PBC Class A Common Stock",
     "secteur": "Technology",
     "pays": "United States",
-    "perPrevu": 238.6,
+    "perPrevu": 233.3,
     "rendementDiv": 0.0,
-    "capitalisation": 1590888497152.0,
+    "capitalisation": 1555743506432.0,
     "objectifAnalystes": 131.09,
     "objectifBas": 90.0,
     "objectifHaut": 300.0,
@@ -7628,32 +7636,32 @@
    },
    "actus": [
     {
-     "titre": "Fed decision nears, Nvidia delay keeps Wall Street waiting, Anthropic pauses encryption work",
-     "source": "Yahoo Finance Video",
-     "date": "2026-12-09T14:46:37Z",
-     "url": "https://finance.yahoo.com/video/fed-decision-nears-nvidia-delay-keeps-wall-street-waiting-anthropic-pauses-encryption-work-144637659.html",
-     "resume": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss the top market headlines of the trading day, including President Trump reportedly emailing Federal Reserve officials on Tuesday to make a final plea for lower rates ahead of the FOMC policy decision. Plus, Wa"
-    },
-    {
-     "titre": "The AI Catch-22: Can the US prioritize safety and stay ahead of China?",
-     "source": "Yahoo Finance Video",
-     "date": "2026-12-09T14:11:05Z",
-     "url": "https://finance.yahoo.com/video/the-ai-catch-22-can-the-us-prioritize-safety-and-stay-ahead-of-china-141105397.html",
-     "resume": "While Anthropic (ANT) limits its Claude models from breaking encryptions, top CEOs are meeting at the White House to discuss putting in proper AI regulation.\n\nThe 8:30 Hosts Julie Hyman, Jake Conley, and Pras Subramanian discuss the potential benefits and drawbacks to prioritizin"
-    },
-    {
-     "titre": "Should You Buy Anthropic Stock Now, Or Wait?",
-     "source": "Trefis",
-     "date": "2026-12-09T18:34:23Z",
-     "url": "https://www.trefis.com/stock/ant/articles/632321/should-you-buy-anthropic-stock-now-or-wait/2026-12-09",
-     "resume": "If you're thinking about buying Anthropic, the company's prospects are only half the question. The other half is when. The stock slid about 16% in its first week of trading, then bounced back and closed on Tuesday at about $117, around 40% above its $83 IPO price. That early scar"
-    },
-    {
-     "titre": "After Nvidia hearing, Sen. Warren says AI executives could face jail time if their models hurt people",
+     "titre": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
      "source": "Yahoo Finance",
-     "date": "2026-12-09T18:00:00Z",
-     "url": "https://finance.yahoo.com/technology/article/after-nvidia-hearing-sen-warren-says-ai-executives-could-face-jail-time-if-their-models-hurt-people-180000638.html",
-     "resume": "Sen. Elizabeth Warren (D-Mass.) plans to call for possible jail time for executives who release dangerous AI models that end up hurting people."
+     "date": "2026-12-10T17:52:29Z",
+     "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html",
+     "resume": "Nearly every S&P 500 stock is falling as inflation and turmoil at Nvidia weigh on Wall Street."
+    },
+    {
+     "titre": "Amodei's Person of the Year nod puts AI next to Amazon, Facebook",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-10T18:20:47Z",
+     "url": "https://finance.yahoo.com/video/amodeis-person-of-the-year-nod-puts-ai-next-to-amazon-facebook-182047532.html",
+     "resume": "Host Turney Duff and his panel of experts weigh in on Anthropic CEO Dario Amodei being named Time's Person of the Year and whether the impact of AI fits the historical comparisons to other tech giants. \n\nToday's panel includes Mark Lehmann, Citizens Commercial Bank Vice Chair; Ke"
+    },
+    {
+     "titre": "How engineers used Anthropic's Claude to crack 8 complex Math problems",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-10T16:14:26Z",
+     "url": "https://finance.yahoo.com/video/how-engineers-used-anthropics-claude-to-crack-8-complex-math-problems-161426946.html",
+     "resume": "In the Loop host Ejaaz Ahamadeen dives into how Anthropic (ANT) engineer Levent Alpöge and an anonymous colleague used Claude to solve eight challenging mathematical problems.\n\nThe breakthrough came after Claude identified a common thread connecting previously unrelated problems,"
+    },
+    {
+     "titre": "Nscale begins 'managed ramp-down' at data center Anthropic promised $45B toward",
+     "source": "Yahoo Finance",
+     "date": "2026-12-10T16:03:10Z",
+     "url": "https://finance.yahoo.com/technology/article/nscale-begins-managed-ramp-down-at-data-center-anthropic-promised-45b-toward-160310846.html",
+     "resume": "Nscale's data center pause shows how thin AI build-out finances have become."
     }
    ]
   },
@@ -7661,29 +7669,25 @@
    "sym": "BTC",
    "nom": "Bitcoin",
    "ticker": "BTC-USD",
-   "date": "2026-12-09",
-   "prix": 50566.0781,
-   "var1j": 6.91,
-   "var1s": 11.48,
-   "var1m": -19.72,
-   "var3m": -39.28,
-   "var1a": -25.72,
-   "sma20": 55593.6324,
-   "sma50": 67096.8452,
-   "sma200": 70280.0466,
-   "rsi": 35.1,
+   "date": "2026-12-10",
+   "prix": 47236.25,
+   "var1j": -6.31,
+   "var1s": 9.8,
+   "var1m": -23.69,
+   "var3m": -42.17,
+   "var1a": -29.38,
+   "sma20": 55008.1984,
+   "sma50": 66358.4119,
+   "sma200": 70130.5925,
+   "rsi": 30.6,
    "tendance": "baissiere",
    "support": 40863.9297,
    "resistance": 64478.3633,
    "plusBas52s": 40863.9297,
    "plusHaut52s": 87363.7578,
-   "volatilite20j": 79.4,
+   "volatilite20j": 80.0,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-02-13",
-     68857.8438
-    ],
     [
      "2026-02-14",
      69767.625
@@ -8878,37 +8882,41 @@
     ],
     [
      "2026-12-09",
-     50566.0781
+     50420.1289
+    ],
+    [
+     "2026-12-10",
+     47236.25
     ]
    ],
    "actus": [
     {
-     "titre": "Stock market today: Dow, S&P 500, Nasdaq slip ahead of Fed interest rate decision, bitcoin climbs above $50K",
-     "source": "Yahoo Finance",
-     "date": "2026-12-09T09:17:41Z",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html",
-     "resume": "US stock futures fell in premarket trading on Wednesday as investors braced for the Fed's interest rate decision and Fed Chairman Kevin Warsh's press conference."
-    },
-    {
-     "titre": "How bitcoin developers are upgrading their quantum-security plans",
+     "titre": "What is the HOLD Act? Scott Melker on Lummis' bitcoin ETF bill",
      "source": "Yahoo Finance Video",
-     "date": "2026-12-09T17:57:07Z",
-     "url": "https://finance.yahoo.com/video/how-bitcoin-developers-are-upgrading-their-quantum-security-plans-175707674.html",
-     "resume": "Scott Melker outlines what crypto investors should know about the updates to bitcoin (BTC-USD) developers' security design.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
+     "date": "2026-12-10T20:00:00Z",
+     "url": "https://finance.yahoo.com/video/hold-act-scott-melker-lummis-200000679.html",
+     "resume": "Scott Melker discusses Senator Lummis' proposed Hard Fork Oversight and Limited Disposition Act (HOLD Act), which would require Bitcoin ETFs to hold forked coins.  A forked coin is a new cryptocurrency created when a blockchain splits into two separate networks due to a major cha"
     },
     {
-     "titre": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
-     "source": "Yahoo Finance",
-     "date": "2026-12-09T16:59:04Z",
-     "url": "https://finance.yahoo.com/technology/article/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html",
-     "resume": "If you own bitcoin, here's how far away the quantum threat really is."
-    },
-    {
-     "titre": "The Economist thinks bitcoin is dead again after latest crypto drop",
+     "titre": "Quantum threats put bitcoin security in the spotlight",
      "source": "Yahoo Finance Video",
-     "date": "2026-12-09T17:15:00Z",
-     "url": "https://finance.yahoo.com/video/economist-thinks-bitcoin-dead-again-171528464.html",
-     "resume": "Scott Melker discusses The Economist article asking whether bitcoin (BTC-USD) \"is dead for real this time?\" after the cryptocurrency's recent drop below $41,000 per token.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things c"
+     "date": "2026-12-10T16:48:55Z",
+     "url": "https://finance.yahoo.com/video/quantum-threats-put-bitcoin-security-in-the-spotlight-164855356.html",
+     "resume": "The crypto industry is moving quickly to prepare for the potential threat of quantum computing. Dozens of payments and technology companies are working toward quantum-safe solutions, while Coinbase (COIN) has set a January 19 deadline to move all of its bitcoin into quantum-safe "
+    },
+    {
+     "titre": "Europe strikes a deal on a digital euro pilot expected in 2027",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-10T16:32:26Z",
+     "url": "https://finance.yahoo.com/video/europe-strikes-a-deal-on-a-digital-euro-pilot-expected-in-2027-163226965.html",
+     "resume": "Scott Melker discusses Europe reaching a deal on a digital euro pilot expected in 2027 with capped holdings.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
+    },
+    {
+     "titre": "Bitcoin falls below $48,000 as hawkish Fed, persistent inflation trims recent rally",
+     "source": "Yahoo Finance",
+     "date": "2026-12-10T15:19:41Z",
+     "url": "https://finance.yahoo.com/markets/article/bitcoin-falls-below-48000-as-hawkish-fed-persistent-inflation-trims-recent-rally-151941088.html",
+     "resume": "Bitcoin declined more than 5% over the past 24 hours as a hawkish Fed kept a lid on token prices."
     }
    ]
   },
@@ -8916,29 +8924,25 @@
    "sym": "ETH",
    "nom": "Ethereum",
    "ticker": "ETH-USD",
-   "date": "2026-12-09",
-   "prix": 1500.3,
-   "var1j": 5.0,
-   "var1s": 6.23,
-   "var1m": -15.46,
-   "var3m": -41.7,
-   "var1a": -29.85,
-   "sma20": 1593.6468,
-   "sma50": 1931.3668,
-   "sma200": 2068.2498,
-   "rsi": 36.0,
+   "date": "2026-12-10",
+   "prix": 1461.58,
+   "var1j": -3.18,
+   "var1s": 10.07,
+   "var1m": -16.73,
+   "var3m": -40.87,
+   "var1a": -28.94,
+   "sma20": 1586.2195,
+   "sma50": 1911.3692,
+   "sma200": 2065.1143,
+   "rsi": 34.3,
    "tendance": "baissiere",
    "support": 1245.5219,
    "resistance": 1842.192,
    "plusBas52s": 1245.5219,
    "plusHaut52s": 2805.499,
-   "volatilite20j": 69.0,
+   "volatilite20j": 65.4,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-02-13",
-     2048.5273
-    ],
     [
      "2026-02-14",
      2086.0098
@@ -10133,37 +10137,41 @@
     ],
     [
      "2026-12-09",
-     1500.3
+     1509.6072
+    ],
+    [
+     "2026-12-10",
+     1461.58
     ]
    ],
    "actus": [
     {
-     "titre": "AI XRP Price Prediction: ChatGPT Predicts XRP’s Price for the Next 6 Months",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-09T18:37:03Z",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/09/ai-xrp-price-prediction-chatgpt-predicts-xrps-price-for-the-next-6-months/",
-     "resume": "XRP has bled for weeks while ETF money heads for the exits, yet ChatGPT sees a comeback taking shape. What would it take for the token to climb back, and which of the AI's scenarios deserves the least trust?"
-    },
-    {
-     "titre": "‘Godfather of Crypto’ Michael Terpin Predicted This Bitcoin Crash. Here’s Where He Sees BTC Going Next.",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-09T18:22:35Z",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/09/godfather-of-crypto-michael-terpin-predicted-this-bitcoin-crash-heres-where-he-sees-btc-going-next/",
-     "resume": "Michael Terpin nailed the size of Bitcoin's crash, yet he also declared the bear market over too soon. Before you trust his call for a rebound, see what his track record, the Fed, and one key price level really say."
-    },
-    {
-     "titre": "How bitcoin developers are upgrading their quantum-security plans",
+     "titre": "What is the HOLD Act? Scott Melker on Lummis' bitcoin ETF bill",
      "source": "Yahoo Finance Video",
-     "date": "2026-12-09T17:57:07Z",
-     "url": "https://finance.yahoo.com/video/how-bitcoin-developers-are-upgrading-their-quantum-security-plans-175707674.html",
-     "resume": "Scott Melker outlines what crypto investors should know about the updates to bitcoin (BTC-USD) developers' security design.\n\n\"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto."
+     "date": "2026-12-10T20:00:00Z",
+     "url": "https://finance.yahoo.com/video/hold-act-scott-melker-lummis-200000679.html",
+     "resume": "Scott Melker discusses Senator Lummis' proposed Hard Fork Oversight and Limited Disposition Act (HOLD Act), which would require Bitcoin ETFs to hold forked coins.  A forked coin is a new cryptocurrency created when a blockchain splits into two separate networks due to a major cha"
     },
     {
-     "titre": "Abu Dhabi Opens Crypto ETF Market to Grayscale, But Investors Face Familiar Trade-Offs",
-     "source": "BeInCrypto",
-     "date": "2026-12-09T14:04:17Z",
-     "url": "https://beincrypto.com/abu-dhabi-crypto-etf-grayscale-adx/",
-     "resume": "Abu Dhabi lists its first crypto ETFs from Grayscale. The route is open to US issuers, but fees and liquidity are the catch."
+     "titre": "Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks?",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-10T19:57:17Z",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/could-you-soon-hold-xrp-in-the-same-brokerage-account-as-your-stocks/",
+     "resume": "The SEC just floated a rule that could let brokers custody crypto next to your stocks, yet XRP holders saw money flow out instead of in. What stands between a proposal and an actual brokerage account?"
+    },
+    {
+     "titre": "‘I May Change My Investment’: ‘Rich Dad Poor Dad’ Author Robert Kiyosaki Says He’d Buy Crypto Again ‘if the Facts Change’",
+     "source": "Benzinga",
+     "date": "2026-12-10T19:00:11Z",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/may-change-investment-rich-dad-190011061.html",
+     "resume": "Quick Read \"Rich Dad Poor Dad\" author Robert Kiyosaki said he may buy cryptocurrency again if new facts change his view, after selling his holdings over concerns about AI-related theft. He said he is currently holding cash and waiting for..."
+    },
+    {
+     "titre": "Robert Kiyosaki Was Bullish on Bitcoin. Why Has He Now Exited Crypto?",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-10T18:13:14Z",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/robert-kiyosaki-was-bullish-on-bitcoin-why-has-he-now-exited-crypto/",
+     "resume": "Just weeks after calling the crash a buying opportunity, the Rich Dad Poor Dad author dumped everything and blamed AI. Government cybersecurity agencies say that fear goes too far, so what really spooked him?"
     }
    ]
   },
@@ -10171,29 +10179,25 @@
    "sym": "SOL",
    "nom": "Solana",
    "ticker": "SOL-USD",
-   "date": "2026-12-09",
-   "prix": 61.87,
-   "var1j": 3.72,
-   "var1s": 7.45,
-   "var1m": -15.96,
-   "var3m": -46.77,
-   "var1a": -23.8,
-   "sma20": 67.306,
-   "sma50": 80.6593,
-   "sma200": 86.413,
-   "rsi": 35.5,
+   "date": "2026-12-10",
+   "prix": 58.77,
+   "var1j": -5.79,
+   "var1s": 3.94,
+   "var1m": -19.57,
+   "var3m": -46.3,
+   "var1a": -25.56,
+   "sma20": 66.8329,
+   "sma50": 79.7091,
+   "sma200": 86.2831,
+   "rsi": 32.5,
    "tendance": "baissiere",
    "support": 53.3275,
    "resistance": 78.289,
    "plusBas52s": 53.3275,
    "plusHaut52s": 124.6174,
-   "volatilite20j": 75.5,
+   "volatilite20j": 76.1,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-02-13",
-     84.3225
-    ],
     [
      "2026-02-14",
      88.1608
@@ -11388,37 +11392,41 @@
     ],
     [
      "2026-12-09",
-     61.87
+     62.3841
+    ],
+    [
+     "2026-12-10",
+     58.77
     ]
    ],
    "actus": [
     {
-     "titre": "AI XRP Price Prediction: ChatGPT Predicts XRP’s Price for the Next 6 Months",
+     "titre": "Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks?",
      "source": "24/7 Wall St.",
-     "date": "2026-12-09T18:37:03Z",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/09/ai-xrp-price-prediction-chatgpt-predicts-xrps-price-for-the-next-6-months/",
-     "resume": "XRP has bled for weeks while ETF money heads for the exits, yet ChatGPT sees a comeback taking shape. What would it take for the token to climb back, and which of the AI's scenarios deserves the least trust?"
+     "date": "2026-12-10T19:57:17Z",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/could-you-soon-hold-xrp-in-the-same-brokerage-account-as-your-stocks/",
+     "resume": "The SEC just floated a rule that could let brokers custody crypto next to your stocks, yet XRP holders saw money flow out instead of in. What stands between a proposal and an actual brokerage account?"
     },
     {
-     "titre": "‘Godfather of Crypto’ Michael Terpin Predicted This Bitcoin Crash. Here’s Where He Sees BTC Going Next.",
+     "titre": "Solana targets quantum-proof security by 2027 with Mastercard, Stripe, Coinbase on board",
+     "source": "TheStreet",
+     "date": "2026-12-10T18:30:00Z",
+     "url": "https://www.thestreet.com/crypto/innovation/solana-quantum-proof-security-by-2027-mastercard-stripe-coinbase-on-board",
+     "resume": "The Solana Foundation brings payments giants, exchanges and wallets together to make Solana quantum-resistant, starting with assets by March 31, 2027."
+    },
+    {
+     "titre": "Robert Kiyosaki Was Bullish on Bitcoin. Why Has He Now Exited Crypto?",
      "source": "24/7 Wall St.",
-     "date": "2026-12-09T18:22:35Z",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/09/godfather-of-crypto-michael-terpin-predicted-this-bitcoin-crash-heres-where-he-sees-btc-going-next/",
-     "resume": "Michael Terpin nailed the size of Bitcoin's crash, yet he also declared the bear market over too soon. Before you trust his call for a rebound, see what his track record, the Fed, and one key price level really say."
+     "date": "2026-12-10T18:13:14Z",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/robert-kiyosaki-was-bullish-on-bitcoin-why-has-he-now-exited-crypto/",
+     "resume": "Just weeks after calling the crash a buying opportunity, the Rich Dad Poor Dad author dumped everything and blamed AI. Government cybersecurity agencies say that fear goes too far, so what really spooked him?"
     },
     {
-     "titre": "Amadeus Protocol Raises $8M to Keep AI Agents' Trading Strategies Private",
-     "source": "BeInCrypto",
-     "date": "2026-12-09T14:13:02Z",
-     "url": "https://beincrypto.com/amadeus-protocol-raises-confidential-ai-agents/",
-     "resume": "Amadeus Protocol raised $8M at a $40M FDV to build a confidential L1 where institutions can verify AI agents without exposing strategies."
-    },
-    {
-     "titre": "Bitcoin Recaptures $48K Ahead Of Fed Rate Decision: Analyst Cautions Kevin Warsh ‘May Not Be Dovish Enough’ To Bring Rate Hike Expectations Down",
-     "source": "Stocktwits",
-     "date": "2026-12-09T13:08:54Z",
-     "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-recaptures-48-k-ahead-of-fed-decision-analyst-cautions-kevin-warsh-may-not-be-dovish-enough-to-bring-rate-hike-expectations-down/cN5jDgFR9wX",
-     "resume": "Crypto Analyst Ted Pillows warned that Warsh may not sound dovish enough to ease market concerns, potentially triggering another decline in stocks."
+     "titre": "What Happened to Trump’s Plan to Put XRP in a U.S. Crypto Reserve?",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-10T18:01:28Z",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/10/what-happened-to-trumps-plan-to-put-xrp-in-a-u-s-crypto-reserve/",
+     "resume": "Trump named XRP in a Truth Social post, and token holders cheered. Then a signed executive order arrived four days later, and the fine print told a very different story about who gets a seat in the reserve."
     }
    ]
   }
@@ -11428,161 +11436,161 @@
    "sym": "CAC40",
    "nom": "CAC 40",
    "ticker": "^FCHI",
-   "date": "2026-12-09",
-   "prix": 8375.7803,
-   "var1j": 0.79,
-   "var1s": 0.2,
-   "var1m": 1.17,
-   "var3m": 2.4,
-   "var1a": 3.81,
-   "sma20": 8212.8986,
-   "sma50": 8052.701,
-   "sma200": 8189.5297,
-   "rsi": 62.6,
+   "date": "2026-12-10",
+   "prix": 8260.8096,
+   "var1j": -1.37,
+   "var1s": -1.25,
+   "var1m": -0.86,
+   "var3m": 1.76,
+   "var1a": 1.67,
+   "sma20": 8207.871,
+   "sma50": 8061.211,
+   "sma200": 8188.8622,
+   "rsi": 54.0,
    "tendance": "haussiere",
    "support": 7927.75,
    "resistance": 8406.46,
    "plusBas52s": 7505.27,
    "plusHaut52s": 8755.0303,
-   "volatilite20j": 15.4,
+   "volatilite20j": 16.1,
    "sma50Pente": "monte"
   },
   "SP500": {
    "sym": "SP500",
    "nom": "S&P 500",
    "ticker": "^GSPC",
-   "date": "2026-12-09",
-   "prix": 7215.5698,
-   "var1j": -0.57,
-   "var1s": -2.51,
-   "var1m": -4.43,
-   "var3m": -4.95,
-   "var1a": 5.39,
-   "sma20": 7320.3689,
-   "sma50": 7532.9312,
-   "sma200": 7372.5497,
-   "rsi": 41.8,
+   "date": "2026-12-10",
+   "prix": 7052.6499,
+   "var1j": -2.83,
+   "var1s": -4.77,
+   "var1m": -6.23,
+   "var3m": -7.89,
+   "var1a": 3.1,
+   "sma20": 7294.1574,
+   "sma50": 7521.8034,
+   "sma200": 7373.2948,
+   "rsi": 35.7,
    "tendance": "baissiere",
    "support": 6882.6602,
    "resistance": 7652.7598,
    "plusBas52s": 6316.9102,
    "plusHaut52s": 7844.52,
-   "volatilite20j": 26.7,
+   "volatilite20j": 27.7,
    "sma50Pente": "baisse"
   },
   "NASDAQ": {
    "sym": "NASDAQ",
    "nom": "Nasdaq",
    "ticker": "^IXIC",
-   "date": "2026-12-09",
-   "prix": 23919.8555,
-   "var1j": -0.44,
-   "var1s": -3.12,
-   "var1m": -5.28,
-   "var3m": -8.29,
-   "var1a": 1.59,
-   "sma20": 24298.5987,
-   "sma50": 25517.8961,
-   "sma200": 25238.7848,
-   "rsi": 42.8,
+   "date": "2026-12-10",
+   "prix": 23360.7559,
+   "var1j": -2.92,
+   "var1s": -5.7,
+   "var1m": -6.8,
+   "var3m": -11.29,
+   "var1a": -0.92,
+   "sma20": 24200.5033,
+   "sma50": 25450.7605,
+   "sma200": 25240.5458,
+   "rsi": 38.4,
    "tendance": "baissiere",
    "support": 22513.0098,
-   "resistance": 25649.8496,
+   "resistance": 25597.2207,
    "plusBas52s": 20690.25,
    "plusHaut52s": 27722.75,
-   "volatilite20j": 37.4,
+   "volatilite20j": 38.0,
    "sma50Pente": "baisse"
   },
   "DOW": {
    "sym": "DOW",
    "nom": "Dow Jones",
    "ticker": "^DJI",
-   "date": "2026-12-09",
-   "prix": 50462.9805,
-   "var1j": -0.54,
-   "var1s": -1.55,
-   "var1m": -3.68,
-   "var3m": -3.08,
-   "var1a": 5.71,
-   "sma20": 50703.4805,
-   "sma50": 51430.8512,
-   "sma200": 50833.503,
-   "rsi": 45.4,
+   "date": "2026-12-10",
+   "prix": 49182.1992,
+   "var1j": -3.06,
+   "var1s": -3.86,
+   "var1m": -5.84,
+   "var3m": -6.45,
+   "var1a": 3.41,
+   "sma20": 50551.8756,
+   "sma50": 51401.818,
+   "sma200": 50833.3642,
+   "rsi": 36.8,
    "tendance": "baissiere",
    "support": 47998.8594,
    "resistance": 52751.2188,
    "plusBas52s": 45057.2812,
    "plusHaut52s": 54744.3281,
-   "volatilite20j": 19.2,
+   "volatilite20j": 21.6,
    "sma50Pente": "baisse"
   },
   "VIX": {
    "sym": "VIX",
    "nom": "VIX (peur des marchés US)",
    "ticker": "^VIX",
-   "date": "2026-12-09",
-   "prix": 21.45,
-   "var1j": -1.74,
-   "var1s": 16.7,
-   "var1m": 10.23,
-   "var3m": 35.42,
-   "var1a": 44.44,
-   "sma20": 23.6705,
-   "sma50": 20.288,
-   "sma200": 18.8845,
-   "rsi": 48.8,
+   "date": "2026-12-10",
+   "prix": 25.46,
+   "var1j": 22.82,
+   "var1s": 37.92,
+   "var1m": 45.57,
+   "var3m": 48.89,
+   "var1a": 61.75,
+   "sma20": 23.9725,
+   "sma50": 20.455,
+   "sma200": 18.901,
+   "rsi": 55.1,
    "tendance": "haussiere",
    "support": 15.39,
    "resistance": 40.03,
    "plusBas52s": 13.38,
    "plusHaut52s": 40.03,
-   "volatilite20j": 196.9,
+   "volatilite20j": 211.3,
    "sma50Pente": "monte"
   },
   "US10Y": {
    "sym": "US10Y",
    "nom": "Taux US 10 ans",
    "ticker": "^TNX",
-   "date": "2026-12-09",
-   "prix": 4.977,
-   "var1j": -0.54,
-   "var1s": -1.95,
-   "var1m": 2.32,
-   "var3m": 0.67,
-   "var1a": 19.3,
-   "sma20": 5.0126,
-   "sma50": 5.0558,
-   "sma200": 4.6555,
-   "rsi": 47.5,
+   "date": "2026-12-10",
+   "prix": 4.929,
+   "var1j": -0.16,
+   "var1s": -2.9,
+   "var1m": -1.08,
+   "var3m": -0.92,
+   "var1a": 17.75,
+   "sma20": 5.0071,
+   "sma50": 5.0477,
+   "sma200": 4.6597,
+   "rsi": 43.8,
    "tendance": "neutre",
    "support": 4.801,
    "resistance": 5.174,
    "plusBas52s": 3.956,
    "plusHaut52s": 5.364,
-   "volatilite20j": 19.2,
+   "volatilite20j": 19.7,
    "sma50Pente": "baisse"
   },
   "EURUSD": {
    "sym": "EURUSD",
    "nom": "Euro / dollar",
    "ticker": "EURUSD=X",
-   "date": "2026-12-09",
-   "prix": 1.0857,
-   "var1j": -0.14,
-   "var1s": -0.02,
-   "var1m": -3.26,
-   "var3m": -6.49,
-   "var1a": -7.54,
-   "sma20": 1.0938,
-   "sma50": 1.11,
-   "sma200": 1.1449,
-   "rsi": 32.8,
+   "date": "2026-12-10",
+   "prix": 1.0762,
+   "var1j": -0.96,
+   "var1s": -0.76,
+   "var1m": -3.64,
+   "var3m": -7.18,
+   "var1a": -8.22,
+   "sma20": 1.0922,
+   "sma50": 1.1089,
+   "sma200": 1.1444,
+   "rsi": 26.0,
    "tendance": "baissiere",
-   "support": 1.0792,
-   "resistance": 1.1104,
-   "plusBas52s": 1.0792,
+   "support": 1.0761,
+   "resistance": 1.1072,
+   "plusBas52s": 1.0761,
    "plusHaut52s": 1.2024,
-   "volatilite20j": 4.7,
+   "volatilite20j": 5.2,
    "sma50Pente": "baisse"
   }
  },
@@ -11590,12 +11598,8 @@
  "peurAvidite": {
   "valeur": 5,
   "label": "Extreme Fear",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "historique": [
-   [
-    "2026-11-10",
-    32
-   ],
    [
     "2026-11-11",
     29
@@ -11710,6 +11714,10 @@
    ],
    [
     "2026-12-09",
+    5
+   ],
+   [
+    "2026-12-10",
     5
    ]
   ],
