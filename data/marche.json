@@ -1,38 +1,30 @@
 {
- "majLe": "2026-12-25T12:17:49+00:00",
+ "majLe": "2026-12-28T14:23:57+00:00",
  "source": "OpenBB (yfinance)",
  "valeurs": {
   "DCAM": {
    "sym": "DCAM",
    "nom": "Amundi PEA Monde (MSCI World)",
    "ticker": "DCAM.PA",
-   "date": "2026-12-24",
-   "prix": 6.407,
-   "var1j": 0.66,
-   "var1s": 6.52,
-   "var1m": 5.92,
-   "var3m": 2.43,
-   "var1a": 17.88,
-   "sma20": 6.2243,
-   "sma50": 6.2457,
-   "sma200": 6.0343,
-   "rsi": 60.7,
+   "date": "2026-12-28",
+   "prix": 6.413,
+   "var1j": 0.09,
+   "var1s": 3.6,
+   "var1m": 8.05,
+   "var3m": 2.77,
+   "var1a": 18.3,
+   "sma20": 6.2397,
+   "sma50": 6.2471,
+   "sma200": 6.0391,
+   "rsi": 61.0,
    "tendance": "neutre",
    "support": 5.994,
-   "resistance": 6.414,
+   "resistance": 6.416,
    "plusBas52s": 5.2,
    "plusHaut52s": 6.425,
-   "volatilite20j": 20.3,
+   "volatilite20j": 18.1,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-10-22",
-     5.312
-    ],
-    [
-     "2025-10-23",
-     5.335
-    ],
     [
      "2025-10-24",
      5.3645
@@ -1224,6 +1216,10 @@
     [
      "2026-12-24",
      6.407
+    ],
+    [
+     "2026-12-28",
+     6.413
     ]
    ],
    "fondamentaux": {
@@ -1237,33 +1233,25 @@
    "sym": "PSP5",
    "nom": "Amundi PEA S&P 500 Screened",
    "ticker": "PSP5.PA",
-   "date": "2026-12-24",
-   "prix": 60.96,
-   "var1j": 0.76,
-   "var1s": 7.04,
-   "var1m": 6.11,
-   "var3m": 2.44,
-   "var1a": 18.65,
-   "sma20": 59.0218,
-   "sma50": 59.3389,
-   "sma200": 57.1066,
-   "rsi": 60.8,
+   "date": "2026-12-28",
+   "prix": 61.06,
+   "var1j": 0.16,
+   "var1s": 3.65,
+   "var1m": 8.57,
+   "var3m": 2.85,
+   "var1a": 19.12,
+   "sma20": 59.1743,
+   "sma50": 59.3477,
+   "sma200": 57.1568,
+   "rsi": 61.3,
    "tendance": "neutre",
    "support": 56.69,
-   "resistance": 61.01,
+   "resistance": 61.07,
    "plusBas52s": 48.555,
    "plusHaut52s": 61.56,
-   "volatilite20j": 22.7,
+   "volatilite20j": 20.2,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-10-22",
-     50.356
-    ],
-    [
-     "2025-10-23",
-     50.564
-    ],
     [
      "2025-10-24",
      50.9777
@@ -2455,6 +2443,10 @@
     [
      "2026-12-24",
      60.96
+    ],
+    [
+     "2026-12-28",
+     61.06
     ]
    ],
    "fondamentaux": {
@@ -2469,29 +2461,25 @@
    "sym": "SU",
    "nom": "Schneider Electric",
    "ticker": "SU.PA",
-   "date": "2026-12-24",
-   "prix": 235.85,
-   "var1j": 0.0,
-   "var1s": 2.7,
-   "var1m": 8.86,
-   "var3m": -18.81,
-   "var1a": 0.4,
-   "sma20": 229.185,
-   "sma50": 234.085,
-   "sma200": 264.6898,
-   "rsi": 54.8,
+   "date": "2026-12-28",
+   "prix": 235.65,
+   "var1j": -0.08,
+   "var1s": 2.1,
+   "var1m": 7.58,
+   "var3m": -20.48,
+   "var1a": -0.59,
+   "sma20": 229.9575,
+   "sma50": 233.732,
+   "sma200": 264.6138,
+   "rsi": 54.6,
    "tendance": "neutre",
-   "support": 217.7,
+   "support": 219.8,
    "resistance": 238.5,
    "plusBas52s": 215.5,
    "plusHaut52s": 312.3,
    "volatilite20j": 25.8,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-10-23",
-     249.1
-    ],
     [
      "2025-10-24",
      253.65
@@ -3687,6 +3675,10 @@
     [
      "2026-12-24",
      235.85
+    ],
+    [
+     "2026-12-28",
+     235.65
     ]
    ],
    "fondamentaux": {
@@ -3696,7 +3688,7 @@
     "per": 28.3,
     "perPrevu": 18.7,
     "rendementDiv": 1.78,
-    "capitalisation": 138573807616.0,
+    "capitalisation": 138456301568.0,
     "objectifAnalystes": 315.18,
     "objectifBas": 240.0,
     "objectifHaut": 370.0,
@@ -3739,29 +3731,25 @@
    "sym": "BNP",
    "nom": "BNP Paribas",
    "ticker": "BNP.PA",
-   "date": "2026-12-24",
-   "prix": 95.51,
-   "var1j": 0.22,
-   "var1s": 5.05,
-   "var1m": 8.26,
-   "var3m": -2.8,
-   "var1a": 18.22,
-   "sma20": 92.863,
-   "sma50": 91.1472,
-   "sma200": 95.7023,
-   "rsi": 60.2,
-   "tendance": "neutre",
+   "date": "2026-12-28",
+   "prix": 96.19,
+   "var1j": 0.71,
+   "var1s": 4.23,
+   "var1m": 6.12,
+   "var3m": -1.24,
+   "var1a": 17.42,
+   "sma20": 93.0765,
+   "sma50": 91.28,
+   "sma200": 95.7539,
+   "rsi": 62.1,
+   "tendance": "haussiere",
    "support": 88.97,
    "resistance": 96.59,
    "plusBas52s": 78.83,
    "plusHaut52s": 113.82,
-   "volatilite20j": 19.4,
+   "volatilite20j": 19.1,
    "sma50Pente": "monte",
    "closes": [
-    [
-     "2025-10-23",
-     68.72
-    ],
     [
      "2025-10-24",
      68.48
@@ -4957,6 +4945,10 @@
     [
      "2026-12-24",
      95.51
+    ],
+    [
+     "2026-12-28",
+     96.19
     ]
    ],
    "fondamentaux": {
@@ -4965,8 +4957,8 @@
     "pays": "France",
     "per": 8.4,
     "perPrevu": 7.4,
-    "rendementDiv": 6.09,
-    "capitalisation": 104678965248.0,
+    "rendementDiv": 6.07,
+    "capitalisation": 105424240640.0,
     "objectifAnalystes": 121.5,
     "objectifBas": 96.5,
     "objectifHaut": 142.0,
@@ -4975,6 +4967,13 @@
     "description": "BNP Paribas SA provides various banking and financial products and services in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. It operates through three divisions: Corporate & Institutional Banking; Commercial, Personal Banking & Services; and Investment & Protection Services. The Corporate & Institutional Banking division offers capital market, securities, financing, risk man"
    },
    "actus": [
+    {
+     "titre": "Sandisk Is Down 39% Since October, and BNP Says Flash Has Further to Fall",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-28T13:52:48Z",
+     "url": "https://247wallst.com/investing/2026/12/28/sandisk-is-down-39-since-october-and-bnp-says-flash-has-further-to-fall/",
+     "resume": "Sandisk trades at under 3 times forward earnings while its own contracts have never survived a real price decline. Spot flash is already sliding, and a rival memory play may offer the cleaner bet before January."
+    },
     {
      "titre": "BNP Paribas shares rise on reported plan to lift 2030 return target above 15%",
      "source": "Investing.com",
@@ -4995,13 +4994,6 @@
      "date": "2026-12-17T09:10:22Z",
      "url": "https://finance.yahoo.com/economy/policy/articles/3-eurozone-bank-stocks-facing-091022559.html",
      "resume": "Eurozone bank stocks just became more interesting after Pablo Hernández de Cos was confirmed as the next ECB president from 2027, with a fresh, data heavy team around him and a clear message on price stability. Policy signals like this can reshape which listed lenders benefit and"
-    },
-    {
-     "titre": "Why This Analyst Is Betting on SpaceX Stock Falling 32% from Here",
-     "source": "Barchart",
-     "date": "2026-12-16T22:20:06Z",
-     "url": "https://www.barchart.com/story/news/9319212/why-this-analyst-is-betting-on-spacex-stock-falling-32-from-here",
-     "resume": "BNP Paribas sees SpaceX stock facing 32% downside as Starlink, Starship, and AI ambitions encounter growth, competition, and execution risks."
     }
    ]
   },
@@ -5009,29 +5001,25 @@
    "sym": "LVMH",
    "nom": "LVMH",
    "ticker": "MC.PA",
-   "date": "2026-12-24",
-   "prix": 373.2,
+   "date": "2026-12-28",
+   "prix": 374.1,
    "var1j": 0.24,
-   "var1s": 2.82,
-   "var1m": -4.55,
-   "var3m": -6.42,
-   "var1a": -42.14,
-   "sma20": 383.6325,
-   "sma50": 390.466,
-   "sma200": 441.904,
-   "rsi": 42.1,
+   "var1s": 1.64,
+   "var1m": -6.72,
+   "var3m": -5.2,
+   "var1a": -41.71,
+   "sma20": 382.29,
+   "sma50": 390.008,
+   "sma200": 441.4132,
+   "rsi": 42.9,
    "tendance": "baissiere",
    "support": 357.15,
    "resistance": 404.15,
    "plusBas52s": 357.15,
    "plusHaut52s": 654.3,
-   "volatilite20j": 22.1,
+   "volatilite20j": 22.2,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-10-23",
-     620.8
-    ],
     [
      "2025-10-24",
      612.5
@@ -6227,6 +6215,10 @@
     [
      "2026-12-24",
      373.2
+    ],
+    [
+     "2026-12-28",
+     374.1
     ]
    ],
    "fondamentaux": {
@@ -6235,8 +6227,8 @@
     "pays": "France",
     "per": 17.0,
     "perPrevu": 16.0,
-    "rendementDiv": 3.49,
-    "capitalisation": 183103193088.0,
+    "rendementDiv": 3.48,
+    "capitalisation": 183544758272.0,
     "objectifAnalystes": 467.91,
     "objectifBas": 350.0,
     "objectifHaut": 590.0,
@@ -6298,18 +6290,6 @@
    "volatilite20j": 70.1,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-10-21",
-     181.16
-    ],
-    [
-     "2025-10-22",
-     180.28
-    ],
-    [
-     "2025-10-23",
-     182.16
-    ],
     [
      "2025-10-24",
      186.26
@@ -7504,32 +7484,32 @@
    },
    "actus": [
     {
-     "titre": "Does 'The Big Short's' Michael Burry Know Something Wall Street Doesn't? The Esteemed Investor Sees Only 'a Fairly Small Place' for Frontier Artificial Intelligence (AI) Models in 5 Years",
-     "source": "Motley Fool",
-     "date": "2026-12-25T11:42:01Z",
-     "url": "https://www.fool.com/investing/2026/12/25/does-the-big-short-s-michael-burry-know-something-wall-street-doesn-t-the-esteemed-investor-sees-only-a-fairly-small-place-for-frontier-artificial-intelligence-ai-models-in-5-years/",
-     "resume": "Burry has been a vocal critic of the artificial intelligence trade in recent years."
+     "titre": "Nvidia stock price in 2030: What a $1,000 investment could be worth",
+     "source": "Yahoo Personal Finance",
+     "date": "2026-12-28T14:17:03Z",
+     "url": "https://finance.yahoo.com/personal-finance/investing/article/nvidia-stock-price-in-2030-what-a-1000-investment-could-be-worth-141703755.html",
+     "resume": "What could $1,000 in Nvidia be worth in 2030? One analyst's scenarios range from about $280 to $3,200. See the assumptions behind the range and five swing factors to watch."
     },
     {
-     "titre": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
-     "source": "Simply Wall St.",
-     "date": "2026-12-25T11:37:15Z",
-     "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html",
-     "resume": "Recent developments in the AI chip market have seen significant changes in financial practices among major players, with Nvidia reportedly offering extended payment terms to key clients like Amazon and Meta for their high-end AI chips. These terms have granted up to 364 days for "
+     "titre": "Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law",
+     "source": "MT Newswires",
+     "date": "2026-12-28T14:12:03Z",
+     "url": "https://finance.yahoo.com/technology/articles/shares-us-chipmakers-fall-rare-141203027.html",
+     "resume": "(Updates with additional context in the second paragraph and details about rare earth stocks in the"
     },
     {
-     "titre": "Is Nvidia Stock a Buy Right Now?",
-     "source": "Motley Fool",
-     "date": "2026-12-25T11:20:03Z",
-     "url": "https://www.fool.com/investing/2026/12/25/is-nvidia-stock-a-buy-right-now/",
-     "resume": "A patient investor can buy this AI leader at just 8.1 times projected earnings."
+     "titre": "Trump won't sign chip export bill, but it will still become law",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-28T14:09:15Z",
+     "url": "https://finance.yahoo.com/video/trump-wont-sign-chip-export-bill-but-it-will-still-become-law-140915772.html",
+     "resume": "Henrietta Treyz, Veda Partners Managing Partner and Director of Economic Policy, joins \"The 8:30\" host Jake Conley to discuss President Trump saying he won't sign the Export Controls Modernization Act, which would impose sweeping export controls on US chips, but also won't veto i"
     },
     {
-     "titre": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-     "source": "International Business Times",
-     "date": "2026-12-25T11:11:01Z",
-     "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
-     "resume": "Apple was the best-performing asset examined, while Ethereum produced the largest loss."
+     "titre": "A 64-Year-Old Who Bought 1,000 Super Micro Shares at $4 Just Watched a Dilution Plan Send It Down 6%. Here’s What’s Left of His $23,000 Gain",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-28T14:08:13Z",
+     "url": "https://247wallst.com/investing/2026/12/28/a-64-year-old-who-bought-1000-super-micro-shares-at-4-just-watched-a-dilution-plan-send-it-down-6-heres-whats-left-of-his-23000-gain/",
+     "resume": "Super Micro wants permission to print hundreds of millions of new shares, and a February vote will decide how much of the AI windfall longtime holders keep. The filing hints at why the company needs the cash, and one rival escapes the sting."
     }
    ]
   },
@@ -7672,32 +7652,32 @@
    },
    "actus": [
     {
-     "titre": "Anthropic vs. SpaceX: Which Stock Is the Better Buy?",
-     "source": "Motley Fool",
-     "date": "2026-12-25T11:03:01Z",
-     "url": "https://www.fool.com/investing/2026/12/25/anthropic-vs-spacex-which-stock-is-the-better-buy/",
-     "resume": "Two trillion-dollar IPOs, one choice. Here's which stock looks like the better buy."
+     "titre": "Google follows Anthropic in blocking AI from breaking 'widely used cryptography'",
+     "source": "Yahoo Finance",
+     "date": "2026-12-28T14:12:22Z",
+     "url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html",
+     "resume": "Google is restricting the use of its Gemini AI models to break widely used encryption, following similar moves by Anthropic and OpenAI."
     },
     {
-     "titre": "Warning for Anthropic at $2.1 Trillion: It’s “Producing Risk Faster Than We Can Assess It,” per David Sacks",
-     "source": "TIKR",
-     "date": "2026-12-25T09:50:45Z",
-     "url": "https://www.tikr.com/blog/warning-for-anthropic-at-2-1-trillion-its-producing-risk-faster-than-we-can-assess-it-per-david-sacks?ref=yahoofinance&tlnk=yf-261225-fhp2hxvj",
-     "resume": "Key TakeawaysAnthropic hit a record high on Dec. 24 at about $2."
+     "titre": "In 2027, we'll become bot bosses",
+     "source": "Yahoo Finance",
+     "date": "2026-12-28T13:40:35Z",
+     "url": "https://finance.yahoo.com/technology/article/in-2027-well-become-bot-bosses-134035945.html",
+     "resume": "AI agents will become more ubiquitous in 2027."
     },
     {
-     "titre": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO",
-     "source": "TIKR",
-     "date": "2026-12-25T09:48:19Z",
-     "url": "https://www.tikr.com/blog/bad-news-for-anthropic-open-source-trails-the-frontier-by-only-2-to-5-months-per-hugging-faces-ceo?ref=yahoofinance&tlnk=yf-261225-f74hwffx",
-     "resume": "Key TakeawaysAnthropic closed at a record high on Dec. 24 and is now worth about $2."
+     "titre": "Microsoft CEO Satya Nadella just delivered a warning on the AI spending frenzy",
+     "source": "Yahoo Finance",
+     "date": "2026-12-28T13:10:36Z",
+     "url": "https://finance.yahoo.com/technology/article/microsoft-ceo-satya-nadella-just-delivered-a-warning-on-the-ai-spending-frenzy-131036392.html",
+     "resume": "Leave it to Satya Nadella to leave everyone thinking."
     },
     {
-     "titre": "3 Winning AI Stocks to Double Up On for 2027",
-     "source": "Motley Fool",
-     "date": "2026-12-25T09:43:01Z",
-     "url": "https://www.fool.com/investing/2026/12/25/3-winning-ai-stocks-to-double-up-on-for-2027-anthropic-marvell-amazon/",
-     "resume": "With the new year approaching, Anthropic, Marvell, and Amazon are AI stocks investors should consider adding to their portfolios. Here's why."
+     "titre": "Citi Says Anthropic Pays SpaceX Nearly 3 Times the Going Rate for Compute",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-28T12:43:10Z",
+     "url": "https://247wallst.com/investing/2026/12/28/citi-says-anthropic-pays-spacex-nearly-3-times-the-going-rate-for-compute/",
+     "resume": "SpaceX is booking billions from a single AI customer, and a Citi note questions how long that premium can last. Before the next earnings report, one number from SpaceX's last quarter will show whether the demand is real."
     }
    ]
   },
@@ -7705,37 +7685,25 @@
    "sym": "BTC",
    "nom": "Bitcoin",
    "ticker": "BTC-USD",
-   "date": "2026-12-25",
-   "prix": 50181.7812,
-   "var1j": 2.02,
-   "var1s": 8.14,
-   "var1m": 10.63,
-   "var3m": -38.1,
-   "var1a": -34.94,
-   "sma20": 46885.4475,
-   "sma50": 56611.1348,
-   "sma200": 68447.0382,
-   "rsi": 50.0,
+   "date": "2026-12-28",
+   "prix": 48406.5781,
+   "var1j": -1.69,
+   "var1s": 3.0,
+   "var1m": 2.12,
+   "var3m": -39.5,
+   "var1a": -36.2,
+   "sma20": 47160.7303,
+   "sma50": 55021.8628,
+   "sma200": 68246.8454,
+   "rsi": 45.3,
    "tendance": "baissiere",
    "support": 42477.9258,
    "resistance": 51023.4492,
    "plusBas52s": 40863.9297,
    "plusHaut52s": 87363.7578,
-   "volatilite20j": 60.5,
+   "volatilite20j": 54.6,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-03-01",
-     65738.1016
-    ],
-    [
-     "2026-03-02",
-     68775.8516
-    ],
-    [
-     "2026-03-03",
-     68293.6484
-    ],
     [
      "2026-03-04",
      72710.5781
@@ -8922,37 +8890,49 @@
     ],
     [
      "2026-12-25",
-     50181.7812
+     49856.1289
+    ],
+    [
+     "2026-12-26",
+     49297.6445
+    ],
+    [
+     "2026-12-27",
+     49236.9883
+    ],
+    [
+     "2026-12-28",
+     48406.5781
     ]
    ],
    "actus": [
     {
-     "titre": "Galaxy Digital (GLXY) Rallies Into Year-End. Here’s What’s Driving the Gains",
-     "source": "Insider Monkey",
-     "date": "2026-12-25T11:44:28Z",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/galaxy-digital-glxy-rallies-end-114428735.html",
-     "resume": "Galaxy Digital (NASDAQ:GLXY) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Galaxy Digital saw its share price climb by 8.85 percent on Thursday to finish at $10.70 apiece, primarily driven by a Santa Claus rally coupled with Bitcoin’s surge to the $49,00"
+     "titre": "Why Strategy Stock Tracks Bitcoin Weakness More Than Its Latest Capital Moves",
+     "source": "Simply Wall St.",
+     "date": "2026-12-28T14:06:35Z",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/why-strategy-stock-tracks-bitcoin-140635765.html",
+     "resume": "Strategy holds about 855,000 bitcoin, with the position reported at roughly US$23b below cost, while recent equity issuance funded preferred share buybacks, cash reserves, and additional bitcoin purchases. The business now blends a leveraged bitcoin exposure with active capital r"
     },
     {
-     "titre": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
-     "source": "Insider Monkey",
-     "date": "2026-12-25T11:41:37Z",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-sends-iren-114137410.html",
-     "resume": "IREN Ltd. (NASDAQ:IREN) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. IREN Ltd. climbed by 8.62 percent on Thursday to finish at $13.74 apiece, amid a Santa Claus rally in both the equities and the cryptocurrency markets, further supported by renewed AI "
+     "titre": "He Dumps $400,000 of Bitcoin at 69 as It Crashes to a Yearly Low Near $43,000. Booking the Loss Shrinks the Tax on His Social Security",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-28T14:03:27Z",
+     "url": "https://247wallst.com/personal-finance/social-security/2026/12/28/he-dumps-400000-of-bitcoin-at-69-as-it-crashes-to-a-yearly-low-near-43000-booking-the-loss-shrinks-the-tax-on-his-social-security/",
+     "resume": "A crypto loss usually feels like pure pain, but for one retiree living on Social Security it quietly rewrites the tax math on his benefits. The twist hides in a number the IRS calls provisional income."
     },
     {
-     "titre": "Strategy Inc. (MSTR) Stock Gets a Festive Lift. Here’s What’s Happening",
-     "source": "Insider Monkey",
-     "date": "2026-12-25T11:31:28Z",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-inc-mstr-stock-gets-113128463.html",
-     "resume": "Strategy Inc. (NASDAQ:MSTR) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. Strategy Inc. (NASDAQ:MSTR) grew its share price by 7.31 percent on Thursday to finish at $65.90 as investors gobbled up its shares following Bitcoin’s surge to the $49,000 level. "
+     "titre": "Strive Lifts Bitcoin Treasury to 44,444 BTC as Stock Sales Raise $26.7 Million",
+     "source": "Unchained",
+     "date": "2026-12-28T14:00:58Z",
+     "url": "https://unchainedcrypto.com/strive-lifts-bitcoin-treasury-to-44444-btc-as-stock-sales-raise-26-7-million/",
+     "resume": "The Nasdaq-listed company bought 94 bitcoin from Dec. 19 to Dec. 24 at an average of about $48,344 each, a new SEC filing shows."
     },
     {
-     "titre": "CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead?",
-     "source": "Insider Monkey",
-     "date": "2026-12-25T11:28:26Z",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-clsk-joins-santa-claus-112826461.html",
-     "resume": "CleanSpark Inc. (NASDAQ:CLSK) is one of the 10 Stocks Investors Are Buying in this Santa Claus Rally. CleanSpark rallied for a second day on Thursday, jumping 6.44 percent to close at $5.29 apiece, mirroring a Santa Claus rally in both the equities and crypto markets. Santa Claus"
+     "titre": "US launches 'precision strike' against Cuba, stock futures fall",
+     "source": "Yahoo Finance",
+     "date": "2026-12-28T12:13:07Z",
+     "url": "https://finance.yahoo.com/markets/article/us-launches-precision-strike-against-cuba-stock-futures-fall-121307193.html",
+     "resume": "The US strikes open up questions about further involvement in the Latin American country."
     }
    ]
   },
@@ -8960,37 +8940,25 @@
    "sym": "ETH",
    "nom": "Ethereum",
    "ticker": "ETH-USD",
-   "date": "2026-12-25",
-   "prix": 1608.16,
-   "var1j": 3.09,
-   "var1s": 4.42,
-   "var1m": 13.86,
-   "var3m": -32.55,
-   "var1a": -33.58,
-   "sma20": 1476.7047,
-   "sma50": 1663.1127,
-   "sma200": 2035.3369,
-   "rsi": 54.8,
+   "date": "2026-12-28",
+   "prix": 1536.46,
+   "var1j": -2.6,
+   "var1s": 0.81,
+   "var1m": 6.54,
+   "var3m": -33.78,
+   "var1a": -33.64,
+   "sma20": 1495.1824,
+   "sma50": 1624.701,
+   "sma200": 2034.045,
+   "rsi": 48.2,
    "tendance": "baissiere",
    "support": 1303.34,
-   "resistance": 1621.7766,
+   "resistance": 1623.6746,
    "plusBas52s": 1245.5219,
    "plusHaut52s": 2805.499,
-   "volatilite20j": 57.3,
+   "volatilite20j": 52.0,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-03-01",
-     1939.0667
-    ],
-    [
-     "2026-03-02",
-     2027.2689
-    ],
-    [
-     "2026-03-03",
-     1982.7689
-    ],
     [
      "2026-03-04",
      2126.5054
@@ -10177,37 +10145,49 @@
     ],
     [
      "2026-12-25",
-     1608.16
+     1587.8247
+    ],
+    [
+     "2026-12-26",
+     1578.0806
+    ],
+    [
+     "2026-12-27",
+     1577.5526
+    ],
+    [
+     "2026-12-28",
+     1536.46
     ]
    ],
    "actus": [
     {
-     "titre": "Starknet (STRK) Jumps 18% on Christmas, Beating Every Other Top 100 Coin",
+     "titre": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Announces US Strike on Cuba",
+     "source": "MT Newswires",
+     "date": "2026-12-28T13:23:42Z",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132342864.html",
+     "resume": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.7%, and the actively t"
+    },
+    {
+     "titre": "Lido Is Moving $397 Million in ETH Off One Operator After a Security Incident",
+     "source": "Unchained",
+     "date": "2026-12-28T12:45:33Z",
+     "url": "https://unchainedcrypto.com/lido-is-moving-397-million-in-eth-off-one-operator-after-a-security-incident/",
+     "resume": "Most of Launchnodes’ stake is going to other Lido operators over about 17 days, and Lido will ask the company to cover an estimated 421 ETH impact."
+    },
+    {
+     "titre": "Why Bitcoin Miners Are at the Heart of Starknet’s 49% Price Rally",
      "source": "BeInCrypto",
-     "date": "2026-12-25T11:19:51Z",
-     "url": "https://beincrypto.com/starknet-price-rally-bitcoin-miners-vote/?utm_source=yahoo&utm_medium=syndication",
-     "resume": "Starknet token leads Christmas Day's top crypto gainers as STRK holders vote on a plan to pay Bitcoin miners."
+     "date": "2026-12-28T08:09:42Z",
+     "url": "https://beincrypto.com/bitcoin-miners-heart-starknet-rally/?utm_source=yahoo&utm_medium=syndication",
+     "resume": "Bitcoin miners could soon earn another cryptocurrency without buying new equipment or increasing their electricity consumption."
     },
     {
-     "titre": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
-     "source": "International Business Times",
-     "date": "2026-12-25T11:11:01Z",
-     "url": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
-     "resume": "Apple was the best-performing asset examined, while Ethereum produced the largest loss."
-    },
-    {
-     "titre": "Sberbank opens crypto buying to every customer in its app, with a 300,000-ruble cap",
-     "source": "99bitcoins",
-     "date": "2026-12-25T08:45:58Z",
-     "url": "https://99bitcoins.com/news/sberbank-crypto-buying-all-customers-app/",
-     "resume": "Sberbank, Russia’s largest bank, has opened crypto buying to all of its customers inside its main banking app, SberBank Online. The bank’s investment arm announced the launch on December 24, calling Sber the first bank on the Russian market to let every user swap rubles for crypt"
-    },
-    {
-     "titre": "Zilliqa publishes ZIL migration list: 1.36 million entries, claims from around January 4",
-     "source": "99bitcoins",
-     "date": "2026-12-25T08:41:20Z",
-     "url": "https://99bitcoins.com/news/zilliqa-zil-migration-list-claims-january/",
-     "resume": "Zilliqa has published the list that decides who gets ZIL on Ethereum: 1,357,874 entries holding 20,463,874,221 ZIL, taken from the final state of its frozen Zilliqa 2 chain. Claims are expected to open around January 4, 2027, and until then holders have nothing to sign and nothin"
+     "titre": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027",
+     "source": "Motley Fool",
+     "date": "2026-12-27T22:07:44Z",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/",
+     "resume": "Bitcoin's recent stability and improving ETF demand offer some encouragement, but lingering economic uncertainty and selling pressure could shape crypto markets heading into the new year."
     }
    ]
   },
@@ -10215,37 +10195,25 @@
    "sym": "SOL",
    "nom": "Solana",
    "ticker": "SOL-USD",
-   "date": "2026-12-25",
-   "prix": 62.21,
-   "var1j": 1.55,
-   "var1s": 4.66,
-   "var1m": 8.04,
-   "var3m": -39.47,
-   "var1a": -30.0,
-   "sma20": 58.5749,
-   "sma50": 67.8123,
-   "sma200": 84.9638,
-   "rsi": 50.1,
+   "date": "2026-12-28",
+   "prix": 58.85,
+   "var1j": -1.5,
+   "var1s": -0.5,
+   "var1m": -0.67,
+   "var3m": -41.59,
+   "var1a": -31.03,
+   "sma20": 58.4513,
+   "sma50": 66.0464,
+   "sma200": 84.8774,
+   "rsi": 43.0,
    "tendance": "baissiere",
    "support": 53.0034,
    "resistance": 63.2027,
    "plusBas52s": 53.0034,
    "plusHaut52s": 124.6174,
-   "volatilite20j": 57.3,
+   "volatilite20j": 48.7,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-03-01",
-     83.5777
-    ],
-    [
-     "2026-03-02",
-     86.6345
-    ],
-    [
-     "2026-03-03",
-     87.0198
-    ],
     [
      "2026-03-04",
      90.8343
@@ -11432,37 +11400,49 @@
     ],
     [
      "2026-12-25",
-     62.21
+     61.3613
+    ],
+    [
+     "2026-12-26",
+     59.9285
+    ],
+    [
+     "2026-12-27",
+     59.7468
+    ],
+    [
+     "2026-12-28",
+     58.85
     ]
    ],
    "actus": [
     {
-     "titre": "Crypto Market Today, Dec. 24: Bitcoin, Ethereum, and Solana Climb as Wall Street's Holiday Optimism Spills Into Crypto",
+     "titre": "Crypto Market Today, Dec. 27: Bitcoin Holds Near $50,000 as Crypto Markets Search for Direction Ahead of 2027",
      "source": "Motley Fool",
-     "date": "2026-12-24T22:41:22Z",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/crypto-market-today-dec-24-bitcoin-ethereum-and-solana-climb-as-wall-street-s-holiday-optimism-spills-into-crypto/",
-     "resume": "Easing trade tensions and renewed investor confidence helped lift cryptocurrencies, although questions remain about whether the recovery can carry into 2027."
+     "date": "2026-12-27T22:07:44Z",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/27/crypto-market-today-dec-27-bitcoin-holds-near-usd50-000-as-crypto-markets-search-for-direction-ahead-of-2027/",
+     "resume": "Bitcoin's recent stability and improving ETF demand offer some encouragement, but lingering economic uncertainty and selling pressure could shape crypto markets heading into the new year."
     },
     {
-     "titre": "Ripple veteran calls XRP-linked firm’s collapse ‘a punch in the gut’",
+     "titre": "ChatGPT Identifies the Cryptocurrency That Could Pose the Biggest Threat to XRP",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-27T16:07:54Z",
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/27/chatgpt-identifies-the-cryptocurrency-that-could-pose-the-biggest-threat-to-xrp/",
+     "resume": "Wall Street's clearinghouse just opened its tokenization service to only two blockchains, and XRP wasn't one of them. ChatGPT sees a rival gaining ground, yet it also flags a quieter danger that sits outside the crypto rankings entirely."
+    },
+    {
+     "titre": "XRP could post worst-ever Q4 loss",
      "source": "TheStreet",
-     "date": "2026-12-24T21:10:00Z",
-     "url": "https://www.thestreet.com/crypto/markets/ripple-veteran-calls-xrp-linked-firms-collapse-a-punch-in-the-gut",
-     "resume": "Ripple-linked network shuts down after hackers drain 2,000 accounts"
+     "date": "2026-12-27T15:19:37Z",
+     "url": "https://www.thestreet.com/crypto/markets/xrp-could-post-worst-ever-q4-loss",
+     "resume": "This year, XRP is poised to post its worst loss in a year’s fourth quarter."
     },
     {
-     "titre": "SOL Strategies Sells 35% of its Solana Holdings to Repay Debt",
-     "source": "CryptoProwl",
-     "date": "2026-12-24T17:08:00Z",
-     "url": "https://www.cryptoprowl.com/releases/sol-strategies-sells-35-of-its-solana-holdings-to-repay-debt-8537",
-     "resume": "SOL Strategies (NASDAQ: $STKE), a Nasdaq-listed company built around holding and staking Solana (CRYPTO: $SOL), has..."
-    },
-    {
-     "titre": "Before the bell: Crypto turns green just in time for Christmas",
-     "source": "TheStreet",
-     "date": "2026-12-24T16:41:38Z",
-     "url": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-turns-green-just-in-time-for-christmas",
-     "resume": "After a December mostly in the red, both cryptocurrencies and related stocks are rising on Christmas Eve."
+     "titre": "Crypto Market Today, Dec. 26: Crypto Markets Show Signs of Life as Bitcoin Holds Near $50,000 Heading Into 2027",
+     "source": "Motley Fool",
+     "date": "2026-12-26T22:16:03Z",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/26/crypto-market-today-dec-26-crypto-markets-show-signs-of-life-as-bitcoin-holds-near-usd50-000-heading-into-2027/",
+     "resume": "Bitcoin's return above $50,000 and a surge in ETF inflows offer fresh signs of stability, although lingering investor caution could test the market's recovery heading into 2027."
     }
    ]
   }
@@ -11472,23 +11452,23 @@
    "sym": "CAC40",
    "nom": "CAC 40",
    "ticker": "^FCHI",
-   "date": "2026-12-24",
-   "prix": 8382.2002,
-   "var1j": 0.32,
-   "var1s": 3.81,
-   "var1m": 5.03,
-   "var3m": 3.76,
-   "var1a": 2.86,
-   "sma20": 8246.42,
-   "sma50": 8134.6454,
-   "sma200": 8198.2687,
-   "rsi": 60.9,
+   "date": "2026-12-28",
+   "prix": 8390.1904,
+   "var1j": 0.1,
+   "var1s": 2.89,
+   "var1m": 3.47,
+   "var3m": 4.41,
+   "var1a": 2.38,
+   "sma20": 8258.125,
+   "sma50": 8143.3152,
+   "sma200": 8200.3472,
+   "rsi": 61.3,
    "tendance": "haussiere",
    "support": 8002.4399,
    "resistance": 8406.46,
    "plusBas52s": 7505.27,
    "plusHaut52s": 8755.0303,
-   "volatilite20j": 13.3,
+   "volatilite20j": 13.2,
    "sma50Pente": "monte"
   },
   "SP500": {
@@ -11564,90 +11544,78 @@
    "sym": "VIX",
    "nom": "VIX (peur des marchés US)",
    "ticker": "^VIX",
-   "date": "2026-12-24",
-   "prix": 14.82,
-   "var1j": -5.48,
-   "var1s": -27.28,
-   "var1m": -47.61,
-   "var3m": -7.78,
-   "var1a": 4.37,
-   "sma20": 20.762,
-   "sma50": 21.3638,
-   "sma200": 18.65,
-   "rsi": 38.5,
+   "date": "2026-12-28",
+   "prix": 16.92,
+   "var1j": 14.17,
+   "var1s": -2.7,
+   "var1m": -36.87,
+   "var3m": 5.49,
+   "var1a": 18.07,
+   "sma20": 20.4175,
+   "sma50": 21.3024,
+   "sma200": 18.6228,
+   "rsi": 43.1,
    "tendance": "neutre",
    "support": 14.69,
    "resistance": 27.95,
    "plusBas52s": 13.8,
    "plusHaut52s": 40.03,
-   "volatilite20j": 168.1,
+   "volatilite20j": 174.5,
    "sma50Pente": "monte"
   },
   "US10Y": {
    "sym": "US10Y",
    "nom": "Taux US 10 ans",
    "ticker": "^TNX",
-   "date": "2026-12-24",
-   "prix": 5.028,
-   "var1j": 0.0,
-   "var1s": 1.15,
-   "var1m": 2.53,
-   "var3m": -3.01,
-   "var1a": 20.6,
-   "sma20": 4.9732,
-   "sma50": 4.9879,
-   "sma200": 4.7026,
-   "rsi": 55.8,
+   "date": "2026-12-28",
+   "prix": 5.024,
+   "var1j": -0.08,
+   "var1s": 0.9,
+   "var1m": 3.63,
+   "var3m": -4.12,
+   "var1a": 21.47,
+   "sma20": 4.9776,
+   "sma50": 4.9866,
+   "sma200": 4.7063,
+   "rsi": 55.3,
    "tendance": "neutre",
    "support": 4.823,
    "resistance": 5.097,
    "plusBas52s": 3.956,
    "plusHaut52s": 5.364,
-   "volatilite20j": 15.7,
+   "volatilite20j": 14.5,
    "sma50Pente": "baisse"
   },
   "EURUSD": {
    "sym": "EURUSD",
    "nom": "Euro / dollar",
    "ticker": "EURUSD=X",
-   "date": "2026-12-25",
-   "prix": 1.0716,
-   "var1j": 0.39,
-   "var1s": -0.14,
-   "var1m": -2.32,
-   "var3m": -5.78,
-   "var1a": -8.32,
-   "sma20": 1.0786,
-   "sma50": 1.0983,
+   "date": "2026-12-28",
+   "prix": 1.0676,
+   "var1j": 0.01,
+   "var1s": -0.51,
+   "var1m": -2.68,
+   "var3m": -6.13,
+   "var1a": -8.66,
+   "sma20": 1.0784,
+   "sma50": 1.0982,
    "sma200": 1.14,
-   "rsi": 37.6,
+   "rsi": 32.2,
    "tendance": "baissiere",
    "support": 1.0665,
    "resistance": 1.0932,
    "plusBas52s": 1.0665,
    "plusHaut52s": 1.2024,
-   "volatilite20j": 6.9,
+   "volatilite20j": 6.7,
    "sma50Pente": "baisse"
   }
  },
  "erreurs": {},
  "peurAvidite": {
-  "valeur": 15,
+  "valeur": 13,
   "label": "Extreme Fear",
-  "date": "2026-12-25",
+  "date": "2026-12-28",
   "historique": [
-   [
-    "2026-11-26",
-    11
-   ],
-   [
-    "2026-11-27",
-    12
-   ],
-   [
-    "2026-11-28",
-    10
-   ],
    [
     "2026-11-29",
     11
@@ -11755,6 +11723,18 @@
    [
     "2026-12-25",
     15
+   ],
+   [
+    "2026-12-26",
+    15
+   ],
+   [
+    "2026-12-27",
+    16
+   ],
+   [
+    "2026-12-28",
+    13
    ]
   ],
   "source": "alternative.me (Crypto Fear & Greed Index)"
