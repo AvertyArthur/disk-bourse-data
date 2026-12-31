@@ -1,34 +1,30 @@
 {
- "majLe": "2026-12-30T12:54:11+00:00",
+ "majLe": "2026-12-31T13:11:16+00:00",
  "source": "OpenBB (yfinance)",
  "valeurs": {
   "DCAM": {
    "sym": "DCAM",
    "nom": "Amundi PEA Monde (MSCI World)",
    "ticker": "DCAM.PA",
-   "date": "2026-12-30",
-   "prix": 6.462,
-   "var1j": 0.4,
-   "var1s": 2.28,
-   "var1m": 4.72,
-   "var3m": 3.08,
-   "var1a": 18.03,
-   "sma20": 6.2643,
-   "sma50": 6.2516,
-   "sma200": 6.0492,
-   "rsi": 63.5,
+   "date": "2026-12-31",
+   "prix": 6.393,
+   "var1j": -0.58,
+   "var1s": 0.44,
+   "var1m": 2.47,
+   "var3m": 2.27,
+   "var1a": 16.38,
+   "sma20": 6.2671,
+   "sma50": 6.2523,
+   "sma200": 6.0543,
+   "rsi": 58.6,
    "tendance": "neutre",
    "support": 5.994,
-   "resistance": 6.464,
+   "resistance": 6.47,
    "plusBas52s": 5.2,
-   "plusHaut52s": 6.464,
-   "volatilite20j": 17.4,
+   "plusHaut52s": 6.47,
+   "volatilite20j": 17.3,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-10-27",
-     5.412
-    ],
     [
      "2025-10-28",
      5.423
@@ -1223,12 +1219,16 @@
     ],
     [
      "2026-12-30",
-     6.462
+     6.43
+    ],
+    [
+     "2026-12-31",
+     6.393
     ]
    ],
    "fondamentaux": {
     "nomComplet": "Amundi PEA Monde (MSCI World) UCITS ETF",
-    "per": 21.3,
+    "per": 21.1,
     "rendementDiv": 0.0
    },
    "actus": []
@@ -1237,29 +1237,25 @@
    "sym": "PSP5",
    "nom": "Amundi PEA S&P 500 Screened",
    "ticker": "PSP5.PA",
-   "date": "2026-12-30",
-   "prix": 61.51,
-   "var1j": 0.56,
-   "var1s": 2.35,
-   "var1m": 5.06,
-   "var3m": 3.01,
-   "var1a": 19.23,
-   "sma20": 59.4115,
-   "sma50": 59.3824,
-   "sma200": 57.261,
-   "rsi": 63.6,
+   "date": "2026-12-31",
+   "prix": 60.7,
+   "var1j": -0.69,
+   "var1s": 0.33,
+   "var1m": 2.27,
+   "var3m": 1.69,
+   "var1a": 17.28,
+   "sma20": 59.429,
+   "sma50": 59.3806,
+   "sma200": 57.3124,
+   "rsi": 58.0,
    "tendance": "neutre",
    "support": 56.69,
-   "resistance": 61.52,
+   "resistance": 61.58,
    "plusBas52s": 48.555,
-   "plusHaut52s": 61.56,
-   "volatilite20j": 19.5,
+   "plusHaut52s": 61.58,
+   "volatilite20j": 19.4,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-10-27",
-     51.442
-    ],
     [
      "2025-10-28",
      51.543
@@ -2454,12 +2450,16 @@
     ],
     [
      "2026-12-30",
-     61.51
+     61.12
+    ],
+    [
+     "2026-12-31",
+     60.7
     ]
    ],
    "fondamentaux": {
     "nomComplet": "Amundi PEA S&P 500 UCITS ETF Acc",
-    "per": 23.0,
+    "per": 23.9,
     "rendementDiv": 0.0,
     "frais": 0.12
    },
@@ -2469,29 +2469,25 @@
    "sym": "SU",
    "nom": "Schneider Electric",
    "ticker": "SU.PA",
-   "date": "2026-12-30",
-   "prix": 237.05,
-   "var1j": -0.61,
-   "var1s": 2.33,
-   "var1m": 5.19,
-   "var3m": -18.98,
-   "var1a": -1.5,
-   "sma20": 231.0225,
-   "sma50": 233.331,
-   "sma200": 264.5143,
-   "rsi": 55.5,
+   "date": "2026-12-31",
+   "prix": 237.4,
+   "var1j": -0.06,
+   "var1s": 0.66,
+   "var1m": 3.13,
+   "var3m": -21.65,
+   "var1a": -2.88,
+   "sma20": 231.27,
+   "sma50": 233.107,
+   "sma200": 264.518,
+   "rsi": 56.0,
    "tendance": "neutre",
    "support": 219.8,
    "resistance": 238.75,
    "plusBas52s": 215.5,
    "plusHaut52s": 312.3,
-   "volatilite20j": 23.9,
+   "volatilite20j": 23.5,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-10-28",
-     256.05
-    ],
     [
      "2025-10-29",
      257.4
@@ -3686,7 +3682,11 @@
     ],
     [
      "2026-12-30",
-     237.05
+     237.55
+    ],
+    [
+     "2026-12-31",
+     237.4
     ]
    ],
    "fondamentaux": {
@@ -3695,8 +3695,8 @@
     "pays": "France",
     "per": 28.5,
     "perPrevu": 18.8,
-    "rendementDiv": 1.76,
-    "capitalisation": 139278876672.0,
+    "rendementDiv": 1.77,
+    "capitalisation": 139484512256.0,
     "objectifAnalystes": 315.18,
     "objectifBas": 240.0,
     "objectifHaut": 370.0,
@@ -3739,29 +3739,25 @@
    "sym": "BNP",
    "nom": "BNP Paribas",
    "ticker": "BNP.PA",
-   "date": "2026-12-30",
-   "prix": 97.0,
-   "var1j": 0.08,
-   "var1s": 3.2,
-   "var1m": 6.2,
-   "var3m": 5.96,
-   "var1a": 20.39,
-   "sma20": 93.581,
-   "sma50": 91.6782,
-   "sma200": 95.8659,
-   "rsi": 64.2,
+   "date": "2026-12-31",
+   "prix": 96.51,
+   "var1j": -0.54,
+   "var1s": 1.27,
+   "var1m": 4.04,
+   "var3m": 4.83,
+   "var1a": 21.09,
+   "sma20": 93.6875,
+   "sma50": 91.8728,
+   "sma200": 95.9379,
+   "rsi": 61.7,
    "tendance": "haussiere",
    "support": 88.97,
    "resistance": 97.44,
    "plusBas52s": 78.83,
    "plusHaut52s": 113.82,
-   "volatilite20j": 18.3,
+   "volatilite20j": 17.6,
    "sma50Pente": "monte",
    "closes": [
-    [
-     "2025-10-28",
-     66.74
-    ],
     [
      "2025-10-29",
      66.94
@@ -4956,27 +4952,30 @@
     ],
     [
      "2026-12-30",
-     97.0
+     97.03
+    ],
+    [
+     "2026-12-31",
+     96.51
     ]
    ],
    "fondamentaux": {
     "nomComplet": "BNP Paribas SA",
     "secteur": "Financial Services",
     "pays": "France",
-    "per": 8.5,
+    "per": 8.4,
     "perPrevu": 7.5,
     "rendementDiv": 5.98,
-    "capitalisation": 106311999488.0,
+    "capitalisation": 105774964736.0,
     "objectifAnalystes": 121.5,
     "objectifBas": 96.5,
     "objectifHaut": 142.0,
-    "avisAnalystes": "buy",
     "nbAnalystes": 19.0,
     "description": "BNP Paribas SA provides various banking and financial products and services in Europe, the Middle East, Africa, the Americas, and the Asia Pacific. It operates through three divisions: Corporate & Institutional Banking; Commercial, Personal Banking & Services; and Investment & Protection Services. The Corporate & Institutional Banking division offers capital market, securities, financing, risk man"
    },
    "actus": [
     {
-     "titre": "ETF Central: iCapital Managing Director Nick Parcharidis",
+     "titre": "iCapital Managing Director Nick Parcharidis",
      "source": "NYSE",
      "date": "2026-12-30T03:01:57Z",
      "url": "https://finance.yahoo.com/video/etf-central-icapital-managing-director-030157203.html",
@@ -5009,29 +5008,25 @@
    "sym": "LVMH",
    "nom": "LVMH",
    "ticker": "MC.PA",
-   "date": "2026-12-30",
-   "prix": 371.4,
-   "var1j": -0.24,
-   "var1s": 1.06,
-   "var1m": -6.15,
-   "var3m": -2.13,
-   "var1a": -42.36,
-   "sma20": 379.8575,
-   "sma50": 389.375,
-   "sma200": 440.4947,
-   "rsi": 41.2,
+   "date": "2026-12-31",
+   "prix": 366.1,
+   "var1j": -1.25,
+   "var1s": -1.67,
+   "var1m": -8.02,
+   "var3m": -3.29,
+   "var1a": -41.82,
+   "sma20": 378.3575,
+   "sma50": 388.912,
+   "sma200": 440.0322,
+   "rsi": 37.5,
    "tendance": "baissiere",
    "support": 357.15,
    "resistance": 404.15,
    "plusBas52s": 357.15,
    "plusHaut52s": 654.3,
-   "volatilite20j": 21.9,
+   "volatilite20j": 22.1,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2025-10-28",
-     614.6
-    ],
     [
      "2025-10-29",
      618.8
@@ -6226,17 +6221,21 @@
     ],
     [
      "2026-12-30",
-     371.4
+     370.75
+    ],
+    [
+     "2026-12-31",
+     366.1
     ]
    ],
    "fondamentaux": {
     "nomComplet": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
     "secteur": "Consumer Cyclical",
     "pays": "France",
-    "per": 16.9,
-    "perPrevu": 15.9,
-    "rendementDiv": 3.49,
-    "capitalisation": 182220046336.0,
+    "per": 16.7,
+    "perPrevu": 15.7,
+    "rendementDiv": 3.51,
+    "capitalisation": 179619708928.0,
     "objectifAnalystes": 467.91,
     "objectifBas": 350.0,
     "objectifHaut": 590.0,
@@ -6245,6 +6244,20 @@
     "description": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne, together with its subsidiaries, operates as a luxury goods company worldwide. It offers wine and spirit products under the Ao Yun, Ardbeg, Armand de Brignac, Belvedere, Bodega Numanthia, Chandon, Cheval des Andes, Château Cheval Blanc, Château Galoupet, Château d'Yquem, Château d'Esclans, Cloudy Bay, Colgin Cellars, Dom Pérignon, Domaine des "
    },
    "actus": [
+    {
+     "titre": "LVMH and Hermès Heir Nicolas Puech Settle Dispute Over Missing Billions",
+     "source": "WWD",
+     "date": "2026-12-30T19:27:50Z",
+     "url": "https://wwd.com/business-news/legal/lvmh-hermes-heir-nicolas-puech-end-legal-battle-missing-billions-1239516365/",
+     "resume": "Following mediation, both parties have agreed to \"settle any and all disputes between them on mutually acceptable, fair and equitable terms,\" the French group said."
+    },
+    {
+     "titre": "Kering Chief Apologizes for Gucci Town Hall Comments: ‘I Went Too Far’",
+     "source": "WWD",
+     "date": "2026-12-30T16:44:12Z",
+     "url": "https://wwd.com/fashion-news/designer-luxury/kering-chief-apology-gucci-town-hall-lvmh-reaction-1239516036/",
+     "resume": "Luca de Meo's apology dropped during a meeting of Christian Dior shareholders, at which Antoine Arnault appeared to address the controversy by underscoring LVMH's \"respect and admiration\" for its customers."
+    },
     {
      "titre": "Oracle’s Larry Ellison and LVMH tycoon Bernard Arnault are among 2026’s biggest billionaire losers, shedding a combined $169 billion in wealth",
      "source": "Fortune",
@@ -6258,20 +6271,6 @@
      "date": "2026-12-24T23:14:03Z",
      "url": "https://finance.yahoo.com/markets/stocks/articles/lvmh-mo-t-hennessy-louis-231403723.html",
      "resume": "LVMH Moët Hennessy - Louis Vuitton Société Européenne has seen its share price retreat sharply in recent years, and the question now is whether the current valuation still lines up with the cash flows the group is expected to generate. With luxury demand under pressure and owners"
-    },
-    {
-     "titre": "Arnault Family Proposes Tender Offer for Shares of Christian Dior",
-     "source": "WWD",
-     "date": "2026-12-23T21:16:12Z",
-     "url": "https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687/",
-     "resume": "The move is part of the possible simplification of the family’s group structures."
-    },
-    {
-     "titre": "Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks",
-     "source": "Investing.com",
-     "date": "2026-12-23T12:07:50Z",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/erste-upgrades-broadcom-spacex-inditex-120750584.html",
-     "resume": "Investing.com -- Erste Group has a positive outlook for stock markets in 2027, favoring technology, healthcare, financials and industrials, and has upgraded Broadcom, SpaceX and Inditex to Buy from Hold."
     }
    ]
   },
@@ -6279,23 +6278,23 @@
    "sym": "NVDA",
    "nom": "Nvidia",
    "ticker": "NVDA",
-   "date": "2026-12-29",
-   "prix": 140.11,
-   "var1j": -1.23,
-   "var1s": -0.94,
-   "var1m": -6.9,
-   "var3m": -38.33,
-   "var1a": -26.46,
-   "sma20": 136.525,
-   "sma50": 164.2222,
-   "sma200": 197.6614,
-   "rsi": 46.2,
+   "date": "2026-12-30",
+   "prix": 136.67,
+   "var1j": -2.46,
+   "var1s": 1.29,
+   "var1m": -10.41,
+   "var3m": -40.16,
+   "var1a": -27.39,
+   "sma20": 135.525,
+   "sma50": 162.6138,
+   "sma200": 197.4287,
+   "rsi": 43.8,
    "tendance": "baissiere",
    "support": 118.25,
-   "resistance": 159.98,
+   "resistance": 153.43,
    "plusBas52s": 118.25,
    "plusHaut52s": 243.37,
-   "volatilite20j": 69.8,
+   "volatilite20j": 69.3,
    "sma50Pente": "baisse",
    "closes": [
     [
@@ -7477,16 +7476,20 @@
     [
      "2026-12-29",
      140.11
+    ],
+    [
+     "2026-12-30",
+     136.67
     ]
    ],
    "fondamentaux": {
     "nomComplet": "NVIDIA Corporation",
     "secteur": "Technology",
     "pays": "United States",
-    "per": 15.0,
-    "perPrevu": 8.4,
+    "per": 14.7,
+    "perPrevu": 8.2,
     "rendementDiv": 0.37,
-    "capitalisation": 3362640101376.0,
+    "capitalisation": 3280079945728.0,
     "objectifAnalystes": 231.9,
     "objectifBas": 135.0,
     "objectifHaut": 360.0,
@@ -7496,32 +7499,32 @@
    },
    "actus": [
     {
-     "titre": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+     "titre": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
+     "source": "Yahoo Finance",
+     "date": "2026-12-31T11:00:00Z",
+     "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html",
+     "resume": "Nvidia got knocked off the top of the stock market in 2026. Here's what happened to other top stocks that took similar dives in previous years."
+    },
+    {
+     "titre": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
      "source": "Yahoo Finance Video",
-     "date": "2026-12-29T22:14:31Z",
-     "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
-     "resume": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company gua"
+     "date": "2026-12-30T22:05:00Z",
+     "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html",
+     "resume": "Hydra Host co-founder Aaron Ginn joins Yahoo Finance's Deirdre Bosa to discuss Oracle's (ORCL) $15.7 billion borrowing from Broadcom (AVGO), OpenAI's (OPAI.PVT) custom chips, GPU pricing, and the chip export controls bill."
     },
     {
-     "titre": "$10,000 Invested in Tesla the Day SpaceX Went Public Is Worth This Much Today",
-     "source": "Motley Fool",
-     "date": "2026-12-30T12:48:02Z",
-     "url": "https://www.fool.com/investing/2026/12/30/10000-invested-in-tesla-the-day-spacex-went-public-is-worth-this-much-today/",
-     "resume": "Which of Elon Musk's trillion-dollar companies has been the better stock?"
+     "titre": "OpenAI's chip bet could change its IPO story",
+     "source": "Yahoo Finance Video",
+     "date": "2026-12-30T22:03:55Z",
+     "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
+     "resume": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalapeño. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel"
     },
     {
-     "titre": "How Far Could Broadcom Stock Fall Next Year?",
-     "source": "Trefis",
-     "date": "2026-12-30T12:40:09Z",
-     "url": "https://www.trefis.com/stock/avgo/articles/640211/how-far-could-broadcom-stock-fall-next-year/2026-12-30",
-     "resume": "Broadcom now gets most of its sales from AI chips, and on December 9 it raised its AI revenue target for fiscal 2027, the year that began in November, to $125 billion from $115 billion. How much of that arrives depends on a few big customers getting new data centers running in ti"
-    },
-    {
-     "titre": "1 Glorious Growth Stock Down 33% to Buy Hand Over Fist in January",
-     "source": "Motley Fool",
-     "date": "2026-12-30T12:25:02Z",
-     "url": "https://www.fool.com/investing/2026/12/30/1-glorious-growth-stock-down-33-buy-hand-over-fist-january/",
-     "resume": "This company's expanding portfolio of software products are increasingly important in the artificial intelligence era."
+     "titre": "Nvidia Stock at $400 or $150? Here’s the Bull and Bear Case",
+     "source": "24/7 Wall St.",
+     "date": "2026-12-31T12:47:53Z",
+     "url": "https://247wallst.com/investing/2026/12/31/nvidia-stock-at-400-or-150-heres-the-bull-and-bear-case/",
+     "resume": "Nvidia posted a blowout quarter, then lost its CEO, admitted to weak internal controls and drew three federal investigators. Can a stock this beaten down still reward buyers, or is the real danger yet to arrive?"
     }
    ]
   },
@@ -7529,23 +7532,23 @@
    "sym": "ANT",
    "nom": "Anthropic",
    "ticker": "ANT",
-   "date": "2026-12-29",
-   "prix": 150.34,
-   "var1j": -2.48,
-   "var1s": 1.24,
-   "var1m": 63.63,
+   "date": "2026-12-30",
+   "prix": 153.37,
+   "var1j": 2.02,
+   "var1s": 11.26,
+   "var1m": 44.08,
    "var3m": null,
    "var1a": null,
-   "sma20": 131.779,
+   "sma20": 133.9095,
    "sma50": null,
    "sma200": null,
-   "rsi": 53.9,
+   "rsi": 55.5,
    "tendance": "neutre",
-   "support": 101.4,
+   "support": 106.31,
    "resistance": 161.87,
    "plusBas52s": 73.85,
    "plusHaut52s": 161.87,
-   "volatilite20j": 85.2,
+   "volatilite20j": 84.8,
    "closes": [
     [
      "2026-11-19",
@@ -7654,16 +7657,20 @@
     [
      "2026-12-29",
      150.34
+    ],
+    [
+     "2026-12-30",
+     153.37
     ]
    ],
    "fondamentaux": {
-    "nomComplet": "Anthropic, PBC Class A Common Stock",
+    "nomComplet": "Anthropic, PBC",
     "secteur": "Technology",
     "pays": "United States",
-    "perPrevu": -360.6,
+    "perPrevu": -367.8,
     "rendementDiv": 0.0,
-    "capitalisation": 2009540984832.0,
-    "objectifAnalystes": 149.08,
+    "capitalisation": 2050041970688.0,
+    "objectifAnalystes": 149.52,
     "objectifBas": 90.0,
     "objectifHaut": 300.0,
     "avisAnalystes": "strong_buy",
@@ -7672,32 +7679,32 @@
    },
    "actus": [
     {
-     "titre": "Anonymous proof claims part of math's grand unified theory",
-     "source": "Yahoo Finance Video",
-     "date": "2026-12-30T12:00:00Z",
-     "url": "https://finance.yahoo.com/video/anonymous-proof-claims-part-maths-120000859.html",
-     "resume": "An anonymous GitHub account posted an 18-million-line computer proof that claims a big piece of math's \"grand unified theory,\" and 5 of 8 MIT checks have passed, none rejected. Host Ejaaz Ahamadeen breaks down the Langlands program, why he thinks AI is behind it and what it could"
+     "titre": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
+     "source": "Yahoo Finance",
+     "date": "2026-12-31T11:00:00Z",
+     "url": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html",
+     "resume": "From Jensen Huang's ouster to the S&P 500 rocketing to 9000, we have reasons to believe 2027 is going to be a wild year."
     },
     {
-     "titre": "Google's Gemini breach: Can AI labs protect their most valuable asset?",
+     "titre": "OpenAI's chip bet could change its IPO story",
      "source": "Yahoo Finance Video",
-     "date": "2026-12-29T22:14:31Z",
-     "url": "https://finance.yahoo.com/video/googles-gemini-breach-can-ai-labs-protect-their-most-valuable-asset-221431581.html",
-     "resume": "Google (GOOG) said a hacker copied code from two of its Gemini 4 models over the holiday, exploiting a vulnerability involving an employee credential. Deirdre Bosa argues that this is more than another corporate cyber headline: if it can happen at Google (GOOG), every company gua"
+     "date": "2026-12-30T22:03:55Z",
+     "url": "https://finance.yahoo.com/video/openais-chip-bet-could-change-its-ipo-story-220355143.html",
+     "resume": "Google (GOOG) showed with Gemini 4 Neon how custom silicon can deliver an edge on cost and pricing, and now OpenAI (OPAI.PVT) wants the same with Jalapeño. Deirdre Bosa argues the chip may not fix OpenAI's (OPAI.PVT) losses before an IPO, but it could change the narrative. Daniel"
     },
     {
-     "titre": "The SaaSpocalypse isn't over. It's just gone into stealth mode",
-     "source": "Yahoo Finance Video",
-     "date": "2026-12-29T21:46:33Z",
-     "url": "https://finance.yahoo.com/video/the-saaspocalypse-isnt-over-its-just-gone-into-stealth-mode-214633576.html",
-     "resume": "Yahoo Finance Markets and Data Editor joins Deirdre Bosa Live to break down the ongoing \"stealth SaaSpocalypse,\" which software companies are still feeling the pain, and why the sector's struggles aren't getting more attention on Wall Street."
+     "titre": "Here’s How Much Amazon’s Anthropic Stake Is Worth Now",
+     "source": "Motley Fool",
+     "date": "2026-12-31T12:27:01Z",
+     "url": "https://www.fool.com/investing/2026/12/31/here-s-how-much-amazon-s-anthropic-stake-is-worth-now/",
+     "resume": "Amazon shareholders own more of this AI company than they might realize."
     },
     {
-     "titre": "Musk, Altman, Zuckerberg, Pichai and Amodei Are Headed to Congress Together",
-     "source": "24/7 Wall St.",
-     "date": "2026-12-30T12:13:10Z",
-     "url": "https://247wallst.com/investing/2026/12/30/musk-altman-zuckerberg-pichai-and-amodei-are-headed-to-congress-together/",
-     "resume": "Five of tech's most powerful CEOs will share one witness table, and one of them just lost a courtroom fight to another. Zuckerberg's last trip to Capitol Hill left a revealing trail in Meta's stock, and this time the stakes look higher."
+     "titre": "Forget SpaceX: Amazon Could Win the Compute Anthropic Planned to Spend $3 Billion a Month On",
+     "source": "TIKR",
+     "date": "2026-12-31T12:06:48Z",
+     "url": "https://www.tikr.com/blog/forget-spacex-amazon-could-win-the-compute-anthropic-planned-to-spend-3-billion-a-month-on?ref=yahoofinance&tlnk=yf-261231-5h5g53pr",
+     "resume": "Key TakeawaysThe New York Times reported that tensions with SpaceX complicate Anthropic’s planned $3 billion a month data-center lease, about $36 billion a year. Anthropic still needs the compute, and Amazon’s AWS looks best placed to take whatever moves."
     }
    ]
   },
@@ -7705,29 +7712,25 @@
    "sym": "BTC",
    "nom": "Bitcoin",
    "ticker": "BTC-USD",
-   "date": "2026-12-30",
-   "prix": 48643.5781,
-   "var1j": 1.27,
-   "var1s": -2.43,
-   "var1m": -3.52,
-   "var3m": -40.14,
-   "var1a": -37.8,
-   "sma20": 47157.6479,
-   "sma50": 53987.6997,
-   "sma200": 68093.1983,
-   "rsi": 46.3,
+   "date": "2026-12-31",
+   "prix": 50845.0,
+   "var1j": 1.82,
+   "var1s": 3.14,
+   "var1m": 8.47,
+   "var3m": -34.63,
+   "var1a": -35.04,
+   "sma20": 47418.1068,
+   "sma50": 53551.2028,
+   "sma200": 68025.3444,
+   "rsi": 52.9,
    "tendance": "baissiere",
    "support": 42477.9258,
-   "resistance": 50651.1562,
+   "resistance": 51566.5703,
    "plusBas52s": 40863.9297,
    "plusHaut52s": 87363.7578,
-   "volatilite20j": 42.1,
+   "volatilite20j": 44.4,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-03-06",
-     68136.4922
-    ],
     [
      "2026-03-07",
      67272.5938
@@ -8922,37 +8925,41 @@
     ],
     [
      "2026-12-30",
-     48643.5781
+     49938.2031
+    ],
+    [
+     "2026-12-31",
+     50845.0
     ]
    ],
    "actus": [
     {
-     "titre": "At $73, Block Stock Already Prices In Its Slowdown",
-     "source": "Trefis",
-     "date": "2026-12-30T12:20:16Z",
-     "url": "https://www.trefis.com/stock/xyz/articles/640277/at-73-block-stock-already-prices-in-its-slowdown/2026-12-30",
-     "resume": "Most people think of Block as a fintech stock that rises and falls with bitcoin and with how many people use Cash App. A better test of cheap is what you pay for each dollar the business actually keeps from its sales, and on that measure Block stock costs less than it did at the "
-    },
-    {
-     "titre": "Kazakhstan Is Using Bitcoin Mining to Build Its National Crypto Reserve",
-     "source": "The Wolf Den",
-     "date": "2026-12-30T12:02:28Z",
-     "url": "https://thewolfden.substack.com/p/kazakhstan-is-using-bitcoin-mining",
-     "resume": "Five years after China drove Bitcoin miners out, Kazakhstan is offering them long-term electricity contracts in exchange for a share of their Bitcoin."
-    },
-    {
-     "titre": "From $1.5 Million to $2.7 Trillion: How Crypto Evolved Into a Global Financial Powerhouse",
-     "source": "CCN",
-     "date": "2026-12-30T12:02:16Z",
-     "url": "https://www.ccn.com/news/crypto/crypto-market-growth-2-7-trillion-financial-powerhouse/",
-     "resume": "The digital asset market has grown from $1.5 million in 2010 to $2.7 trillion. Crypto market has expanded far beyond Bitcoin into stablecoins, tokenized securities…"
-    },
-    {
-     "titre": "Cipher Digital (CIFR) Stock Looks Fully Valued On Current Sales",
+     "titre": "Could Extended Credit Alter The Investment Case For Riot Platforms (RIOT)?",
      "source": "Simply Wall St.",
-     "date": "2026-12-30T11:07:27Z",
-     "url": "https://finance.yahoo.com/markets/stocks/articles/cipher-digital-cifr-stock-looks-110727877.html",
-     "resume": "Cipher Digital has swung from deep losses this year to a sharp multi‑year gain, which puts a spotlight on a simple question for anyone looking at the stock today. Is the current share price at US$6.85 adequately backed by the company’s sales as it shifts from bitcoin mining towar"
+     "date": "2026-12-31T12:10:28Z",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/could-extended-credit-alter-investment-121028018.html",
+     "resume": "Riot Platforms extended the maturity of its US$573 million interim financing facility with Morgan Stanley to February 28, 2027, keeping funding in place for early development of its 191 IT MW Rockdale data center that is leased for 20 years to a frontier AI lab. The extension com"
+    },
+    {
+     "titre": "Five U.S. agencies warn on the math that protects Bitcoin",
+     "source": "TheStreet",
+     "date": "2026-12-31T12:03:45Z",
+     "url": "https://www.thestreet.com/crypto/artificial-intelligence/five-u-s-agencies-warn-on-the-math-that-protects-bitcoin",
+     "resume": "For more than 15 years, Bitcoin has trusted one piece of math to keep its coins safe. That math is now *facing its toughest test in the network’s history. On Dec.30, Washington escalated a warning about the kind of cryptography Bitcoin uses, and the developers designing its next "
+    },
+    {
+     "titre": "Bitcoin Faces Its First Back-to-Back Annual Losses — Can 2027 Undo the Damage?",
+     "source": "CCN",
+     "date": "2026-12-31T12:02:16Z",
+     "url": "https://www.ccn.com/news/crypto/bitcoin-back-to-back-annual-losses-2027-undo-damage/",
+     "resume": "Bitcoin traded about 41% below its 2025 close on New Year’s Eve. It would need a 71% rally from Thursday morning’s price to recover that…"
+    },
+    {
+     "titre": "Should You Trim Or Add To Your Applied Digital Position?",
+     "source": "Trefis",
+     "date": "2026-12-31T12:00:15Z",
+     "url": "https://www.trefis.com/stock/apld/articles/640659/should-you-trim-or-add-to-your-applied-digital-position/2026-12-31",
+     "resume": "If you own Applied Digital, you've watched more than half the value of your shares disappear over the past year, while the S&P 500 returned about 7% with dividends. That makes trimming or adding a hard call. The company has signed long leases with large cloud computing companies,"
     }
    ]
   },
@@ -8960,29 +8967,25 @@
    "sym": "ETH",
    "nom": "Ethereum",
    "ticker": "ETH-USD",
-   "date": "2026-12-30",
-   "prix": 1576.96,
-   "var1j": 2.65,
-   "var1s": -0.68,
-   "var1m": 4.46,
-   "var3m": -33.11,
-   "var1a": -33.63,
-   "sma20": 1504.7801,
-   "sma50": 1604.0598,
-   "sma200": 2033.0664,
-   "rsi": 52.2,
-   "tendance": "baissiere",
+   "date": "2026-12-31",
+   "prix": 1634.67,
+   "var1j": 2.52,
+   "var1s": 3.59,
+   "var1m": 12.89,
+   "var3m": -27.33,
+   "var1a": -29.89,
+   "sma20": 1514.962,
+   "sma50": 1595.9877,
+   "sma200": 2032.7047,
+   "rsi": 57.4,
+   "tendance": "neutre",
    "support": 1303.34,
-   "resistance": 1623.6746,
+   "resistance": 1654.233,
    "plusBas52s": 1245.5219,
    "plusHaut52s": 2805.499,
-   "volatilite20j": 46.1,
+   "volatilite20j": 47.5,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-03-06",
-     1978.7512
-    ],
     [
      "2026-03-07",
      1969.4554
@@ -10177,37 +10180,41 @@
     ],
     [
      "2026-12-30",
-     1576.96
+     1594.5569
+    ],
+    [
+     "2026-12-31",
+     1634.67
     ]
    ],
    "actus": [
     {
-     "titre": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-     "source": "decrypt",
-     "date": "2026-12-30T11:01:03Z",
-     "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
-     "resume": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows."
-    },
-    {
-     "titre": "21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures",
+     "titre": "Bittensor Attacker Tied to Six or More Recent DeFi Hacks, Chainalysis Says",
      "source": "Unchained",
-     "date": "2026-12-30T10:00:36Z",
-     "url": "https://unchainedcrypto.com/21shares-adds-ethereum-solana-and-dogecoin-etfs-to-its-list-of-u-s-fund-closures/",
-     "resume": "Nine of the issuer’s 15 U.S. ETFs are now set to close, and together they hold about 2% of its U.S. fund assets."
+     "date": "2026-12-31T11:15:32Z",
+     "url": "https://unchainedcrypto.com/bittensor-attacker-tied-to-six-or-more-recent-defi-hacks-chainalysis-says/",
+     "resume": "Wallets tied to five earlier exploits emptied in a 96-second span on Wednesday, Ethereum records show."
     },
     {
-     "titre": "Solana Had Only 2 Green Months in 2026. Can 2027 Break the Pattern?",
-     "source": "BeInCrypto",
-     "date": "2026-12-30T08:28:35Z",
-     "url": "https://beincrypto.com/solana-price-record-losing-months-2026/?utm_source=yahoo&utm_medium=syndication",
-     "resume": "Solana price is set to end 2026 with a record 10 losing months as Solana ETFs post their first quarterly outflow."
+     "titre": "Russia’s Largest Bank Opens Bitcoin and Ethereum Trading — Is Sberbank Bringing Crypto to the Masses?",
+     "source": "CCN",
+     "date": "2026-12-31T11:02:17Z",
+     "url": "https://www.ccn.com/news/crypto/russia-sberbank-bitcoin-ethereum-trading/",
+     "resume": "Sberbank, Russia’s largest bank with more than 150 million customers, launched Bitcoin and Ethereum trading on Dec. 24. The bank received more than 40,000 cryptocurrency…"
     },
     {
-     "titre": "Was Bittensor Exploited? On-Chain Transfers Show a $12 Million Token Dump",
+     "titre": "Arbitrum Is Bouncing, but 3 On-Chain Signals Look Weak",
      "source": "BeInCrypto",
-     "date": "2026-12-30T07:25:22Z",
-     "url": "https://beincrypto.com/bittensor-exploit-12-million-token-dump/?utm_source=yahoo&utm_medium=syndication",
-     "resume": "Bittensor price falls after a suspected exploit. One wallet sold $12.36 million in tokens and block production stalled."
+     "date": "2026-12-31T06:29:47Z",
+     "url": "https://beincrypto.com/arbitrum-price-bounce-on-chain-signals/?utm_source=yahoo&utm_medium=syndication",
+     "resume": "Arbitrum price is up with the crypto market, but stablecoins were leaving the network and trading had slowed."
+    },
+    {
+     "titre": "Is Bank of New York Mellon Corporation (BNY) Undervalued Or Is Its Digital Push Priced In?",
+     "source": "Simply Wall St.",
+     "date": "2026-12-31T04:19:46Z",
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bank-york-mellon-corporation-bny-041946999.html",
+     "resume": "Bank of New York Mellon Corporation (BNY) has stepped into a new crypto security role as a member of the Post Quantum Institutional Alliance, a consortium focused on securing Ethereum against quantum and AI driven cryptographic attacks. Recent trading tells a mixed story. The sha"
     }
    ]
   },
@@ -10215,29 +10222,25 @@
    "sym": "SOL",
    "nom": "Solana",
    "ticker": "SOL-USD",
-   "date": "2026-12-30",
-   "prix": 60.29,
-   "var1j": 1.71,
-   "var1s": -1.75,
-   "var1m": -3.36,
-   "var3m": -41.07,
-   "var1a": -30.63,
-   "sma20": 58.4747,
-   "sma50": 65.0648,
-   "sma200": 84.803,
-   "rsi": 46.9,
+   "date": "2026-12-31",
+   "prix": 62.42,
+   "var1j": 3.4,
+   "var1s": 4.16,
+   "var1m": 7.85,
+   "var3m": -34.63,
+   "var1a": -27.54,
+   "sma20": 58.7359,
+   "sma50": 64.6483,
+   "sma200": 84.7596,
+   "rsi": 52.5,
    "tendance": "baissiere",
    "support": 53.0034,
    "resistance": 62.5804,
    "plusBas52s": 53.0034,
    "plusHaut52s": 124.6174,
-   "volatilite20j": 37.6,
+   "volatilite20j": 39.0,
    "sma50Pente": "baisse",
    "closes": [
-    [
-     "2026-03-06",
-     84.6818
-    ],
     [
      "2026-03-07",
      83.18
@@ -11432,37 +11435,41 @@
     ],
     [
      "2026-12-30",
-     60.29
+     60.3658
+    ],
+    [
+     "2026-12-31",
+     62.42
     ]
    ],
    "actus": [
     {
-     "titre": "Coinbase Says Fake Solana Deposits Let Attacker Withdraw $87.5 Million on Christmas Day",
-     "source": "Unchained",
-     "date": "2026-12-30T11:20:54Z",
-     "url": "https://unchainedcrypto.com/coinbase-says-fake-solana-deposits-let-attacker-withdraw-87-5-million-on-christmas-day/",
-     "resume": "The exchange says its software missed a change in who owned the receiving accounts, and that the money taken was its own, not customers’."
+     "titre": "Better Buy in 2027: XRP, Solana, or Bitcoin?",
+     "source": "Motley Fool",
+     "date": "2026-12-31T11:22:02Z",
+     "url": "https://www.fool.com/investing/2026/12/31/better-buy-in-2027-xrp-solana-or-bitcoin/",
+     "resume": "The cheapest-looking cryptocurrency token may not offer the best opportunity."
     },
     {
-     "titre": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
-     "source": "decrypt",
-     "date": "2026-12-30T11:01:03Z",
-     "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
-     "resume": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows."
+     "titre": "Upbit Lists 2 Meme Coins, and One Jumps 25% in Minutes",
+     "source": "BeInCrypto",
+     "date": "2026-12-31T05:02:40Z",
+     "url": "https://beincrypto.com/upbit-listing-popcat-turbo-meme-coins/?utm_source=yahoo&utm_medium=syndication",
+     "resume": "Upbit will list meme coins Popcat and Turbo on December 31. Popcat jumped as much as 25% within minutes of the notice."
     },
     {
-     "titre": "Solana Lender Save Is Closing, Saying a Team Its Size ‘Can’t Keep Up’ on Security",
-     "source": "Unchained",
-     "date": "2026-12-30T10:40:59Z",
-     "url": "https://unchainedcrypto.com/solana-lender-save-is-closing-saying-a-team-its-size-cant-keep-up-on-security/",
-     "resume": "Borrowers on the Solana lending protocol must repay before Jan. 12, and depositors can use its website to withdraw until March 1."
+     "titre": "Crypto Market Today, Dec. 30: Bitcoin Holds Above $48,000 as the Fed Signals More Pain Ahead",
+     "source": "Motley Fool",
+     "date": "2026-12-30T22:37:02Z",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/30/crypto-market-today-dec-30-bitcoin-holds-above-usd48-000-as-the-fed-signals-more-pain-ahead/",
+     "resume": "Digital assets showed resilience despite the Fed's increasingly hawkish outlook, but tightening financial conditions and fragile institutional demand threaten to complicate a recovery in 2027."
     },
     {
-     "titre": "21shares Adds Ethereum, Solana and Dogecoin ETFs to Its List of U.S. Fund Closures",
-     "source": "Unchained",
-     "date": "2026-12-30T10:00:36Z",
-     "url": "https://unchainedcrypto.com/21shares-adds-ethereum-solana-and-dogecoin-etfs-to-its-list-of-u-s-fund-closures/",
-     "resume": "Nine of the issuer’s 15 U.S. ETFs are now set to close, and together they hold about 2% of its U.S. fund assets."
+     "titre": "Major crypto ETF issuer is closing most of its U.S. funds",
+     "source": "TheStreet",
+     "date": "2026-12-30T22:13:12Z",
+     "url": "https://www.thestreet.com/crypto/markets/major-crypto-etf-issuer-is-closing-most-of-its-u-s-funds",
+     "resume": "21Shares is closing nine of its 15 U.S. crypto ETFs in a week. Here’s what happens to investors and which funds survive."
     }
    ]
   }
@@ -11472,40 +11479,40 @@
    "sym": "CAC40",
    "nom": "CAC 40",
    "ticker": "^FCHI",
-   "date": "2026-12-30",
-   "prix": 8392.8301,
-   "var1j": -0.04,
-   "var1s": 1.52,
-   "var1m": 2.98,
-   "var3m": 7.12,
-   "var1a": 1.89,
-   "sma20": 8279.7295,
-   "sma50": 8165.1822,
-   "sma200": 8205.4579,
-   "rsi": 61.1,
+   "date": "2026-12-31",
+   "prix": 8363.8896,
+   "var1j": -0.49,
+   "var1s": 0.1,
+   "var1m": 1.78,
+   "var3m": 5.91,
+   "var1a": 1.58,
+   "sma20": 8280.5785,
+   "sma50": 8174.27,
+   "sma200": 8209.0101,
+   "rsi": 58.3,
    "tendance": "haussiere",
    "support": 8002.4399,
    "resistance": 8420.75,
    "plusBas52s": 7505.27,
    "plusHaut52s": 8755.0303,
-   "volatilite20j": 12.9,
+   "volatilite20j": 11.6,
    "sma50Pente": "monte"
   },
   "SP500": {
    "sym": "SP500",
    "nom": "S&P 500",
    "ticker": "^GSPC",
-   "date": "2026-12-29",
-   "prix": 7393.3999,
-   "var1j": -0.34,
-   "var1s": 0.6,
-   "var1m": 1.31,
-   "var3m": -3.62,
-   "var1a": 6.69,
-   "sma20": 7249.898,
-   "sma50": 7393.8686,
-   "sma200": 7398.8689,
-   "rsi": 55.0,
+   "date": "2026-12-30",
+   "prix": 7331.4399,
+   "var1j": -0.84,
+   "var1s": 0.18,
+   "var1m": -0.18,
+   "var3m": -4.18,
+   "var1a": 6.16,
+   "sma20": 7246.26,
+   "sma50": 7386.6828,
+   "sma200": 7402.0292,
+   "rsi": 51.5,
    "tendance": "baissiere",
    "support": 6885.9102,
    "resistance": 7436.5898,
@@ -11518,128 +11525,124 @@
    "sym": "NASDAQ",
    "nom": "Nasdaq",
    "ticker": "^IXIC",
-   "date": "2026-12-29",
-   "prix": 24936.3301,
-   "var1j": -0.61,
-   "var1s": -0.32,
-   "var1m": 3.34,
-   "var3m": -6.95,
-   "var1a": 5.69,
-   "sma20": 24323.253,
-   "sma50": 24800.8795,
-   "sma200": 25347.8313,
-   "rsi": 54.6,
-   "tendance": "neutre",
+   "date": "2026-12-30",
+   "prix": 24729.8203,
+   "var1j": -0.83,
+   "var1s": -0.07,
+   "var1m": 1.02,
+   "var3m": -7.93,
+   "var1a": 5.35,
+   "sma20": 24319.7415,
+   "sma50": 24766.858,
+   "sma200": 25359.6096,
+   "rsi": 52.1,
+   "tendance": "baissiere",
    "support": 23045.1191,
    "resistance": 25258.4102,
    "plusBas52s": 20690.25,
    "plusHaut52s": 27722.75,
-   "volatilite20j": 25.6,
+   "volatilite20j": 25.4,
    "sma50Pente": "baisse"
   },
   "DOW": {
    "sym": "DOW",
    "nom": "Dow Jones",
    "ticker": "^DJI",
-   "date": "2026-12-29",
-   "prix": 50455.9414,
-   "var1j": -0.05,
-   "var1s": 1.32,
-   "var1m": -0.63,
-   "var3m": -1.74,
-   "var1a": 3.58,
-   "sma20": 49899.4896,
-   "sma50": 50892.2442,
-   "sma200": 50916.4788,
-   "rsi": 53.3,
+   "date": "2026-12-30",
+   "prix": 49962.5117,
+   "var1j": -0.98,
+   "var1s": 0.36,
+   "var1m": -1.69,
+   "var3m": -1.85,
+   "var1a": 3.1,
+   "sma20": 49850.8488,
+   "sma50": 50852.1738,
+   "sma200": 50931.5594,
+   "rsi": 48.6,
    "tendance": "baissiere",
    "support": 47513.9688,
    "resistance": 51429.3281,
    "plusBas52s": 45057.2812,
    "plusHaut52s": 54744.3281,
-   "volatilite20j": 17.6,
+   "volatilite20j": 17.9,
    "sma50Pente": "baisse"
   },
   "VIX": {
    "sym": "VIX",
    "nom": "VIX (peur des marchés US)",
    "ticker": "^VIX",
-   "date": "2026-12-30",
-   "prix": 15.59,
-   "var1j": 0.26,
-   "var1s": -10.14,
-   "var1m": -29.01,
-   "var3m": -4.88,
-   "var1a": 7.44,
-   "sma20": 19.839,
-   "sma50": 21.1804,
-   "sma200": 18.5253,
-   "rsi": 40.3,
+   "date": "2026-12-31",
+   "prix": 18.02,
+   "var1j": 7.13,
+   "var1s": 14.92,
+   "var1m": -6.44,
+   "var3m": 17.7,
+   "var1a": 20.94,
+   "sma20": 19.8825,
+   "sma50": 21.2318,
+   "sma200": 18.4876,
+   "rsi": 46.3,
    "tendance": "neutre",
    "support": 14.69,
    "resistance": 27.95,
    "plusBas52s": 13.8,
    "plusHaut52s": 40.03,
-   "volatilite20j": 159.6,
+   "volatilite20j": 163.7,
    "sma50Pente": "monte"
   },
   "US10Y": {
    "sym": "US10Y",
    "nom": "Taux US 10 ans",
    "ticker": "^TNX",
-   "date": "2026-12-29",
-   "prix": 5.064,
-   "var1j": 0.56,
-   "var1s": 1.08,
-   "var1m": 2.59,
-   "var3m": -3.63,
-   "var1a": 22.44,
-   "sma20": 4.9853,
-   "sma50": 4.9862,
-   "sma200": 4.7103,
-   "rsi": 59.5,
+   "date": "2026-12-30",
+   "prix": 5.056,
+   "var1j": -0.16,
+   "var1s": 0.9,
+   "var1m": 2.7,
+   "var3m": -4.48,
+   "var1a": 22.84,
+   "sma20": 4.9854,
+   "sma50": 4.9846,
+   "sma200": 4.7145,
+   "rsi": 58.3,
    "tendance": "neutre",
    "support": 4.823,
    "resistance": 5.097,
    "plusBas52s": 3.956,
    "plusHaut52s": 5.364,
-   "volatilite20j": 14.5,
+   "volatilite20j": 11.0,
    "sma50Pente": "baisse"
   },
   "EURUSD": {
    "sym": "EURUSD",
    "nom": "Euro / dollar",
    "ticker": "EURUSD=X",
-   "date": "2026-12-30",
-   "prix": 1.0609,
-   "var1j": -0.63,
-   "var1s": -0.91,
-   "var1m": -2.97,
-   "var3m": -6.34,
-   "var1a": -9.0,
-   "sma20": 1.0758,
-   "sma50": 1.0959,
-   "sma200": 1.139,
-   "rsi": 29.2,
+   "date": "2026-12-31",
+   "prix": 1.0583,
+   "var1j": -0.43,
+   "var1s": -1.12,
+   "var1m": -2.75,
+   "var3m": -5.93,
+   "var1a": -8.95,
+   "sma20": 1.0746,
+   "sma50": 1.0947,
+   "sma200": 1.1385,
+   "rsi": 27.6,
    "tendance": "baissiere",
-   "support": 1.0609,
+   "support": 1.0562,
    "resistance": 1.0894,
-   "plusBas52s": 1.0609,
+   "plusBas52s": 1.0562,
    "plusHaut52s": 1.2024,
-   "volatilite20j": 6.9,
+   "volatilite20j": 6.8,
    "sma50Pente": "baisse"
   }
  },
  "erreurs": {},
  "peurAvidite": {
-  "valeur": 10,
+  "valeur": 19,
   "label": "Extreme Fear",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "historique": [
-   [
-    "2026-12-01",
-    12
-   ],
    [
     "2026-12-02",
     12
@@ -11755,6 +11758,10 @@
    [
     "2026-12-30",
     10
+   ],
+   [
+    "2026-12-31",
+    19
    ]
   ],
   "source": "alternative.me (Crypto Fear & Greed Index)"
